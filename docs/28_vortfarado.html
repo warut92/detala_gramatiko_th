@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>28 Vortfarado · 28 การสร้างคำ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html" aria-current="page"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -155,8 +168,8 @@
 <div class="row item"><div lang="eo"><ul><li>FIŜ → fiŝi = provi kapti fiŝojn, fiŝkapti</li></ul></div><div lang="th"><ul><li>FIŜ → fiŝi = พยายามจับปลา ตกปลา</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>POŜT → poŝti = transdoni (ekz. leteron) al la poŝto</li></ul></div><div lang="th"><ul><li>POŜT → poŝti = ส่ง (เช่น จดหมาย) ทางไปรษณีย์</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>ORIENT → orienti = decidi aŭ fiksi la pozicion (de io) rilate al oriento</li></ul></div><div lang="th"><ul><li>ORIENT → orienti = กำหนดหรือตั้งตำแหน่ง (ของบางสิ่ง) โดยอ้างอิงกับทิศตะวันออก</li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="kombinoj"></a>Precizigaj antaŭelementoj</h2></div><div lang="th"><h2>หน่วยหน้าที่ระบุความหมายให้ชัด</h2></div></div>
-<div class="row p"><div lang="eo"><p>Oni ofte kunigas radikojn (kaj vortetojn) kreante kunmetitajn vortojn. La plej ofta speco de vortkunmetaĵo nomiĝas ĉi tie <strong>kombino</strong>. Tia vorto konsistas el du partoj: <strong>ĉefelemento</strong>, kiu donas la ĝeneralan signifon de la vorto, kaj <strong>preciziga antaŭelemento</strong>, kiu precizigas la ĝeneralan signifon.</p></div><div lang="th"><p>มักนำรากคำ (และจุลศัพท์) มารวมกันเพื่อสร้างคำประสม คำประสมชนิดที่พบบ่อยที่สุดในที่นี้เรียกว่า<strong>คำผสม</strong> คำแบบนี้ประกอบด้วยสองส่วน คือ<strong>หน่วยหลัก</strong> ซึ่งให้ความหมายทั่วไปของคำ และ<strong>หน่วยหน้าที่ระบุความหมายให้ชัด</strong> ซึ่งระบุความหมายทั่วไปนั้นให้ชัดเจนขึ้น</p></div></div>
+<a id="kombinoj"></a><div class="row h2"><div lang="eo"><h2>Precizigaj antaŭelementoj</h2></div><div lang="th"><h2>หน่วยหน้าที่ระบุความหมายให้ชัด</h2></div></div>
+<div class="row p"><div lang="eo"><p>Oni ofte kunigas radikojn (kaj vortetojn) kreante kunmetitajn vortojn. La plej ofta speco de vortkunmetaĵo nomiĝas ĉi tie <strong>kombino</strong>. Tia vorto konsistas el du partoj: <strong>ĉefelemento</strong>, kiu donas la ĝeneralan signifon de la vorto, kaj <strong>preciziga antaŭelemento</strong>, kiu precizigas la ĝeneralan signifon.</p></div><div lang="th"><p>มักนำรากคำ (และจุลศัพท์) มารวมกันเพื่อสร้างคำประสม คำประสมชนิดที่พบบ่อยที่สุดในที่นี้เรียกว่า<strong>คำประกอบ</strong> คำแบบนี้ประกอบด้วยสองส่วน คือ<strong>หน่วยหลัก</strong> ซึ่งให้ความหมายทั่วไปของคำ และ<strong>หน่วยหน้าที่ระบุความหมายให้ชัด</strong> ซึ่งระบุความหมายทั่วไปนั้นให้ชัดเจนขึ้น</p></div></div>
 <div class="row p"><div lang="eo"><p>El la ĉefelemento ŜIP oni povas fari ekz. la jenajn kombinojn (ĉiam kun "neŭtrala" O-finaĵo):</p></div><div lang="th"><p>จากหน่วยหลัก ŜIP สามารถสร้างคำผสมได้ เช่น (มีตัวลงท้าย -O ที่ "เป็นกลาง" เสมอ):</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>vaporŝipo = speco de ŝipo, nome tiu speco, kiu funkcias per vaporo</li></ul></div><div lang="th"><ul><li>vaporŝipo = เรือชนิดหนึ่ง คือชนิดที่ทำงานด้วยไอน้ำ (เรือกลไฟ)</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>balenŝipo = speco de ŝipo, nome ŝipo speciale konstruita por ĉasi balenojn</li></ul></div><div lang="th"><ul><li>balenŝipo = เรือชนิดหนึ่ง คือเรือที่สร้างขึ้นเพื่อล่าวาฬโดยเฉพาะ (เรือล่าวาฬ)</li></ul></div></div>
@@ -182,11 +195,8 @@
 <div class="row h3"><div lang="eo"><h3>Vortetoj en kombinoj</h3></div><div lang="th"><h3>จุลศัพท์ในคำผสม</h3></div></div>
 <div class="row p"><div lang="eo"><p>Iuj vortetoj estas ofte uzataj kun finaĵoj. Ankaŭ al tiaj finaĵvortoj oni povas almeti precizigan antaŭelementon:</p></div><div lang="th"><p>จุลศัพท์บางคำมักใช้กับตัวลงท้าย คำที่มีตัวลงท้ายแบบนี้ก็สามารถเติมหน่วยหน้าที่ระบุความหมายให้ชัดได้เช่นกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>mil → milo → jarmilo<ul><li>mil → milo → jarmilo</li></ul></li></ul></div><div lang="th"><ul><li>mil → milo → jarmilo<ul><li>mil → milo → jarmilo</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  = milo da jaroj, tia milo kiu konsistas el jaroj (ekzistas ankaŭ la samsignifa frazetvorto <a href="#frazetvortoj">miljaro</a>)
-- jes → jeso → kapjeso
-   - jes → jeso → kapjeso</p></div><div lang="th"><p>  = หนึ่งพันปี พันที่ประกอบด้วยปี (ยังมีคำที่มาจากวลีที่มีความหมายเดียวกันคือ <a href="#frazetvortoj">miljaro</a>)
-- jes → jeso → kapjeso
-   - jes → jeso → kapjeso</p></div></div>
+<div class="row p"><div lang="eo"><p>  = milo da jaroj, tia milo kiu konsistas el jaroj (ekzistas ankaŭ la samsignifa frazetvorto <a href="#frazetvortoj">miljaro</a>)</p></div><div lang="th"><p>  = หนึ่งพันปี พันที่ประกอบด้วยปี (ยังมีคำที่มาจากวลีที่มีความหมายเดียวกันคือ <a href="#frazetvortoj">miljaro</a>)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>jes → jeso → kapjeso<ul><li>jes → jeso → kapjeso</li></ul></li></ul></div><div lang="th"><ul><li>jes → jeso → kapjeso<ul><li>jes → jeso → kapjeso</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  = jeso per la kapo (per kapoklino)</p></div><div lang="th"><p>  = การตอบรับด้วยศีรษะ (ด้วยการพยักหน้า)</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Klarigado de kombinoj</h3></div><div lang="th"><h3>การอธิบายคำผสม</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ofte oni povas klarigi la signifon de kombino per prepozicio:</p></div><div lang="th"><p>บ่อยครั้งสามารถอธิบายความหมายของคำผสมด้วยคำบุพบท:</p></div></div>
@@ -208,7 +218,7 @@ vaporŝipo = "เรือที่เคลื่อนที่ด้วยไ
 <div class="row p"><div lang="eo"><p>Preciziga antaŭelemento do montras, kia estas la speco, ne kia estas la individuo. Epiteto montras normale, kia estas la individuo, sed ĝi povas ankaŭ montri, kia estas la speco, laŭ la kunteksto. Tial oni povas uzi ankaŭ epitetojn por nomi specojn. Oni povas diri dika fingro anstataŭ dikfingro. Oni povas diri vapora ŝipo anstataŭ vaporŝipo. Eblas diri sovaĝa besto anstataŭ sovaĝbesto. Sed ne eblas fari male, ĉar ne ĉiu dika fingro estas dikfingro, ne ĉiu vapora ŝipo estas vaporŝipo, kaj ne ĉiu sovaĝa besto estas sovaĝbesto.</p></div><div lang="th"><p>ดังนั้นหน่วยหน้าที่ระบุความหมายให้ชัดจึงแสดงว่าชนิดนั้นเป็นอย่างไร ไม่ใช่ว่าตัวบุคคลหรือสิ่งนั้นเป็นอย่างไร ตามปกติคำขยายโดยตรงแสดงว่าตัวบุคคลหรือสิ่งนั้นเป็นอย่างไร แต่ก็อาจแสดงว่าชนิดนั้นเป็นอย่างไรได้ แล้วแต่บริบท ดังนั้นจึงใช้คำขยายโดยตรงเพื่อเรียกชื่อชนิดได้ด้วย อาจพูดว่า dika fingro แทน dikfingro อาจพูดว่า vapora ŝipo แทน vaporŝipo พูดว่า sovaĝa besto แทน sovaĝbesto ได้ แต่ทำกลับกันไม่ได้ เพราะไม่ใช่ dika fingro ทุกนิ้วจะเป็น dikfingro ไม่ใช่ vapora ŝipo ทุกลำจะเป็น vaporŝipo และไม่ใช่ sovaĝa besto ทุกตัวจะเป็น sovaĝbesto</p></div></div>
 <div class="row p"><div lang="eo"><p>Estas ofta miskompreno, ke oni ne povus fari kombinojn, en kiuj la antaŭelemento estas eca radiko. Fakte oni regule faradas tiajn vortojn, ekz. altlernejo, altforno, dikfingro, sekvinberoj, solinfano, sovaĝbesto, sanktoleo, kaj multajn aliajn. Ili estas tute korektaj. Sed oni ne povas simple kunŝovi substantivon kun adjektiva epiteto, se oni ne celas ion pli specialan. Oni ne diru belfloro, se oni simple volas diri bela floro.</p></div><div lang="th"><p>เป็นความเข้าใจผิดที่พบบ่อยว่าไม่สามารถสร้างคำผสมที่หน่วยหน้าเป็นรากคำแสดงลักษณะได้ อันที่จริงมีการสร้างคำแบบนี้อยู่เป็นประจำ เช่น altlernejo, altforno, dikfingro, sekvinberoj, solinfano, sovaĝbesto, sanktoleo และอื่น ๆ อีกมาก ซึ่งถูกต้องทุกประการ แต่ไม่ควรเอาคำนามกับคำขยายโดยตรงที่เป็นคำคุณศัพท์มาต่อกันเฉย ๆ ถ้าไม่ได้หมายถึงสิ่งที่พิเศษกว่านั้น ไม่ควรพูดว่า belfloro ถ้าเพียงต้องการพูดว่า bela floro (ดอกไม้สวย)</p></div></div>
 <div class="row p"><div lang="eo"><p>Multaj pensas, ke oni ne povas fari kombinojn, kies ĉefelemento montras agon, kaj kies antaŭelemento montras objekton de tiu ago, ekz.: leterskribi, voĉdoni, domkonstrui. Tio tamen ne estas prava. En tiaj kombinoj la antaŭelemento ne estas ordinara objekto, sed montras karakterizaĵon de agospeco. Tiaj kombinoj signife diferencas de la duvortaĵoj skribi letero(j)n, doni voĉo(j)n k.t.p. En skribi leteron la objekto montras konkretan objekton de la skribado, dum en leterskribi LETER nur karakterizas la specon de skribado. Iaj similaj verboj havas signifonuancon de provado: fiŝkapti = "provi kapti fiŝojn". Tiajn verbojn oni devas klarigi kiel <a href="#frazetvortoj">frazetvortojn</a>.</p></div><div lang="th"><p>หลายคนคิดว่าไม่สามารถสร้างคำผสมที่หน่วยหลักแสดงการกระทำและหน่วยหน้าแสดงกรรมของการกระทำนั้นได้ เช่น leterskribi, voĉdoni, domkonstrui แต่ไม่ถูกต้อง ในคำผสมแบบนี้หน่วยหน้าไม่ใช่กรรมธรรมดา แต่แสดงลักษณะเด่นของชนิดของการกระทำ คำผสมแบบนี้ต่างจากวลีสองคำ skribi letero(j)n, doni voĉo(j)n ฯลฯ อย่างมีนัยสำคัญ ใน skribi leteron กรรมแสดงสิ่งที่ถูกเขียนอย่างเป็นรูปธรรม ขณะที่ใน leterskribi LETER เพียงแสดงลักษณะของชนิดของการเขียน กริยาที่คล้ายกันบางตัวมีความหมายแฝงของการพยายาม: fiŝkapti = "พยายามจับปลา" กริยาแบบนี้ต้องอธิบายว่าเป็น<a href="#frazetvortoj">คำที่มาจากวลี</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="frazetvortoj"></a>Vortigo de frazetoj</h2></div><div lang="th"><h2>การสร้างคำจากวลี</h2></div></div>
+<a id="frazetvortoj"></a><div class="row h2"><div lang="eo"><h2>Vortigo de frazetoj</h2></div><div lang="th"><h2>การสร้างคำจากวลี</h2></div></div>
 <div class="row p"><div lang="eo"><p>Frazeto (ia grupo de kunapartenantaj vortoj) povas kunŝoviĝi en kunmetaĵon per aldono de ia posta elemento. Tio nomiĝas vortigo de frazeto. La rezulto estas <strong>frazetvorto</strong>. El la origina frazeto oni retenas nur la plej gravajn elementojn. Finaĵoj kaj aliaj malpli gravaj elementoj normale forfalas. Por plifaciligi la elparolon aŭ komprenon oni povas tamen konservi vortklasan finaĵon de la origina frazeto, sed J-finaĵojn kaj N-finaĵojn oni ne konservas.</p></div><div lang="th"><p>วลี (กลุ่มคำที่เกี่ยวเนื่องกัน) สามารถรวมกันเป็นคำประสมได้โดยเติมหน่วยต่อท้ายบางอย่าง เรียกว่าการสร้างคำจากวลี ผลที่ได้คือ<strong>คำที่มาจากวลี</strong> จากวลีเดิมจะเก็บไว้เฉพาะหน่วยที่สำคัญที่สุด ตามปกติตัวลงท้ายและหน่วยอื่นที่สำคัญน้อยกว่าจะหายไป แต่เพื่อให้ออกเสียงหรือเข้าใจได้ง่ายขึ้น อาจคงตัวลงท้ายบอกชนิดของคำของวลีเดิมไว้ได้ แต่จะไม่คงตัวลงท้าย -J และตัวลงท้าย -N</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>sur tablo → [sur tablo]-A → surtabla<ul><li>sur tablo → surtabla</li></ul></li></ul></div><div lang="th"><ul><li>sur tablo → [sur tablo]-A → surtabla<ul><li>sur tablo → surtabla (บนโต๊ะ)</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>inter (la) nacioj → [inter nacioj]-A → internacia<ul><li>inter (la) nacioj → internacia</li></ul></li></ul></div><div lang="th"><ul><li>inter (la) nacioj → [inter nacioj]-A → internacia<ul><li>inter (la) nacioj → internacia (ระหว่างชาติ)</li></ul></li></ul></div></div>
@@ -223,63 +233,32 @@ vaporŝipo = "เรือที่เคลื่อนที่ด้วยไ
 <div class="row p"><div lang="eo"><p>  = tia, ke oni povas pagi</p></div><div lang="th"><p>  = ซึ่งสามารถจ่ายได้</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam oni vortigas frazeton pere de verba finaĵo aŭ O-finaĵo, la finaĵo reprezentas ian kaŝitan ideon. Kion la finaĵo reprezentas, oni devas lerni aparte por ĉiu tia vorto:</p></div><div lang="th"><p>เมื่อสร้างคำจากวลีโดยใช้ตัวลงท้ายกริยาหรือตัวลงท้าย -O ตัวลงท้ายนั้นจะแทนความคิดที่ซ่อนอยู่บางอย่าง ต้องเรียนรู้แยกกันสำหรับคำแต่ละคำว่าตัวลงท้ายนั้นแทนอะไร:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>per laboro → [per laboro]-(akiri)-I → perlabori<ul><li>per laboro → perlabori</li></ul></li></ul></div><div lang="th"><ul><li>per laboro → [per laboro]-(akiri)-I → perlabori<ul><li>per laboro → perlabori (หาได้ด้วยการทำงาน)</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  = akiri per laboro. La verba finaĵo reprezentas la kaŝitan ideon "akiri". Perlabori neniel devenas de la verbo labori, sed de la frazeto per laboro. En labori la aga signifo estas simple LABOR. En perlabori la ago estas "akiri".
-- fiŝojn kapti → [fiŝojn kapti]-(provi)-I → fiŝkapti
-   - fiŝojn kapti → fiŝkapti</p></div><div lang="th"><p>  = ได้มาด้วยการทำงาน ตัวลงท้ายกริยาแทนความคิดที่ซ่อนอยู่ "akiri" (ได้มา) Perlabori ไม่ได้มาจากกริยา labori เลย แต่มาจากวลี per laboro ใน labori ความหมายของการกระทำคือ LABOR เท่านั้น ใน perlabori การกระทำคือ "akiri"
-- fiŝojn kapti → [fiŝojn kapti]-(provi)-I → fiŝkapti
-   - fiŝojn kapti → fiŝkapti (จับปลา)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = provi kapti fiŝojn, fiŝi
-- tri anguloj → [tri anguloj]-(figuro)-O → triangulo
-   - tri anguloj → triangulo</p></div><div lang="th"><p>  = พยายามจับปลา ตกปลา
-- tri anguloj → [tri anguloj]-(figuro)-O → triangulo
-   - tri anguloj → triangulo (สามเหลี่ยม)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = figuro kun tri anguloj
-- sub tegmento → [sub tegmento]-(ĉambro/loko)-O → subtegmento
-   - sub tegmento → subtegmento</p></div><div lang="th"><p>  = รูปที่มีสามมุม
-- sub tegmento → [sub tegmento]-(ĉambro/loko)-O → subtegmento
-   - sub tegmento → subtegmento (ห้องใต้หลังคา)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = ĉambro aŭ loko sub la tegmento (ne subtegmentejo, ĉar tio, kio aperas antaŭ la sufikso <a href="29_sufiksoj.html#ej">EJ</a>, devas montri ion, kio troviĝas aŭ okazas en la ejo)
-- per fortoj → [per fortoj]-(trudo)-O → perforto
-   - per fortoj → perforto</p></div><div lang="th"><p>  = ห้องหรือที่ใต้หลังคา (ไม่ใช่ subtegmentejo เพราะสิ่งที่อยู่หน้าปัจจัย <a href="29_sufiksoj.html#ej">EJ</a> ต้องแสดงสิ่งที่อยู่หรือเกิดขึ้นในสถานที่นั้น)
-- per fortoj → [per fortoj]-(trudo)-O → perforto
-   - per fortoj → perforto (ความรุนแรง)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = trudado de la propra volo per fortoj
-- unu tago kaj unu nokto → [unu tago (kaj) unu nokto]-(periodo)-O → tagnokto
-   - unu tago kaj unu nokto → tagnokto</p></div><div lang="th"><p>  = การบังคับใช้เจตจำนงของตนด้วยกำลัง
-- unu tago kaj unu nokto → [unu tago (kaj) unu nokto]-(periodo)-O → tagnokto
-   - unu tago kaj unu nokto → tagnokto (วันหนึ่งคืนหนึ่ง)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = 24-hora periodo, diurno
-- la pli multaj → [pli multaj]-(grupo)-O → plimulto
-   - la pli multaj → plimulto</p></div><div lang="th"><p>  = ช่วงเวลา 24 ชั่วโมง หนึ่งวันเต็ม
-- la pli multaj → [pli multaj]-(grupo)-O → plimulto
-   - la pli multaj → plimulto (ส่วนใหญ่)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = grupo, kiu estas pli multnombra (ol alia)
-- <a id="miljaro"></a></p></div><div lang="th"><p>  = กลุ่มที่มีจำนวนมากกว่า (อีกกลุ่มหนึ่ง)
-- </p></div></div>
-<div class="row p"><div lang="eo"><p>  mil jaroj → [mil jaroj]-(periodo)-O → miljaro
-   - mil jaroj → miljaro</p></div><div lang="th"><p>  mil jaroj → [mil jaroj]-(periodo)-O → miljaro
-   - mil jaroj → miljaro (หนึ่งพันปี)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = periodo de mil jaroj. La kombino jarmilo kaj la frazetvorto miljaro havas precize la saman signifon. Ambaŭ estas ĝustaj, sed ili estas konstruitaj laŭ du malsamaj principoj. Kombinoj estas tamen ĝenerale pli oftaj kaj pli bazaj, kaj tial fine la kombino jarmilo fariĝis pli populara.</p></div><div lang="th"><p>  = ช่วงเวลาหนึ่งพันปี คำผสม jarmilo กับคำที่มาจากวลี miljaro มีความหมายเหมือนกันทุกประการ ทั้งสองถูกต้อง แต่สร้างขึ้นตามหลักการที่ต่างกัน อย่างไรก็ตาม โดยทั่วไปคำผสมพบบ่อยกว่าและเป็นพื้นฐานกว่า ในที่สุดคำผสม jarmilo จึงเป็นที่นิยมมากกว่า</p></div></div>
+<div class="row p"><div lang="eo"><p>  = akiri per laboro. La verba finaĵo reprezentas la kaŝitan ideon "akiri". Perlabori neniel devenas de la verbo labori, sed de la frazeto per laboro. En labori la aga signifo estas simple LABOR. En perlabori la ago estas "akiri".</p></div><div lang="th"><p>  = ได้มาด้วยการทำงาน ตัวลงท้ายกริยาแทนความคิดที่ซ่อนอยู่ "akiri" (ได้มา) Perlabori ไม่ได้มาจากกริยา labori เลย แต่มาจากวลี per laboro ใน labori ความหมายของการกระทำคือ LABOR เท่านั้น ใน perlabori การกระทำคือ "akiri"</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>fiŝojn kapti → [fiŝojn kapti]-(provi)-I → fiŝkapti<ul><li>fiŝojn kapti → fiŝkapti</li></ul></li></ul></div><div lang="th"><ul><li>fiŝojn kapti → [fiŝojn kapti]-(provi)-I → fiŝkapti<ul><li>fiŝojn kapti → fiŝkapti (จับปลา)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = provi kapti fiŝojn, fiŝi</p></div><div lang="th"><p>  = พยายามจับปลา ตกปลา</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>tri anguloj → [tri anguloj]-(figuro)-O → triangulo<ul><li>tri anguloj → triangulo</li></ul></li></ul></div><div lang="th"><ul><li>tri anguloj → [tri anguloj]-(figuro)-O → triangulo<ul><li>tri anguloj → triangulo (สามเหลี่ยม)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = figuro kun tri anguloj</p></div><div lang="th"><p>  = รูปที่มีสามมุม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>sub tegmento → [sub tegmento]-(ĉambro/loko)-O → subtegmento<ul><li>sub tegmento → subtegmento</li></ul></li></ul></div><div lang="th"><ul><li>sub tegmento → [sub tegmento]-(ĉambro/loko)-O → subtegmento<ul><li>sub tegmento → subtegmento (ห้องใต้หลังคา)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = ĉambro aŭ loko sub la tegmento (ne subtegmentejo, ĉar tio, kio aperas antaŭ la sufikso <a href="29_sufiksoj.html#ej">EJ</a>, devas montri ion, kio troviĝas aŭ okazas en la ejo)</p></div><div lang="th"><p>  = ห้องหรือที่ใต้หลังคา (ไม่ใช่ subtegmentejo เพราะสิ่งที่อยู่หน้าปัจจัย <a href="29_sufiksoj.html#ej">EJ</a> ต้องแสดงสิ่งที่อยู่หรือเกิดขึ้นในสถานที่นั้น)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>per fortoj → [per fortoj]-(trudo)-O → perforto<ul><li>per fortoj → perforto</li></ul></li></ul></div><div lang="th"><ul><li>per fortoj → [per fortoj]-(trudo)-O → perforto<ul><li>per fortoj → perforto (ความรุนแรง)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = trudado de la propra volo per fortoj</p></div><div lang="th"><p>  = การบังคับใช้เจตจำนงของตนด้วยกำลัง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>unu tago kaj unu nokto → [unu tago (kaj) unu nokto]-(periodo)-O → tagnokto<ul><li>unu tago kaj unu nokto → tagnokto</li></ul></li></ul></div><div lang="th"><ul><li>unu tago kaj unu nokto → [unu tago (kaj) unu nokto]-(periodo)-O → tagnokto<ul><li>unu tago kaj unu nokto → tagnokto (วันหนึ่งคืนหนึ่ง)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = 24-hora periodo, diurno</p></div><div lang="th"><p>  = ช่วงเวลา 24 ชั่วโมง หนึ่งวันเต็ม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>la pli multaj → [pli multaj]-(grupo)-O → plimulto<ul><li>la pli multaj → plimulto</li></ul></li></ul></div><div lang="th"><ul><li>la pli multaj → [pli multaj]-(grupo)-O → plimulto<ul><li>la pli multaj → plimulto (ส่วนใหญ่)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = grupo, kiu estas pli multnombra (ol alia)</p></div><div lang="th"><p>  = กลุ่มที่มีจำนวนมากกว่า (อีกกลุ่มหนึ่ง)</p></div></div>
+<a id="miljaro"></a><div class="row item"><div lang="eo"><ul><li>mil jaroj → [mil jaroj]-(periodo)-O → miljaro<ul><li>mil jaroj → miljaro</li></ul></li></ul></div><div lang="th"><ul><li>mil jaroj → [mil jaroj]-(periodo)-O → miljaro<ul><li>mil jaroj → miljaro (หนึ่งพันปี)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = periodo de mil jaroj. La kombino jarmilo kaj la frazetvorto miljaro havas precize la saman signifon. Ambaŭ estas ĝustaj, sed ili estas konstruitaj laŭ du malsamaj principoj. Kombinoj estas tamen ĝenerale pli oftaj kaj pli bazaj, kaj tial fine la kombino jarmilo fariĝis pli populara.</p></div><div lang="th"><p>  = ช่วงเวลาหนึ่งพันปี คำประกอบ jarmilo กับคำที่มาจากวลี miljaro มีความหมายเหมือนกันทุกประการ ทั้งสองถูกต้อง แต่สร้างขึ้นตามหลักการที่ต่างกัน อย่างไรก็ตาม โดยทั่วไปคำประกอบพบบ่อยกว่าและเป็นพื้นฐานกว่า ในที่สุดคำประกอบ jarmilo จึงเป็นที่นิยมมากกว่า</p></div></div>
 <div class="row p"><div lang="eo"><p>Oni ankaŭ uzas "vortigitajn" frazetojn kiel antaŭelementojn de kombinoj. Plej ofte la ĉefelemento estas sufikso:</p></div><div lang="th"><p>วลีที่ "สร้างเป็นคำแล้ว" ยังใช้เป็นหน่วยหน้าของคำผสมได้ด้วย ส่วนใหญ่หน่วยหลักจะเป็นปัจจัย:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>la sama ideo → [sama ideo]-AN-O → samideano<ul><li>la sama ideo → samideano</li></ul></li></ul></div><div lang="th"><ul><li>la sama ideo → [sama ideo]-AN-O → samideano<ul><li>la sama ideo → samideano (ผู้มีอุดมการณ์เดียวกัน)</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  = speco de ano, nome ano de la sama ideo
-- altaj montoj → [altaj montoj]-AR-O → altmontaro
-   - altaj montoj → altmontaro</p></div><div lang="th"><p>  = สมาชิกชนิดหนึ่ง คือสมาชิกของอุดมการณ์เดียวกัน
-- altaj montoj → [altaj montoj]-AR-O → altmontaro
-   - altaj montoj → altmontaro (เทือกเขาสูง)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = aro de altaj montoj
-- sub (la) maro → [sub maro]-ŜIP-O → submarŝipo
-   - sub (la) maro → submarŝipo</p></div><div lang="th"><p>  = กลุ่มของภูเขาสูง
-- sub (la) maro → [sub maro]-ŜIP-O → submarŝipo
-   - sub (la) maro → submarŝipo (เรือดำน้ำ)</p></div></div>
-<div class="row p"><div lang="eo"><p>  = ŝipo, kiu povas iri sub la mara supraĵo
-- en liton → [en liton]-IG-I → enlitigi
-   - en liton → enlitigi</p></div><div lang="th"><p>  = เรือที่ไปใต้ผิวน้ำทะเลได้
-- en liton → [en liton]-IG-I → enlitigi
-   - en liton → enlitigi (พาเข้านอน)</p></div></div>
+<div class="row p"><div lang="eo"><p>  = speco de ano, nome ano de la sama ideo</p></div><div lang="th"><p>  = สมาชิกชนิดหนึ่ง คือสมาชิกของอุดมการณ์เดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>altaj montoj → [altaj montoj]-AR-O → altmontaro<ul><li>altaj montoj → altmontaro</li></ul></li></ul></div><div lang="th"><ul><li>altaj montoj → [altaj montoj]-AR-O → altmontaro<ul><li>altaj montoj → altmontaro (เทือกเขาสูง)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = aro de altaj montoj</p></div><div lang="th"><p>  = กลุ่มของภูเขาสูง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>sub (la) maro → [sub maro]-ŜIP-O → submarŝipo<ul><li>sub (la) maro → submarŝipo</li></ul></li></ul></div><div lang="th"><ul><li>sub (la) maro → [sub maro]-ŜIP-O → submarŝipo<ul><li>sub (la) maro → submarŝipo (เรือดำน้ำ)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  = ŝipo, kiu povas iri sub la mara supraĵo</p></div><div lang="th"><p>  = เรือที่ไปใต้ผิวน้ำทะเลได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>en liton → [en liton]-IG-I → enlitigi<ul><li>en liton → enlitigi</li></ul></li></ul></div><div lang="th"><ul><li>en liton → [en liton]-IG-I → enlitigi<ul><li>en liton → enlitigi (พาเข้านอน)</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  = "igi en liton", meti en liton</p></div><div lang="th"><p>  = "ทำให้อยู่ในเตียง" วางลงในเตียง</p></div></div>
 <div class="row p"><div lang="eo"><p>Pli ekstrema kaj pli malofta formo de kunmetado estas vortigo de citaĵoj. En tia vortfarado, kiu estas speco de frazetvortigo, oni faras vorton el tuta eldiro (efektiva aŭ imaga). Oni tiam konservas ĉiam la plenajn vortojn de la origina citaĵo kune kun ĉiuj finaĵoj: "Vivu!" → [vivu]-(krii)-I → vivui = krii "vivu!", saluti iun per la krio "vivu!". Rimarku, ke la U-finaĵo restas. Ordinaraj vortoj ne povas havi du vortklasajn finaĵojn unu post la alia. Sed vivui ne estas ordinara vorto. Ĝi estas vortigo de citaĵo, kaj la U-finaĵo estas nepre necesa por la signifo. "Ne forgesu min!" → [ne forgesu min]-(floro)-O → neforgesumino = la florspeco miozoto (la nomon kaŭzis la blua koloro de la miozotoj, kiu estas simbolo de ama fideleco)</p></div><div lang="th"><p>รูปแบบการประสมคำที่สุดโต่งกว่าและพบน้อยกว่าคือการสร้างคำจากคำพูดที่ยกมา ในการสร้างคำแบบนี้ ซึ่งเป็นการสร้างคำจากวลีชนิดหนึ่ง จะสร้างคำจากถ้อยคำทั้งหมด (ที่มีอยู่จริงหรือที่สมมุติขึ้น) โดยคงคำเต็มของคำพูดเดิมไว้เสมอพร้อมตัวลงท้ายทั้งหมด: "Vivu!" → [vivu]-(krii)-I → vivui = ร้องว่า "vivu!" (ทรงพระเจริญ!) ทักทายใครบางคนด้วยการร้องว่า "vivu!" สังเกตว่าตัวลงท้าย -U ยังคงอยู่ คำธรรมดาไม่สามารถมีตัวลงท้ายบอกชนิดของคำสองตัวติดกันได้ แต่ vivui ไม่ใช่คำธรรมดา เป็นคำที่สร้างจากคำพูดที่ยกมา และตัวลงท้าย -U จำเป็นต่อความหมายอย่างยิ่ง "Ne forgesu min!" → [ne forgesu min]-(floro)-O → neforgesumino = ดอกไม้ชนิด forget-me-not (ชื่อนี้มาจากสีน้ำเงินของดอก ซึ่งเป็นสัญลักษณ์ของความรักที่ซื่อสัตย์)</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="afiksoj"></a>Afiksoj</h2></div><div lang="th"><h2>หน่วยคำเติม</h2></div></div>
+<a id="afiksoj"></a><div class="row h2"><div lang="eo"><h2>Afiksoj</h2></div><div lang="th"><h2>หน่วยคำเติม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Malgranda grupo de radikoj (ĉirkaŭ 40) nomiĝas <strong>afiksoj</strong>. Ili estas radikoj, kiujn oni uzas ĉefe en kunmetitaj vortoj. Kelkaj estas <strong><a href="29_sufiksoj.html">sufiksoj</a></strong> – postafiksoj. Ili aperas post aliaj radikoj. Aliaj estas <strong><a href="30_prefiksoj.html">prefiksoj</a></strong> – antaŭafiksoj. Ili aperas antaŭ aliaj radikoj.</p></div><div lang="th"><p>รากคำกลุ่มเล็ก ๆ (ประมาณ 40 ตัว) เรียกว่า<strong>หน่วยคำเติม</strong> เป็นรากคำที่ใช้ในคำประสมเป็นหลัก บางตัวเป็น<strong><a href="29_sufiksoj.html">ปัจจัย</a></strong> คือหน่วยคำเติมหลัง ซึ่งปรากฏหลังรากคำอื่น บางตัวเป็น<strong><a href="30_prefiksoj.html">อุปสรรค</a></strong> คือหน่วยคำเติมหน้า ซึ่งปรากฏหน้ารากคำอื่น</p></div></div>
 <div class="row p"><div lang="eo"><p>Precipe la tradicio decidis, kiuj radikoj nomiĝas afiksoj. Oni povus tamen diri, ke <strong>afikso estas radiko, por kiu validas specialaj reguloj en la vortfarado</strong>. Iuj el la tradiciaj afiksoj estas laŭ tiu difino ordinaraj radikoj. En la ĉi-antaŭaj klarigoj de ordinara vortfarado estis kelkaj ekzemploj kun radikoj, kiujn oni tradicie nomas afiksoj.</p></div><div lang="th"><p>ธรรมเนียมเป็นตัวกำหนดเป็นหลักว่ารากคำใดเรียกว่าหน่วยคำเติม แต่อาจกล่าวได้ว่า<strong>หน่วยคำเติมคือรากคำที่มีกฎพิเศษในการสร้างคำ</strong> ตามนิยามนี้ หน่วยคำเติมตามธรรมเนียมบางตัวเป็นรากคำธรรมดา ในคำอธิบายการสร้างคำธรรมดาข้างต้นก็มีตัวอย่างบางส่วนที่ใช้รากคำซึ่งตามธรรมเนียมเรียกว่าหน่วยคำเติม</p></div></div>
 <div class="row p"><div lang="eo"><p>Plej multaj el la sufiksoj funkcias kiel ĉefelemento de kombino. Tio, kio staras antaŭ la sufikso, estas preciziga antaŭelemento. Sed por plej multaj sufiksoj ekzistas ia speciala regulo, kiu limigas la eblajn rilatojn inter la ĉefelemento kaj la antaŭelemento. Por ordinaraj radikoj ne ekzistas tiaj limigoj.</p></div><div lang="th"><p>ปัจจัยส่วนใหญ่ทำหน้าที่เป็นหน่วยหลักของคำผสม สิ่งที่อยู่หน้าปัจจัยคือหน่วยหน้าที่ระบุความหมายให้ชัด แต่ปัจจัยส่วนใหญ่มีกฎพิเศษบางอย่างที่จำกัดความสัมพันธ์ที่เป็นไปได้ระหว่างหน่วยหลักกับหน่วยหน้า สำหรับรากคำธรรมดาไม่มีข้อจำกัดแบบนี้</p></div></div>
@@ -292,7 +271,8 @@ vaporŝipo = "เรือที่เคลื่อนที่ด้วยไ
 <div class="row p"><div lang="eo"><p>Iuj radikoj, kiujn oni ordinare ne klasas kiel afiksojn, tamen iasence kondutas simile kiel prefiksoj aŭ sufiksoj. Oni povas ilin nomi <strong><a href="31_afiksecaj_elementoj.html">afiksecaj elementoj</a></strong>.</p></div><div lang="th"><p>รากคำบางตัวที่ตามปกติไม่ได้จัดเป็นหน่วยคำเติม แต่ในแง่หนึ่งก็มีลักษณะการใช้คล้ายอุปสรรคหรือปัจจัย อาจเรียกว่า<strong><a href="31_afiksecaj_elementoj.html">หน่วยที่มีลักษณะเหมือนหน่วยคำเติม</a></strong></p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="27_vortordo.html">← <span lang="eo">27 Vortordo</span><span lang="th">27 การเรียงลำดับคำ</span></a><a rel="next" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

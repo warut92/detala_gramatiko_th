@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>7 Adverboj · 7 กริยาวิเศษณ์ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -74,11 +87,8 @@
 <div class="row h2"><div lang="eo"><h2>Uzo de adverboj</h2></div><div lang="th"><h2>การใช้กริยาวิเศษณ์</h2></div></div>
 <div class="row p"><div lang="eo"><p>Adverbo povas roli kiel adjekto de verbo:</p></div><div lang="th"><p>กริยาวิเศษณ์สามารถทำหน้าที่เป็นส่วนขยายภาคแสดงของกริยาได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili manĝas <strong>rapide</strong>.<ul><li>Ili manĝas rapide.</li></ul></li></ul></div><div lang="th"><ul><li>Ili manĝas <strong>rapide</strong>.<ul><li>พวกเขากินอย่างรวดเร็ว</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Rapide estas adjekto de manĝas, kaj montras la manieron de manĝado.
-- <strong>Urbe</strong> troviĝas multaj restoracioj.
-   - Urbe troviĝas multaj restoracioj.</p></div><div lang="th"><p>  Rapide เป็นส่วนขยายภาคแสดงของ manĝas ซึ่งแสดงลักษณะวิธีการของการกิน
-- <strong>Urbe</strong> troviĝas multaj restoracioj.
-   - ในเมืองมีภัตตาคารมากมาย</p></div></div>
+<div class="row p"><div lang="eo"><p>  Rapide estas adjekto de manĝas, kaj montras la manieron de manĝado.</p></div><div lang="th"><p>  Rapide เป็นส่วนขยายภาคแสดงของ manĝas ซึ่งแสดงลักษณะวิธีการของการกิน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Urbe</strong> troviĝas multaj restoracioj.<ul><li>Urbe troviĝas multaj restoracioj.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Urbe</strong> troviĝas multaj restoracioj.<ul><li>ในเมืองมีภัตตาคารมากมาย</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Urbe estas adjekto de troviĝas, kaj montras la lokon de la troviĝado.</p></div><div lang="th"><p>  Urbe เป็นส่วนขยายภาคแสดงของ troviĝas ซึ่งแสดงสถานที่ที่พบภัตตาคาร</p></div></div>
 <div class="row p"><div lang="eo"><p>Adverba adjekto povas ankaŭ rilati al tuta frazo:</p></div><div lang="th"><p>ส่วนขยายภาคแสดงที่เป็นกริยาวิเศษณ์สามารถขยายประโยคทั้งประโยคได้เช่นกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kompreneble</strong> mi iros.<ul><li>Kompreneble mi iros.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kompreneble</strong> mi iros.<ul><li>ฉันจะไปอย่างแน่นอน</li></ul></li></ul></div></div>
@@ -89,18 +99,16 @@
 <div class="row item"><div lang="eo"><ul><li>Ili revenos <strong>treege</strong> baldaŭ.<ul><li>Ili revenos treege baldaŭ.</li></ul></li></ul></div><div lang="th"><ul><li>Ili revenos <strong>treege</strong> baldaŭ.<ul><li>พวกเขาจะกลับมาอย่างเร็วที่สุด</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Adverbo povas ankaŭ esti <a href="12-01_nominativo.html#predikativo">predikativa priskribo de infinitiva verbo aŭ de subfrazo</a>:</p></div><div lang="th"><p>กริยาวิเศษณ์สามารถทำหน้าที่เป็น<a href="12-01_nominativo.html#predikativo">ส่วนขยายผ่านทางกริยาของกริยาสภาวมาลาหรืออนุประโยค</a>:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Estas <strong>amuze</strong> labori.<ul><li>Estas amuze labori.</li></ul></li></ul></div><div lang="th"><ul><li>Estas <strong>amuze</strong> labori.<ul><li>เป็นการทำงานที่สนุก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Amuze priskribas la vorton labori.
-- Multe maĉi estas <strong>necese</strong> por bona digesto.
-   - Multe maĉi estas necese por bona digesto.</p></div><div lang="th"><p>  Amuze ขยายคำกริยา labori
-- Multe maĉi estas <strong>necese</strong> por bona digesto.
-   - การเคี้ยวมาก ๆ จำเป็นสำหรับการย่อยที่ดี</p></div></div>
+<div class="row p"><div lang="eo"><p>  Amuze priskribas la vorton labori.</p></div><div lang="th"><p>  Amuze ขยายคำกริยา labori</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Multe maĉi estas <strong>necese</strong> por bona digesto.<ul><li>Multe maĉi estas necese por bona digesto.</li></ul></li></ul></div><div lang="th"><ul><li>Multe maĉi estas <strong>necese</strong> por bona digesto.<ul><li>การเคี้ยวมาก ๆ จำเป็นสำหรับการย่อยที่ดี</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Adjektivoj kaj adverboj estas tre similaj. La afero, kiun oni volas priskribi, decidas, ĉu oni uzu adjektivon aŭ adverbon.</p></div><div lang="th"><p>คุณศัพท์และกริยาวิเศษณ์มีความคล้ายกันอย่างมาก ฉะนั้นต้องพิจารณาให้ดีว่าเราต้องการจะขยายคำไหนและจะต้องใช้คำคุณศัพท์หรือกริยาวิเศษณ์</p></div></div>
 <div class="row p"><div lang="eo"><p><a href="20_kvantaj_vortoj.html">Kvantaj adverboj povas esti uzataj kvazaŭ ili estus substantivoj</a>: Tie loĝas <strong>multe</strong> (= multo) da stranguloj.</p></div><div lang="th"><p><a href="20_kvantaj_vortoj.html">กริยาวิเศษณ์ที่แสดงปริมาณสามรถใช้ได้ราวกับว่าคำนั้นเป็นคำนาม</a>: Tie loĝas <strong>multe</strong> (= multo) da stranguloj.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="adverbecaj-vortetoj"></a>Adverbecaj vortetoj</h2></div><div lang="th"><h2>กริยาวิเศษณ์จุลศัพท์</h2></div></div>
-<div class="row p"><div lang="eo"><p>Iuj el la vortetoj en Esperanto povas roli adverbece en frazo, sed ili ne havas E-finaĵon. Tiaj estas <a href="13_tabelvortoj.html">la tabelvortoj je E, EL, OM, AM kaj AL</a>, <a href="16_komparado.html">la vortetoj pli kaj plej</a>, <a href="17_negacio.html">la vorteto ne</a>, la vortetoj ĉi, for, ankoraŭ, baldaŭ, hodiaŭ, hieraŭ, morgaŭ, jam, ĵus, nun, plu, tuj, ajn, almenaŭ, ankaŭ, apenaŭ, des, do, eĉ, ja, jen, jes, ju, kvazaŭ, mem, nur, preskaŭ, tamen, tre kaj tro. Adverbecaj vortetoj principe estas adverboj, sed en tiu ĉi gramatiko ili estas nomataj <strong>adverbecaj vortetoj</strong> por klare distingi ilin de tiuj adverboj, kiuj havas E-finaĵon.</p></div><div lang="th"><p>คำจุลศัพท์บางคำในภาษาเอเปรันโตสามารถทำหน้าที่เหมือนกริยาวิเศษณ์ในประโยค แต่คำเหล่านี้จะไม่มีตัวลงท้าย -E ซึ่งก็คือ  <a href="13_tabelvortoj.html">คำตารางในกลุ่ม E, EL, OM, AM และ AL</a>, <a href="16_komparado.html">คำจุลศัพท์ pli และ plej</a>, <a href="17_negacio.html">คำจุลศัพท์ ne</a>, คำจุลศัพท์ ĉi, for, ankoraŭ, baldaŭ, hodiaŭ, hieraŭ, morgaŭ, jam, ĵus, nun, plu, tuj, ajn, almenaŭ, ankaŭ, apenaŭ, des, do, eĉ, ja, jen, jes, ju, kvazaŭ, mem, nur, preskaŭ, tamen, tre และ tro โดยหลักแล้วกริยาวิาศษณ์จุลศัพท์จะเป็นกริยาวิเศษณ์ปกติทั่วไป แต่ในหลักไวยากรณ์นี้เราจะเรียกว่า <strong>กริยาวิเศษณ์จุลศัพท์</strong> จุดประสงค์เพื่อสำหรับการแบ่งแยกความแตกต่างระหว่างกริยาวิเศษณ์ที่มีตัวลงท้าย -E</p></div></div>
+<a id="adverbecaj-vortetoj"></a><div class="row h2"><div lang="eo"><h2>Adverbecaj vortetoj</h2></div><div lang="th"><h2>กริยาวิเศษณ์จุลศัพท์</h2></div></div>
+<div class="row p"><div lang="eo"><p>Iuj el la vortetoj en Esperanto povas roli adverbece en frazo, sed ili ne havas E-finaĵon. Tiaj estas <a href="13_tabelvortoj.html">la tabelvortoj je E, EL, OM, AM kaj AL</a>, <a href="16_komparado.html">la vortetoj pli kaj plej</a>, <a href="17_negacio.html">la vorteto ne</a>, la vortetoj ĉi, for, ankoraŭ, baldaŭ, hodiaŭ, hieraŭ, morgaŭ, jam, ĵus, nun, plu, tuj, ajn, almenaŭ, ankaŭ, apenaŭ, des, do, eĉ, ja, jen, jes, ju, kvazaŭ, mem, nur, preskaŭ, tamen, tre kaj tro. Adverbecaj vortetoj principe estas adverboj, sed en tiu ĉi gramatiko ili estas nomataj <strong>adverbecaj vortetoj</strong> por klare distingi ilin de tiuj adverboj, kiuj havas E-finaĵon.</p></div><div lang="th"><p>คำจุลศัพท์บางคำในภาษาเอสเปรันโตสามารถทำหน้าที่เหมือนกริยาวิเศษณ์ในประโยค แต่คำเหล่านี้จะไม่มีตัวลงท้าย -E ซึ่งก็คือ  <a href="13_tabelvortoj.html">คำตารางในกลุ่ม E, EL, OM, AM และ AL</a>, <a href="16_komparado.html">คำจุลศัพท์ pli และ plej</a>, <a href="17_negacio.html">คำจุลศัพท์ ne</a>, คำจุลศัพท์ ĉi, for, ankoraŭ, baldaŭ, hodiaŭ, hieraŭ, morgaŭ, jam, ĵus, nun, plu, tuj, ajn, almenaŭ, ankaŭ, apenaŭ, des, do, eĉ, ja, jen, jes, ju, kvazaŭ, mem, nur, preskaŭ, tamen, tre และ tro โดยหลักแล้วกริยาวิาศษณ์จุลศัพท์จะเป็นกริยาวิเศษณ์ปกติทั่วไป แต่ในหลักไวยากรณ์นี้เราจะเรียกว่า <strong>กริยาวิเศษณ์จุลศัพท์</strong> จุดประสงค์เพื่อสำหรับการแบ่งแยกความแตกต่างระหว่างกริยาวิเศษณ์ที่มีตัวลงท้าย -E</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="06_adjektivoj.html">← <span lang="eo">6 Adjektivoj</span><span lang="th">6 คำคุณศัพท์</span></a><a rel="next" href="08_singularo_pluralo.html"><span lang="eo">8 Singularo kaj pluralo</span><span lang="th">8 เอกพจน์และพหูพจน์</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>9 Artikolo kaj aliaj difiniloj · 9 คำนำหน้านามและคำกำหนดอื่น ๆ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,14 +65,14 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>9 Artikolo kaj aliaj difiniloj</h1></div><div lang="th"><h1>9 คำนำหน้านามและคำกำหนดอื่น ๆ</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/difiniloj" target="_blank" rel="noopener">https://lernu.net/gramatiko/difiniloj</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/difiniloj" target="_blank" rel="noopener">https://lernu.net/gramatiko/difiniloj</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Difiniloj estas vortetoj, kiujn oni metas antaŭ substantiva frazparto por difini la identecon de la afero. La plej grava difinilo estas la difina artikolo la.</p></div><div lang="th"><p>คำนำหน้านามเป็นประเภทคำจุลศัพท์ (หรือคำอนุภาค) ซึ่งจะวางไว้หน้าวลีที่มีความเป็นคำนามเพื่อบงชี้ลักษณะของคำนามนั้น สำหรับคำนำหน้านามที่สำคัญที่สุดก็คือ คำนำหน้านามชี้เฉพาะ la</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="la"></a>La — difina artikolo</h2></div><div lang="th"><h2>La — คำนำหน้านามชี้เฉพาะ</h2></div></div>
+<a id="la"></a><div class="row h2"><div lang="eo"><h2>La — difina artikolo</h2></div><div lang="th"><h2>La — คำนำหน้านามชี้เฉพาะ</h2></div></div>
 <div class="row p"><div lang="eo"><p>La vorteto la montras, ke oni parolas pri <strong>certa afero, kiun konas la alparolata persono</strong>.</p></div><div lang="th"><p>คำนำหน้านาม la ระบุให้เห็นว่าผู้พูดกำลังกล่าวถึง <strong>สิ่งที่ผู้ฟังรู้อยู่แล้วว่าคืออะไร</strong></p></div></div>
 <div class="row p"><div lang="eo"><p>Oni ne aldonas finaĵojn al la, nek J, nek N:</p></div><div lang="th"><p>เราจะไม่เติมอักษรลงท้ายให้กับ la ไม่ว่าจะเป็น J หรือ N:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>la domo = tiu de vi konata domo</li></ul></div><div lang="th"><ul><li>la domo = บ้านหลังนั้น</li></ul></div></div>
@@ -77,45 +90,24 @@
 <div class="row p"><div lang="eo"><p>Foresto de la (aŭ alia difinilo) signifas, ke la parolanto supozas, ke la alparolato ne konas la aferon. Manko de difinilo signifas pli-malpli "vi ne scias, pri kiu(j) mi parolas". Manko de difinilo ankaŭ povas signifi, ke la identeco ne gravas. Neuzo de la estas do same grava kiel uzo de la.</p></div><div lang="th"><p>การละคำนำหน้านาม la (หรือคำนำหน้าอื่น ๆ) จะบ่งชี้ว่าผู้พูดคาดว่าผู้ฟังนั้นยังไม่รู้ในสิ่งที่ผู้พูดพูดมาก่อน การละคำนำหน้านี้จะให้ความหมายว่า "ผู้ฟังยังไม่รู้เรื่องที่ผู้พูดพูดมาก่อน" ดังนั้นการละคำนำหน้านาม la ก็สำคัญพอ
 ๆ กับการใช้คำนำหน้านาม la</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La rozo</strong> apartenas al Teodoro.<ul><li>La rozo apartenas al Teodoro.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La rozo</strong> apartenas al Teodoro.<ul><li>ดอกกุหลาบเป็นของเทโอดอร์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La parolanto supozas, ke la aŭskultanto povas kompreni, pri kiu rozo temas.
-- Al Teodoro apartenas <strong>rozo</strong>.
-   - Al Teodoro apartenas rozo.</p></div><div lang="th"><p>  ผู้พูดคาดว่าผู้ฟังสามารถเข้าใจได้ว่าดอกกุหลาบนั้นเป็นของใคร/ดอกไหน
-- Al Teodoro apartenas <strong>rozo</strong>.
-   - เทโอดอร์เป็นเจ้าของดอกกุหลาบ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Nun temas pri rozo, kiun la aŭskultanto ne konas.
-- <strong>Domo</strong> brulas!
-   - Domo brulas!</p></div><div lang="th"><p>  ตอนนี้เป็นเรื่องเกี่ยวกับดอกกุหลาบที่ผู้ฟังยังไม่รู้ว่าเป็นดอกไหน
-- <strong>Domo</strong> brulas!
-   - ไฟไหม้บ้าน!</p></div></div>
-<div class="row p"><div lang="eo"><p>  Individua domo brulas, sed la parolanto ne estas certa, ĉu la aŭskultanto scias, pri kiu domo temas, aŭ eble la parolanto eĉ mem ne scias, kiu domo brulas.
-- <strong>La domo</strong> brulas!
-   - La domo brulas!</p></div><div lang="th"><p>  บ้านกำลังถูกไฟไหม้ แต่ผู้พูดนั้นยังไม่แน่ใจว่า ผู้ฟังรู้หรือไม่ว่าบ้านที่กำลังถูกไฟไหม้นั้นเป็นของใคร/เป็นบ้านหลังไหน หรืออาจเป็นเพราะว่าผู้พูดเองไม่รู้ว่าบ้านหลังไหน
-- <strong>La domo</strong> brulas!
-   - ไฟไหม้บ้าน!</p></div></div>
-<div class="row p"><div lang="eo"><p>  La parolanto volas informi, ke nun brulas tiu certa domo, kiun la aŭskultanto supozeble konas (eble lia hejmo).
-- Venis <strong>multaj gastoj</strong> al via festo, ĉu ne?
-   - Venis multaj gastoj al via festo, ĉu ne?</p></div><div lang="th"><p>  ผู้พูดต้องการให้เราทาบว่าบ้านหลังหนึ่งกำลังถูกไฟไหม้ ซึ่งบ้านหลังนั้นผู้ฟังน่าจะรู้จัก (อาจจะเป็นบ้านของเขาเองก็เป็นได้)
-- Venis <strong>multaj gastoj</strong> al via festo, ĉu ne?
-   - มีแขกมากมายมาเยือนงานเลี้ยงของคุณ, มิใช่หรือ?</p></div></div>
+<div class="row p"><div lang="eo"><p>  La parolanto supozas, ke la aŭskultanto povas kompreni, pri kiu rozo temas.</p></div><div lang="th"><p>  ผู้พูดคาดว่าผู้ฟังสามารถเข้าใจได้ว่าดอกกุหลาบนั้นเป็นของใคร/ดอกไหน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Al Teodoro apartenas <strong>rozo</strong>.<ul><li>Al Teodoro apartenas rozo.</li></ul></li></ul></div><div lang="th"><ul><li>Al Teodoro apartenas <strong>rozo</strong>.<ul><li>เทโอดอร์เป็นเจ้าของดอกกุหลาบ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Nun temas pri rozo, kiun la aŭskultanto ne konas.</p></div><div lang="th"><p>  ตอนนี้เป็นเรื่องเกี่ยวกับดอกกุหลาบที่ผู้ฟังยังไม่รู้ว่าเป็นดอกไหน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Domo</strong> brulas!<ul><li>Domo brulas!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Domo</strong> brulas!<ul><li>ไฟไหม้บ้าน!</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Individua domo brulas, sed la parolanto ne estas certa, ĉu la aŭskultanto scias, pri kiu domo temas, aŭ eble la parolanto eĉ mem ne scias, kiu domo brulas.</p></div><div lang="th"><p>  บ้านกำลังถูกไฟไหม้ แต่ผู้พูดนั้นยังไม่แน่ใจว่า ผู้ฟังรู้หรือไม่ว่าบ้านที่กำลังถูกไฟไหม้นั้นเป็นของใคร/เป็นบ้านหลังไหน หรืออาจเป็นเพราะว่าผู้พูดเองไม่รู้ว่าบ้านหลังไหน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La domo</strong> brulas!<ul><li>La domo brulas!</li></ul></li></ul></div><div lang="th"><ul><li><strong>La domo</strong> brulas!<ul><li>ไฟไหม้บ้าน!</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La parolanto volas informi, ke nun brulas tiu certa domo, kiun la aŭskultanto supozeble konas (eble lia hejmo).</p></div><div lang="th"><p>  ผู้พูดต้องการให้เราทาบว่าบ้านหลังหนึ่งกำลังถูกไฟไหม้ ซึ่งบ้านหลังนั้นผู้ฟังน่าจะรู้จัก (อาจจะเป็นบ้านของเขาเองก็เป็นได้)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Venis <strong>multaj gastoj</strong> al via festo, ĉu ne?<ul><li>Venis multaj gastoj al via festo, ĉu ne?</li></ul></li></ul></div><div lang="th"><ul><li>Venis <strong>multaj gastoj</strong> al via festo, ĉu ne?<ul><li>มีแขกมากมายมาเยือนงานเลี้ยงของคุณ, มิใช่หรือ?</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La gastoj ja estis certaj individuoj, sed ĉi tie la frazparto multaj gastoj nur servas por informi pri la kvanto de gastoj. Ilia individua aŭ grupa identeco ne gravas.</p></div><div lang="th"><p>  แขกที่มาในงานเลี้ยงนั้นแสดงลักษณะตัวบุคคลที่แน่นอน แต่สำหรับวลี multaj gastoj จะแสดงเพียงลักษณะจำนวนของแขกที่มาเท่านั้น การบ่งชี้ความชี้เฉพาะนั้นจึงไม่สำคัญ</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Antaŭe menciita</h4></div><div lang="th"><h4>กล่าวถึงแล้ว</h4></div></div>
 <div class="row p"><div lang="eo"><p>Normale io estas konata, ĉar oni jam antaŭe menciis ĝin. La tiam signifas, ke oni denove mencias ion jam antaŭe priparolitan. Neuzado de la signifas, ke oni enkondukas en la rakonton ion novan:</p></div><div lang="th"><p>โดยปกติแล้วหากสิ่งใดได้ถูกกล่าวถึงแล้ว มักจะเรียกว่าเป็นสิ่งที่รู้จักแล้ว (ในทางไวยากรณ์) ดังนั้น la จะให้บ่งบอกว่าสิ่งนั้นได้ถูกกล่าวถึงแล้ว และสำหรับการละการใช้ la นั้นก็จะเป็นการบ่งบอกว่าสิ่งนั้นเป็นสิ่งใหม่หรือเรื่องใหม่</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi havas <strong>grandan domon</strong>. <strong>La domo</strong> havas du etaĝojn.<ul><li>Mi havas grandan domon. La domo havas du etaĝojn.</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas <strong>grandan domon</strong>. <strong>La domo</strong> havas du etaĝojn.<ul><li>ฉันมีบ้านหลังใหญ่ บ้าน(หลังที่กล่าวไป)มีสองชั้น</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ĉe la unua mencio la aŭskultanto ankoraŭ ne scias, pri kiu domo temas. Tial la parolanto ne uzas la. Ĉe la dua mencio la parolanto aldonas la por montri, ke temas pri la ĵus menciita domo. Se li tiam ne uzus la, la aŭskultanto devus supozi, ke temas pri alia domo ol la ĵus menciita aŭ pri domo ĝenerale (ĉiu ajn domo).
-- En tiu ĉi skatolo estas <strong>frukto</strong>. <strong>La frukto</strong> estas ronda.
-   - En tiu ĉi skatolo estas frukto. La frukto estas ronda.</p></div><div lang="th"><p>  ในการกล่าวถึงครั้งแรกผู้ฟังยังไม่ทราบว่าเป็นบ้านของใคร ดังนั้นผู้พูดยังคงไม่ใช้ la ในการกล่าวครั้งที่สองผู้พูดใช้ la เพื่อเป็นการบ่งชี้ว่าเป็นการกล่าวถึงบ้านหลังที่เพิ่งพูดไป หากผู้พูดไม่ใช้ la ผู้ฟังอาจจะเดาว่าเป็นบ้านหลังอื่นที่ไม่ใช้บ้านหลังที่พูดหรือเป็นการพูดถึงบ้านทั่วไป
-- En tiu ĉi skatolo estas <strong>frukto</strong>. <strong>La frukto</strong> estas ronda.
-   - ในกล่องนี้มีผลไม้ ผลไม้นั้นกลม</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unue frukto (sen la) enkondukas novan aferon. La aŭskultanto do scias, ke ekzistas frukto en la skatolo. Poste la parolanto povas daŭrigi paroli pri tiu sama frukto per la vortoj la frukto.
-- Mi havas <strong>tri infanojn</strong>. <strong>La infanoj</strong> ofte ĝojigas min.
-   - Mi havas tri infanojn. La infanoj ofte ĝojigas min.</p></div><div lang="th"><p>  ขั้นแรก frukto (โดยไม่ใช้ la) แนะนำสิ่งใหม่ ๆ ผู้ฟังจึงรู้ว่ามี ผลไม้ ในกล่อง หลังจากนั้นผู้พูดสามารถพูดต่อเกี่ยวกับ ผลไม้ เดียวกันโดยใช้คำว่า la frukto
-- Mi havas <strong>tri infanojn</strong>. <strong>La infanoj</strong> ofte ĝojigas min.
-   - ฉันมีลูกสามคน ลูก ๆ มักทำให้ฉันดีใจเสมอ</p></div></div>
-<div class="row p"><div lang="eo"><p>  La montras, ke temas denove pri la jam menciitaj infanoj.
-- Sur la strato iris <strong>tri viroj</strong>. Ili aspektis kiel <strong>friponoj</strong>. Subite <strong>la tri friponoj</strong> malaperis en <strong>bankon</strong>. Ŝajnis, ke <strong>la banko</strong> estas prirabota.
-   - Sur la strato iris tri viroj. Ili aspektis kiel friponoj. Subite la tri friponoj malaperis en bankon. Ŝajnis, ke la banko estas prirabota.</p></div><div lang="th"><p>  La แสดงให้เห็นว่าเป็นการกล่าวถึงเด็ก ๆ ที่ได้กล่าวถึงไปแล้วก่อนหน้านี้
-- Sur la strato iris <strong>tri viroj</strong>. Ili aspektis kiel <strong>friponoj</strong>. Subite <strong>la tri friponoj</strong> malaperis en <strong>bankon</strong>. Ŝajnis, ke <strong>la banko</strong> estas prirabota.
-   - คนสามคนกำลังเดินอยู่บนถนน พวกเขาหน้าตาเหมือนโจร ทันใดนั้นสามโจรก็หายไปในธนาคาร ดูเหมือนว่าธนาคารกำลังจะถูกปล้น</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ĉe la unua mencio la aŭskultanto ankoraŭ ne scias, pri kiu domo temas. Tial la parolanto ne uzas la. Ĉe la dua mencio la parolanto aldonas la por montri, ke temas pri la ĵus menciita domo. Se li tiam ne uzus la, la aŭskultanto devus supozi, ke temas pri alia domo ol la ĵus menciita aŭ pri domo ĝenerale (ĉiu ajn domo).</p></div><div lang="th"><p>  ในการกล่าวถึงครั้งแรกผู้ฟังยังไม่ทราบว่าเป็นบ้านของใคร ดังนั้นผู้พูดยังคงไม่ใช้ la ในการกล่าวครั้งที่สองผู้พูดใช้ la เพื่อเป็นการบ่งชี้ว่าเป็นการกล่าวถึงบ้านหลังที่เพิ่งพูดไป หากผู้พูดไม่ใช้ la ผู้ฟังอาจจะเดาว่าเป็นบ้านหลังอื่นที่ไม่ใช้บ้านหลังที่พูดหรือเป็นการพูดถึงบ้านทั่วไป</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>En tiu ĉi skatolo estas <strong>frukto</strong>. <strong>La frukto</strong> estas ronda.<ul><li>En tiu ĉi skatolo estas frukto. La frukto estas ronda.</li></ul></li></ul></div><div lang="th"><ul><li>En tiu ĉi skatolo estas <strong>frukto</strong>. <strong>La frukto</strong> estas ronda.<ul><li>ในกล่องนี้มีผลไม้ ผลไม้นั้นกลม</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unue frukto (sen la) enkondukas novan aferon. La aŭskultanto do scias, ke ekzistas frukto en la skatolo. Poste la parolanto povas daŭrigi paroli pri tiu sama frukto per la vortoj la frukto.</p></div><div lang="th"><p>  ขั้นแรก frukto (โดยไม่ใช้ la) แนะนำสิ่งใหม่ ๆ ผู้ฟังจึงรู้ว่ามี ผลไม้ ในกล่อง หลังจากนั้นผู้พูดสามารถพูดต่อเกี่ยวกับ ผลไม้ เดียวกันโดยใช้คำว่า la frukto</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi havas <strong>tri infanojn</strong>. <strong>La infanoj</strong> ofte ĝojigas min.<ul><li>Mi havas tri infanojn. La infanoj ofte ĝojigas min.</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas <strong>tri infanojn</strong>. <strong>La infanoj</strong> ofte ĝojigas min.<ul><li>ฉันมีลูกสามคน ลูก ๆ มักทำให้ฉันดีใจเสมอ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La montras, ke temas denove pri la jam menciitaj infanoj.</p></div><div lang="th"><p>  La แสดงให้เห็นว่าเป็นการกล่าวถึงเด็ก ๆ ที่ได้กล่าวถึงไปแล้วก่อนหน้านี้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Sur la strato iris <strong>tri viroj</strong>. Ili aspektis kiel <strong>friponoj</strong>. Subite <strong>la tri friponoj</strong> malaperis en <strong>bankon</strong>. Ŝajnis, ke <strong>la banko</strong> estas prirabota.<ul><li>Sur la strato iris tri viroj. Ili aspektis kiel friponoj. Subite la tri friponoj malaperis en bankon. Ŝajnis, ke la banko estas prirabota.</li></ul></li></ul></div><div lang="th"><ul><li>Sur la strato iris <strong>tri viroj</strong>. Ili aspektis kiel <strong>friponoj</strong>. Subite <strong>la tri friponoj</strong> malaperis en <strong>bankon</strong>. Ŝajnis, ke <strong>la banko</strong> estas prirabota.<ul><li>คนสามคนกำลังเดินอยู่บนถนน พวกเขาหน้าตาเหมือนโจร ทันใดนั้นสามโจรก็หายไปในธนาคาร ดูเหมือนว่าธนาคารกำลังจะถูกปล้น</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Post la unua mencio de la tri viroj, kaj la informo, ke ili aspektas kiel friponoj, oni povas simple nomi ilin la (tri) friponoj. La frazparto la (tri) friponoj servas kiel okaza propra nomo de ĝuste tiuj tri viroj. Post la unua mencio de la banko oni povas nomi ĝin la banko.</p></div><div lang="th"><p>  หลังจากการกล่าวถึงผู้ชายทั้งสามครั้งแรก และข้อมูลที่พวกเขามีลักษณะเหมือนโจรแล้ว เราสามารถเรียกพวกเขาได้ง่าย ๆ ว่า la (tri) friponoj. ส่วนของประโยค la (tri) friponoj ทำหน้าที่เป็นชื่อเฉพาะสำหรับผู้ชายทั้งสามคนนี้ หลังจากการกล่าวถึงธนาคารครั้งแรก เราก็สามารถเรียกมันว่า la banko</p></div></div>
 <div class="row p"><div lang="eo"><p>Ne necesas uzi precize la samajn vortojn por povi paroli pri la sama afero kun la:</p></div><div lang="th"><p>ไม่จำเป็นต้องใช้คำเดียวกันเพื่อที่จะพูดถึงสิ่งเดียวกันด้วย la</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tre malproksime de ĉi tie loĝis reĝo, kiu havis <strong>dek unu filojn</strong> kaj unu filinon, Elizon. <strong>La dek unu fratoj</strong> iradis en la lernejon kun stelo sur la brusto kaj sabro ĉe la flanko.<ul><li>Tre malproksime de ĉi tie loĝis reĝo, kiu havis dek unu filojn kaj unu filinon, Elizon. La dek unu fratoj iradis en la lernejon kun stelo sur la brusto kaj sabro ĉe la flanko.</li></ul></li></ul></div><div lang="th"><ul><li>Tre malproksime de ĉi tie loĝis reĝo, kiu havis <strong>dek unu filojn</strong> kaj unu filinon, Elizon. <strong>La dek unu fratoj</strong> iradis en la lernejon kun stelo sur la brusto kaj sabro ĉe la flanko.<ul><li>ไกลจากที่นี่มีพระราชาองค์หนึ่งอาศัยอยู่ ซึ่งมีพระโอรสสิบเอ็ดพระองค์และพระธิดาหนึ่งพระองค์ชื่อเอลิซา พระโอรสทั้งสิบเอ็ดพระองค์ไปโรงเรียนโดยมีดาวประดับอยู่ที่หน้าอกและดาบพกอยู่ข้างตัว</li></ul></li></ul></div></div>
@@ -123,95 +115,56 @@
 <div class="row h4"><div lang="eo"><h4>Nerekte menciita, divenebla</h4></div><div lang="th"><h4>กล่าวถึงโดยอ้อม, สามารถคาดเดาได้</h4></div></div>
 <div class="row p"><div lang="eo"><p>Ofte io estas konata, ĉar alia antaŭe menciita afero komprenigas ĝian ekziston, aŭ ĉar la aŭskultanto havas la necesajn sciojn pri la mondo:</p></div><div lang="th"><p>บ่อยครั้งบางสิ่งเป็นที่รู้จัก เพราะสิ่งอื่นที่ถูกกล่าวถึงก่อนหน้านี้ช่วยให้เข้าใจถึงการมีอยู่ของมัน หรือเพราะผู้ฟังมีความรู้ที่จำเป็นเกี่ยวกับโลก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi aĉetis aŭton, sed <strong>la motoro</strong> ne funkcias.<ul><li>Mi aĉetis aŭton, sed la motoro ne funkcias.</li></ul></li></ul></div><div lang="th"><ul><li>Mi aĉetis aŭton, sed <strong>la motoro</strong> ne funkcias.<ul><li>ฉันซื้อรถมา แต่เครื่องยนต์ไม่ทำงาน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La motoro mem ne estas rekte menciita antaŭe, nur la aŭto, sed ĉar ĉiu aŭto normale havas motoron, la aŭskultanto povas kompreni, ke temas pri la motoro de la ĵus menciita aŭto. Oni povus ankaŭ diri ĝia motoro, kio estus eĉ pli klara.
-- Mi manĝas per <strong>la buŝo</strong> kaj flaras per <strong>la nazo</strong>.
-   - Mi manĝas per la buŝo kaj flaras per la nazo.</p></div><div lang="th"><p>  เครื่องยนต์ไม่ได้ถูกกล่าวถึงโดยตรงก่อนหน้านี้ มีแต่รถยนต์เท่านั้น แต่เนื่องจากรถยนต์ทุกคันปกติจะมีเครื่องยนต์ ผู้ฟังจึงสามารถเข้าใจได้ว่าหมายถึงเครื่องยนต์ของรถยนต์ที่เพิ่งกล่าวถึง นอกจากนี้ยังอาจกล่าวว่า ĝia motoro ซึ่งจะทำให้ชัดเจนยิ่งขึ้น
-- Mi manĝas per <strong>la buŝo</strong> kaj flaras per <strong>la nazo</strong>.
-   - ฉันกินด้วยปากและดมด้วยจมูก</p></div></div>
+<div class="row p"><div lang="eo"><p>  La motoro mem ne estas rekte menciita antaŭe, nur la aŭto, sed ĉar ĉiu aŭto normale havas motoron, la aŭskultanto povas kompreni, ke temas pri la motoro de la ĵus menciita aŭto. Oni povus ankaŭ diri ĝia motoro, kio estus eĉ pli klara.</p></div><div lang="th"><p>  เครื่องยนต์ไม่ได้ถูกกล่าวถึงโดยตรงก่อนหน้านี้ มีแต่รถยนต์เท่านั้น แต่เนื่องจากรถยนต์ทุกคันปกติจะมีเครื่องยนต์ ผู้ฟังจึงสามารถเข้าใจได้ว่าหมายถึงเครื่องยนต์ของรถยนต์ที่เพิ่งกล่าวถึง นอกจากนี้ยังอาจกล่าวว่า ĝia motoro ซึ่งจะทำให้ชัดเจนยิ่งขึ้น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi manĝas per <strong>la buŝo</strong> kaj flaras per <strong>la nazo</strong>.<ul><li>Mi manĝas per la buŝo kaj flaras per la nazo.</li></ul></li></ul></div><div lang="th"><ul><li>Mi manĝas per <strong>la buŝo</strong> kaj flaras per <strong>la nazo</strong>.<ul><li>ฉันกินด้วยปากและดมด้วยจมูก</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La aŭskultanto scias, ke la parolanto estas homo, kaj ke homo havas buŝon kaj nazon. La buŝo kaj la nazo do egalas al mia buŝo kaj mia nazo. Oni povus eble forlasi la, sed tiam iomete sonus kvazaŭ la parolanto dubus, ke la aŭskultanto scias, ke homo havas buŝon kaj nazon.</p></div><div lang="th"><p>  ผู้ฟังรู้ว่าผู้พูดเป็นมนุษย์ และมนุษย์มีปากและจมูก ดังนั้น La buŝo และ la nazo จึงเท่ากับ mia buŝo และ mia nazo อาจจะละ la ได้ แต่ในกรณีนั้นมันอาจจะฟังดูเหมือนผู้พูดสงสัยว่าผู้ฟังรู้ว่ามนุษย์มีปากและจมูก</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Plene priskribita</h4></div><div lang="th"><h4>อธิบายอย่างละเอียด</h4></div></div>
 <div class="row p"><div lang="eo"><p>Frazparto povas havi epitetojn aŭ suplementojn, kiuj komprenigas, pri kiu temas:</p></div><div lang="th"><p>ส่วนของประโยคอาจมีคำขยายหรือส่วนเพิ่มเติมที่ช่วยทำให้เข้าใจได้ว่าเกี่ยวกับอะไร:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Jen kuŝas <strong>la ĉapelo de la patro</strong>.<ul><li>Jen kuŝas la ĉapelo de la patro.</li></ul></li></ul></div><div lang="th"><ul><li>Jen kuŝas <strong>la ĉapelo de la patro</strong>.<ul><li>นี่หมวกของพ่อที่อยู่ที่นี่</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La suplemento de la patro klarigas, pri kiu ĉapelo temas. Oni subkomprenas, ke ekzistas nur unu ĉapelo de la patro. Se oni ne uzus la, oni do devus supozi, ke ĝi estas nur unu el pluraj ĉapeloj de la patro.
-- Por <strong>la hodiaŭa tago</strong> mi ricevis duoblan pagon.
-   - Por la hodiaŭa tago mi ricevis duoblan pagon.</p></div><div lang="th"><p>  คำขยาย de la patro ช่วยทำให้เข้าใจได้ว่าเกี่ยวกับหมวกของพ่อใบไหน หากไม่มีการใช้ la ก็จะต้องสมมติว่าเป็นแค่หมวกใบหนึ่งในหลายใบของพ่อ
-- Por <strong>la hodiaŭa tago</strong> mi ricevis duoblan pagon.
-   - สำหรับวันนี้ฉันได้รับค่าจ้างสองเท่า</p></div></div>
-<div class="row p"><div lang="eo"><p>  La epiteto hodiaŭa plene klarigas, pri kiu tago temas.
-- Mi redonas al vi <strong>la monon, kiun vi pruntis al mi</strong>.
-   - Mi redonas al vi la monon, kiun vi pruntis al mi.</p></div><div lang="th"><p>  คำขยาย hodiaŭa ช่วยทำให้เข้าใจได้อย่างชัดเจนว่าเกี่ยวกับวันที่วันนี้
-- Mi redonas al vi <strong>la monon, kiun vi pruntis al mi</strong>.
-   - ฉันคืนเงินให้คุณ ที่คุณยืมจากฉัน</p></div></div>
-<div class="row p"><div lang="eo"><p>  La subfrazo kiun vi pruntis al mi plene klarigas, pri kiu mono temas.
-- Mi vojaĝis al <strong>la urbo Pekino</strong>.
-   - Mi vojaĝis al la urbo Pekino.</p></div><div lang="th"><p>  อนุประโยค kiun vi pruntis al mi ช่วยทำให้เข้าใจได้อย่างชัดเจนว่าเกี่ยวกับเงินจำนวนไหน
-- Mi vojaĝis al <strong>la urbo Pekino</strong>.
-   - ฉันเดินทางไปยังเมืองปักกิ่ง</p></div></div>
+<div class="row p"><div lang="eo"><p>  La suplemento de la patro klarigas, pri kiu ĉapelo temas. Oni subkomprenas, ke ekzistas nur unu ĉapelo de la patro. Se oni ne uzus la, oni do devus supozi, ke ĝi estas nur unu el pluraj ĉapeloj de la patro.</p></div><div lang="th"><p>  คำขยาย de la patro ช่วยทำให้เข้าใจได้ว่าเกี่ยวกับหมวกของพ่อใบไหน หากไม่มีการใช้ la ก็จะต้องสมมติว่าเป็นแค่หมวกใบหนึ่งในหลายใบของพ่อ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Por <strong>la hodiaŭa tago</strong> mi ricevis duoblan pagon.<ul><li>Por la hodiaŭa tago mi ricevis duoblan pagon.</li></ul></li></ul></div><div lang="th"><ul><li>Por <strong>la hodiaŭa tago</strong> mi ricevis duoblan pagon.<ul><li>สำหรับวันนี้ฉันได้รับค่าจ้างสองเท่า</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La epiteto hodiaŭa plene klarigas, pri kiu tago temas.</p></div><div lang="th"><p>  คำขยาย hodiaŭa ช่วยทำให้เข้าใจได้อย่างชัดเจนว่าเกี่ยวกับวันที่วันนี้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi redonas al vi <strong>la monon, kiun vi pruntis al mi</strong>.<ul><li>Mi redonas al vi la monon, kiun vi pruntis al mi.</li></ul></li></ul></div><div lang="th"><ul><li>Mi redonas al vi <strong>la monon, kiun vi pruntis al mi</strong>.<ul><li>ฉันคืนเงินให้คุณ ที่คุณยืมจากฉัน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La subfrazo kiun vi pruntis al mi plene klarigas, pri kiu mono temas.</p></div><div lang="th"><p>  อนุประโยค kiun vi pruntis al mi ช่วยทำให้เข้าใจได้อย่างชัดเจนว่าเกี่ยวกับเงินจำนวนไหน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi vojaĝis al <strong>la urbo Pekino</strong>.<ul><li>Mi vojaĝis al la urbo Pekino.</li></ul></li></ul></div><div lang="th"><ul><li>Mi vojaĝis al <strong>la urbo Pekino</strong>.<ul><li>ฉันเดินทางไปยังเมืองปักกิ่ง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La nomo Pekino plene identigas la urbon.</p></div><div lang="th"><p>  ชื่อ Pekino เป็นการระบุชื่อเมืองอย่างเห็นได้ชัด</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Rekte vidata</h4></div><div lang="th"><h4>เห็นได้โดยตรง</h4></div></div>
 <div class="row p"><div lang="eo"><p>Afero povas esti konata pro tio, ke la aŭskultanto rekte vidas ĝin, aŭ alimaniere rimarkas ĝin:</p></div><div lang="th"><p>สิ่งต่าง ๆ อาจเป็นที่รู้จักได้เพราะผู้ฟังมองเห็นมันโดยตรง หรือสังเกตได้ด้วยวิธีอื่น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La domo</strong> estas vere bela.<ul><li>La domo estas vere bela.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La domo</strong> estas vere bela.<ul><li>บ้านหลังนี้สวยจริง ๆ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Tiel oni povas diri, kiam la interparolantoj ambaŭ vidas la domon.
-- <strong>La floroj</strong> odoras tre bone.
-   - La floroj odoras tre bone.</p></div><div lang="th"><p>  สามารถพูดแบบนี้ได้เมื่อผู้สนทนาทั้งสองเห็นบ้านหลังนั้นพร้อมกัน
-- <strong>La floroj</strong> odoras tre bone.
-   - ดอกไม้ส่งกลิ่นหอมมาก</p></div></div>
+<div class="row p"><div lang="eo"><p>  Tiel oni povas diri, kiam la interparolantoj ambaŭ vidas la domon.</p></div><div lang="th"><p>  สามารถพูดแบบนี้ได้เมื่อผู้สนทนาทั้งสองเห็นบ้านหลังนั้นพร้อมกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La floroj</strong> odoras tre bone.<ul><li>La floroj odoras tre bone.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La floroj</strong> odoras tre bone.<ul><li>ดอกไม้ส่งกลิ่นหอมมาก</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Tiel eblas diri, kiam la aŭskultanto mem vidas aŭ flaras la florojn, kaj do facile komprenas, pri kiuj floroj temas.</p></div><div lang="th"><p>  สามารถพูดเช่นนี้ได้ เมื่อผู้ฟังมองเห็นหรือดมดอกไม้ด้วยตัวเอง และจึงเข้าใจได้ง่ายว่ากำลังพูดถึงดอกไม้ใด</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Ĝenerale konata, unika</h4></div><div lang="th"><h4>เป็นที่รู้จักโดยทั่วไป, มีลักษณะเฉพาะตัว</h4></div></div>
 <div class="row p"><div lang="eo"><p>Afero povas esti konata, ĉar ĝi estas tute unika, ĉar ekzistas nur unu tia afero, aŭ ĉar ĝi estas tiel elstara aŭ speciala, ke povas temi nur pri ĝi:</p></div><div lang="th"><p>เป็นสิ่งซึ่งอาจเป็นที่รู้จักได้เพราะมีเอกลักษณ์ เนื่องจากมีแค่สิ่งนั้นสิ่งเดียว หรือเพราะเด่นหรือพิเศษมาก จนสามารถไม่สามารถหมายถึงสิ่งอื่นได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La ĉielo</strong> estas blua.<ul><li>La ĉielo estas blua.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La ĉielo</strong> estas blua.<ul><li>ท้องฟ้าเป็นสีน้ำเงิน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ĉiuj scias, ke ekzistas ĉielo. Oni povas do nomi ĝin simple la ĉielo.
-- <strong>La prezidanto de Usono</strong> diris, ke...
-   - La prezidanto de Usono diris, ke...</p></div><div lang="th"><p>  ทุกคนรู้ว่าในโลกนี้มีท้องฟ้า ดังนั้นจึงสามารถเรียกมันได้อย่างง่ายๆ ว่า la ĉielo.
-- <strong>La prezidanto de Usono</strong> diris, ke...
-   - ประธานาธิบดีแห่งสหรัฐอเมริกากล่าวว่า...</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ĉiuj scias, ke ekzistas ĉielo. Oni povas do nomi ĝin simple la ĉielo.</p></div><div lang="th"><p>  ทุกคนรู้ว่าในโลกนี้มีท้องฟ้า ดังนั้นจึงสามารถเรียกมันได้อย่างง่ายๆ ว่า la ĉielo.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La prezidanto de Usono</strong> diris, ke...<ul><li>La prezidanto de Usono diris, ke...</li></ul></li></ul></div><div lang="th"><ul><li><strong>La prezidanto de Usono</strong> diris, ke...<ul><li>ประธานาธิบดีแห่งสหรัฐอเมริกากล่าวว่า...</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La parolanto supozas, ke la aŭskultanto scias, ke Usono havas ŝtatprezidanton, kaj nur unu. Pro tio eblas nomi lin simple la prezidanto de Usono.</p></div><div lang="th"><p>  ผู้พูดเข้าใจว่าผู้ฟังรู้ว่าอเมริกามีประธานาธิบดีและมีแค่คนเดียว ดังนั้นจึงสามารถเรียกเขาได้ง่ายๆ ว่า la prezidanto de Usono.</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="speco"></a>Specoj</h3></div><div lang="th"><h3>ประเภท</h3></div></div>
+<a id="speco"></a><div class="row h3"><div lang="eo"><h3>Specoj</h3></div><div lang="th"><h3>ประเภท</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ofte substantivo estas uzata por paroli pri speco, por diri <strong>kia</strong> io estas. Oni povas tion fari en diversaj manieroj: sen la, kun la, singulare aŭ plurale. Ofte oni povas uzi ĉiun ajn manieron laŭplaĉe aŭ laŭ la stilo.</p></div><div lang="th"><p>บ่อยครั้งที่คำนามถูกใช้เพื่อพูดถึงประเภทหรือบ่งบอกถึง <strong>kia</strong> ของสิ่งใดสิ่งหนึ่ง โดยสามารถทำได้ในหลายวิธี: โดยไม่ใช้ la, ใช้ la, ในรูปเอกพจน์หรือพหูพจน์ บ่อยครั้งที่สามารถใช้วิธีใดก็ได้ตามต้องการหรือตามสไตล์</p></div></div>
 <div class="row p"><div lang="eo"><p>Plej ofte oni ne uzas difinilon, kiam oni parolas pri speco. Oni kvazaŭ rigardas la specon kiel unu nekonatan individuon, aŭ kiel individuon, kies identeco ne gravas:</p></div><div lang="th"><p>บ่อยครั้งที่สุดจะไม่ใช้คำชี้เฉพาะเมื่อพูดถึงประเภทโดยจะถือว่าเป็นการมองประเภทนั้นเหมือนเป็นบุคคลที่ไม่รู้จัก หรือเป็นบุคคลที่ตัวตนของเขาไม่สำคัญ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Leono</strong> estas <strong>besto</strong>.<ul><li>Leono estas besto.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Leono</strong> estas <strong>besto</strong>.<ul><li>สิงโตเป็นสัตว์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Oni volas diri, ke leono estas unu el la multaj bestospecoj, ne plantospeco aŭ alia afero.
-- <strong>Rozo</strong> estas <strong>floro</strong> kaj <strong>kolombo</strong> estas <strong>birdo</strong>.
-   - Rozo estas floro kaj kolombo estas birdo.</p></div><div lang="th"><p>  ต้องการบอกว่า สิงโตเป็นหนึ่งในหลาย ๆ ประเภทของสัตว์ ไม่ใช่ประเภทของพืชหรือสิ่งอื่น ๆ
-- <strong>Rozo</strong> estas <strong>floro</strong> kaj <strong>kolombo</strong> estas <strong>birdo</strong>.
-   - กุหลาบเป็นดอกไม้ และนกพิราบเป็นนก</p></div></div>
-<div class="row p"><div lang="eo"><p>  Temas pri specoj, ne pri individuoj.
-- Karlo estas <strong>kuracisto</strong>.
-   - Karlo estas kuracisto.</p></div><div lang="th"><p>  กำลังพูดถึงประเภท ไม่ใช่สิ่งที่เฉพาะ
-- Karlo estas <strong>kuracisto</strong>.
-   - คาร์โลเป็นแพทย์</p></div></div>
-<div class="row p"><div lang="eo"><p>  La vorto kuracisto ne servas por identigi, sed por diri, kian profesion havas Karlo.
-- Elizabeto estas <strong>patrino de tri infanoj</strong>.
-   - Elizabeto estas patrino de tri infanoj.</p></div><div lang="th"><p>  คำว่า kuracisto ไม่ได้ใช้เพื่อระบุตัวตน แต่ใช้เพื่อบอกว่าอาชีพของคาร์โลคืออะไร
-- Elizabeto estas <strong>patrino de tri infanoj</strong>.
-   - เอลิซาเบธเป็นแม่ของลูกสามคน</p></div></div>
-<div class="row p"><div lang="eo"><p>  La frazparto patrino de tri infanoj estas uzata ne por montri, kiu Elizabeto estas, sed por informi, kia homo ŝi estas.
-- <strong>Akvo</strong> bolas je cent gradoj.
-   - Akvo bolas je cent gradoj.</p></div><div lang="th"><p>  ส่วนของประโยค patrino de tri infanoj ถูกใช้ไม่เพื่อแสดงว่าเอลิซาเบธเป็นใคร แต่เพื่อให้ข้อมูลว่าเธอมีสถานะแบบใด
-- <strong>Akvo</strong> bolas je cent gradoj.
-   - น้ำเดือดที่อุณหภูมิ 100 องศา</p></div></div>
+<div class="row p"><div lang="eo"><p>  Oni volas diri, ke leono estas unu el la multaj bestospecoj, ne plantospeco aŭ alia afero.</p></div><div lang="th"><p>  ต้องการบอกว่า สิงโตเป็นหนึ่งในหลาย ๆ ประเภทของสัตว์ ไม่ใช่ประเภทของพืชหรือสิ่งอื่น ๆ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Rozo</strong> estas <strong>floro</strong> kaj <strong>kolombo</strong> estas <strong>birdo</strong>.<ul><li>Rozo estas floro kaj kolombo estas birdo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Rozo</strong> estas <strong>floro</strong> kaj <strong>kolombo</strong> estas <strong>birdo</strong>.<ul><li>กุหลาบเป็นดอกไม้ และนกพิราบเป็นนก</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Temas pri specoj, ne pri individuoj.</p></div><div lang="th"><p>  กำลังพูดถึงประเภท ไม่ใช่สิ่งที่เฉพาะ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Karlo estas <strong>kuracisto</strong>.<ul><li>Karlo estas kuracisto.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo estas <strong>kuracisto</strong>.<ul><li>คาร์โลเป็นแพทย์</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La vorto kuracisto ne servas por identigi, sed por diri, kian profesion havas Karlo.</p></div><div lang="th"><p>  คำว่า kuracisto ไม่ได้ใช้เพื่อระบุตัวตน แต่ใช้เพื่อบอกว่าอาชีพของคาร์โลคืออะไร</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Elizabeto estas <strong>patrino de tri infanoj</strong>.<ul><li>Elizabeto estas patrino de tri infanoj.</li></ul></li></ul></div><div lang="th"><ul><li>Elizabeto estas <strong>patrino de tri infanoj</strong>.<ul><li>เอลิซาเบธเป็นแม่ของลูกสามคน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La frazparto patrino de tri infanoj estas uzata ne por montri, kiu Elizabeto estas, sed por informi, kia homo ŝi estas.</p></div><div lang="th"><p>  ส่วนของประโยค patrino de tri infanoj ถูกใช้ไม่เพื่อแสดงว่าเอลิซาเบธเป็นใคร แต่เพื่อให้ข้อมูลว่าเธอมีสถานะแบบใด</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Akvo</strong> bolas je cent gradoj.<ul><li>Akvo bolas je cent gradoj.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Akvo</strong> bolas je cent gradoj.<ul><li>น้ำเดือดที่อุณหภูมิ 100 องศา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Oni ne parolas pri certa kolekto de akvo, sed pri la substanco akvo ĝenerale.</p></div><div lang="th"><p>  ไม่ได้พูดถึงจำนวนของน้ำเฉพาะเจาะจง แต่กำลังพูดถึงน้ำในสถานะของสารโดยทั่วไป</p></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje oni rigardas specon kiel unu imagan konatan individuon, kaj uzas la. Tio estas sufiĉe ofta en formala aŭ filozofieca stilo. En tiaj okazoj temas klare pri la tuta speco:</p></div><div lang="th"><p>บางครั้งเรามองประเภทเป็นบุคคลที่รู้จักกันในจินตนาการหนึ่งคน และใช้ la ซึ่งค่อนข้างบ่อยในรูปแบบทางการหรือรูปแบบปรัชญา ในกรณีเช่นนี้ชัดเจนว่าเกี่ยวกับชนิดหรือประเภทของสิ่งนั้นทั้งหมด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La gitaro</strong> estas tre populara instrumento.<ul><li>La gitaro estas tre populara instrumento.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La gitaro</strong> estas tre populara instrumento.<ul><li>กีตาร์เป็นเครื่องดนตรีที่ได้รับความนิยมมาก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Oni prezentas instrumentospecon kvazaŭ temus pri unu certa konata instrumento. Ankaŭ eblus: <strong>Gitaro</strong> estas...
-- <strong>La kato</strong> preferas varman klimaton.
-   - La kato preferas varman klimaton.</p></div><div lang="th"><p>  การนำเสนอเครื่องดนตรีชนิดหนึ่ง เหมือนกับการพูดถึงเครื่องดนตรีที่รู้จักกันเฉพาะเจาะจงหนึ่งเครื่อง ก็สามารถใช้ได้เช่นกัน: <strong>Gitaro</strong> estas...
-- <strong>La kato</strong> preferas varman klimaton.
-   - แมวชอบอากาศอบอุ่น</p></div></div>
-<div class="row p"><div lang="eo"><p>  Oni prezentas bestospecon kiel unu konatan individuan beston. Oni ankaŭ povus diri: <strong>Kato</strong> preferas...
-- <strong>La urso</strong> troviĝas kaj en Eŭropo kaj en Ameriko.
-   - La urso troviĝas kaj en Eŭropo kaj en Ameriko.</p></div><div lang="th"><p>  การนำเสนอสัตว์ชนิดหนึ่ง เหมือนกับการพูดถึงสัตว์ตัวเดียวที่รู้จักกันโดยเฉพาะ ก็สามารถพูดได้เช่นกัน: <strong>Kato</strong> preferas...
-- <strong>La urso</strong> troviĝas kaj en Eŭropo kaj en Ameriko.
-   - หมีพบได้ทั้งในยุโรปและอเมริกา</p></div></div>
-<div class="row p"><div lang="eo"><p>  La diraĵo ne povus validi pri unu sola urso. Tial ne eblas diri: Urso troviĝas kaj en Eŭropo kaj en Ameriko.
-- <strong>La saĝulo</strong> havas siajn okulojn en la kapo, kaj <strong>la malsaĝulo</strong> iras en mallumo.
-  La saĝulo = ĉiuj saĝuloj.
-  La malsaĝulo = ĉiuj malsaĝuloj.
-   - La saĝulo havas siajn okulojn en la kapo, kaj la malsaĝulo iras en mallumo. La saĝulo = ĉiuj saĝuloj. La malsaĝulo = ĉiuj malsaĝuloj.</p></div><div lang="th"><p>  ประโยคนี้ไม่สามารถใช้กับหมีเพียงตัวเดียวได้ ดังนั้นจึงไม่สามารถพูดว่า: Urso troviĝas kaj en Eŭropo kaj en Ameriko.
-- <strong>La saĝulo</strong> havas siajn okulojn en la kapo, kaj <strong>la malsaĝulo</strong> iras en mallumo.
-  La saĝulo = ĉiuj saĝuloj.
-  La malsaĝulo = ĉiuj malsaĝuloj.
-   - ผู้มีปัญญามีตาของตนอยู่ในหัว และผู้โง่เขลาก้าวเดินในความมืด ผู้มีปัญญา = ทุกคนที่มีปัญญา ผู้โง่เขลา = ทุกคนที่โง่เขลา</p></div></div>
+<div class="row p"><div lang="eo"><p>  Oni prezentas instrumentospecon kvazaŭ temus pri unu certa konata instrumento. Ankaŭ eblus: <strong>Gitaro</strong> estas...</p></div><div lang="th"><p>  การนำเสนอเครื่องดนตรีชนิดหนึ่ง เหมือนกับการพูดถึงเครื่องดนตรีที่รู้จักกันเฉพาะเจาะจงหนึ่งเครื่อง ก็สามารถใช้ได้เช่นกัน: <strong>Gitaro</strong> estas...</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La kato</strong> preferas varman klimaton.<ul><li>La kato preferas varman klimaton.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La kato</strong> preferas varman klimaton.<ul><li>แมวชอบอากาศอบอุ่น</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Oni prezentas bestospecon kiel unu konatan individuan beston. Oni ankaŭ povus diri: <strong>Kato</strong> preferas...</p></div><div lang="th"><p>  การนำเสนอสัตว์ชนิดหนึ่ง เหมือนกับการพูดถึงสัตว์ตัวเดียวที่รู้จักกันโดยเฉพาะ ก็สามารถพูดได้เช่นกัน: <strong>Kato</strong> preferas...</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La urso</strong> troviĝas kaj en Eŭropo kaj en Ameriko.<ul><li>La urso troviĝas kaj en Eŭropo kaj en Ameriko.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La urso</strong> troviĝas kaj en Eŭropo kaj en Ameriko.<ul><li>หมีพบได้ทั้งในยุโรปและอเมริกา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La diraĵo ne povus validi pri unu sola urso. Tial ne eblas diri: Urso troviĝas kaj en Eŭropo kaj en Ameriko.</p></div><div lang="th"><p>  ประโยคนี้ไม่สามารถใช้กับหมีเพียงตัวเดียวได้ ดังนั้นจึงไม่สามารถพูดว่า: Urso troviĝas kaj en Eŭropo kaj en Ameriko.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>La saĝulo</strong> havas siajn okulojn en la kapo, kaj <strong>la malsaĝulo</strong> iras en mallumo.
+La saĝulo = ĉiuj saĝuloj.
+La malsaĝulo = ĉiuj malsaĝuloj.<ul><li>La saĝulo havas siajn okulojn en la kapo, kaj la malsaĝulo iras en mallumo. La saĝulo = ĉiuj saĝuloj. La malsaĝulo = ĉiuj malsaĝuloj.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La saĝulo</strong> havas siajn okulojn en la kapo, kaj <strong>la malsaĝulo</strong> iras en mallumo.
+La saĝulo = ĉiuj saĝuloj.
+La malsaĝulo = ĉiuj malsaĝuloj.<ul><li>ผู้มีปัญญามีตาของตนอยู่ในหัว และผู้โง่เขลาก้าวเดินในความมืด ผู้มีปัญญา = ทุกคนที่มีปัญญา ผู้โง่เขลา = ทุกคนที่โง่เขลา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Se substantivo aperas kiel predikativo, oni nepre ne uzu la, se temas nur pri speco: Karlo estas <strong>advokato</strong>. Se oni diras Karlo estas <strong>la advokato</strong>, tiam la signifo estas "Karlo estas tiu certa advokato, kiun vi konas" aŭ "Karlo estas tiu advokato, pri kiu ni nun parolas" aŭ simile.</p></div><div lang="th"><p>หากคำนามปรากฏเป็นคำแสดงสถานะ (predikativo) จะไม่ใช้ la หากเพียงแค่พูดถึงประเภท: Karlo estas <strong>advokato</strong>. หากพูดว่า Karlo estas <strong>la advokato</strong> หมายความว่า "คาร์โลคือทนายความที่เฉพาะเจาะจงซึ่งคุณรู้จัก" หรือ "คาร์โลคือทนายความที่เรากำลังพูดถึงในตอนนี้" หรือในลักษณะเดียวกัน</p></div></div>
 <div class="row p"><div lang="eo"><p>Se temas pri nombrebla afero, oni ankaŭ povas prezenti specon per plurala vorto. Kiam oni parolas pri specoj, la diferenco inter singularo kaj pluralo ofte estas malgrava:</p></div><div lang="th"><p>หากเป็นเรื่องของสิ่งที่สามารถนับได้ เราก็สามารถนำเสนอประเภทด้วยคำที่อยู่ในรูปพหูพจน์ได้ เมื่อพูดถึงประเภทแล้ว ความแตกต่างระหว่างเอกพจน์และพหูพจน์มักจะไม่สำคัญมากนัก</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Leonoj</strong> estas <strong>bestoj</strong>. = Leono estas besto.</li></ul></div><div lang="th"><ul><li><strong>Leonoj</strong> estas <strong>bestoj</strong>. = Leono estas besto.</li></ul></div></div>
@@ -221,31 +174,16 @@
 <div class="row h3"><div lang="eo"><h3>Malpermesoj de la</h3></div><div lang="th"><h3>การห้ามใช้ la</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ne uzu la ĉe frazparto, kiu havas <strong>alian difinilon</strong>. Aliaj difiniloj estas <a href="11_pronomoj.html">posedaj pronomoj</a>, <a href="13_tabelvortoj.html">tabelvortoj</a> je U, A aŭ ES, la vorteto <strong>ambaŭ</strong>, kaj <a href="#duondifina-unu">duondifina unu</a>:</p></div><div lang="th"><p>ห้ามใช้ la กับส่วนของประโยคที่มี <strong>คำชี้เฉพาะอื่น</strong> คำชี้เฉพาะอื่น ๆ ได้แก่ <a href="11_pronomoj.html">คำสรรพนามแสดงความเป็นเจ้าของ</a>, <a href="13_tabelvortoj.html">คำตาราง</a>ที่ขึ้นต้นด้วย U, A หรือ ES, คำว่า <strong>ambaŭ</strong>, และ <a href="#duondifina-unu">คำชี้เฉพาะ unu</a>:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Mia</strong> dorso doloras.<ul><li>Mia dorso doloras.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Mia</strong> dorso doloras.<ul><li>หลังของฉันเจ็บ (ฉันปวดหลัง)</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ne: <strong>La mia</strong> dorso doloras. (<a href="11_pronomoj.html#posedaj">Sed ja eblas la mia/via..., se ne aperas posta substantivo</a>.)
-- <strong>Tiu</strong> domo estas granda.
-   - Tiu domo estas granda.</p></div><div lang="th"><p>  ไม่ใช่: <strong>La mia</strong> dorso doloras. (<a href="11_pronomoj.html#posedaj">แต่สามารถใช้ได้ la mia/via... หากไม่มีคำนามตามมา</a>)
-- <strong>Tiu</strong> domo estas granda.
-   - บ้านหลังนั้นใหญ่</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne: <strong>La tiu</strong> domo estas granda.
-- <strong>Ĉiuj</strong> gastoj jam venis.
-   - Ĉiuj gastoj jam venis.</p></div><div lang="th"><p>  ไม่ใช่: <strong>La tiu</strong> domo estas granda.
-- <strong>Ĉiuj</strong> gastoj jam venis.
-   - แขกทุกคนมาถึงแล้ว</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne: <strong>Ĉiuj la</strong> gastoj jam venis. Nek: <strong>La ĉiuj</strong> gastoj jam venis.
-- Mi ŝatas <strong>ĉiajn</strong> legomojn.
-   - Mi ŝatas ĉiajn legomojn.</p></div><div lang="th"><p>  ไม่ใช่: <strong>Ĉiuj la</strong> gastoj jam venis. และก็ไม่ใช่: <strong>La ĉiuj</strong> gastoj jam venis.
-- Mi ŝatas <strong>ĉiajn</strong> legomojn.
-   - ฉันชอบผักทุกประเภท</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne: Mi ŝatas <strong>la ĉiajn</strong> legomojn.
-- <strong>Kies</strong> gasto mi estas, <strong>ties</strong> feston mi festas.
-   - Kies gasto mi estas, ties feston mi festas.</p></div><div lang="th"><p>  ไม่ใช่: Mi ŝatas <strong>la ĉiajn</strong> legomojn.
-- <strong>Kies</strong> gasto mi estas, <strong>ties</strong> feston mi festas.
-   - ฉันเป็นแขกของใคร ฉันก็เฉลิมฉลองงานเลี้ยงของเขา</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne: <strong>La kies</strong> gasto... <strong>la ties</strong> festo...
-- Mi legis <strong>ambaŭ</strong> librojn.
-   - Mi legis ambaŭ librojn.</p></div><div lang="th"><p>  ไม่ใช่: <strong>La kies</strong> gasto... <strong>la ties</strong> festo...
-- Mi legis <strong>ambaŭ</strong> librojn.
-   - ฉันอ่านหนังสือทั้งสองเล่มแล้ว</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ne: <strong>La mia</strong> dorso doloras. (<a href="11_pronomoj.html#posedaj">Sed ja eblas la mia/via..., se ne aperas posta substantivo</a>.)</p></div><div lang="th"><p>  ไม่ใช่: <strong>La mia</strong> dorso doloras. (<a href="11_pronomoj.html#posedaj">แต่สามารถใช้ได้ la mia/via... หากไม่มีคำนามตามมา</a>)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Tiu</strong> domo estas granda.<ul><li>Tiu domo estas granda.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Tiu</strong> domo estas granda.<ul><li>บ้านหลังนั้นใหญ่</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne: <strong>La tiu</strong> domo estas granda.</p></div><div lang="th"><p>  ไม่ใช่: <strong>La tiu</strong> domo estas granda.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Ĉiuj</strong> gastoj jam venis.<ul><li>Ĉiuj gastoj jam venis.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ĉiuj</strong> gastoj jam venis.<ul><li>แขกทุกคนมาถึงแล้ว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne: <strong>Ĉiuj la</strong> gastoj jam venis. Nek: <strong>La ĉiuj</strong> gastoj jam venis.</p></div><div lang="th"><p>  ไม่ใช่: <strong>Ĉiuj la</strong> gastoj jam venis. และก็ไม่ใช่: <strong>La ĉiuj</strong> gastoj jam venis.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi ŝatas <strong>ĉiajn</strong> legomojn.<ul><li>Mi ŝatas ĉiajn legomojn.</li></ul></li></ul></div><div lang="th"><ul><li>Mi ŝatas <strong>ĉiajn</strong> legomojn.<ul><li>ฉันชอบผักทุกประเภท</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne: Mi ŝatas <strong>la ĉiajn</strong> legomojn.</p></div><div lang="th"><p>  ไม่ใช่: Mi ŝatas <strong>la ĉiajn</strong> legomojn.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Kies</strong> gasto mi estas, <strong>ties</strong> feston mi festas.<ul><li>Kies gasto mi estas, ties feston mi festas.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kies</strong> gasto mi estas, <strong>ties</strong> feston mi festas.<ul><li>ฉันเป็นแขกของใคร ฉันก็เฉลิมฉลองงานเลี้ยงของเขา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne: <strong>La kies</strong> gasto... <strong>la ties</strong> festo...</p></div><div lang="th"><p>  ไม่ใช่: <strong>La kies</strong> gasto... <strong>la ties</strong> festo...</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi legis <strong>ambaŭ</strong> librojn.<ul><li>Mi legis ambaŭ librojn.</li></ul></li></ul></div><div lang="th"><ul><li>Mi legis <strong>ambaŭ</strong> librojn.<ul><li>ฉันอ่านหนังสือทั้งสองเล่มแล้ว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ne: Mi legis <strong>la ambaŭ</strong> librojn. Nek: Mi legis <strong>ambaŭ la</strong> librojn.</p></div><div lang="th"><p>  ไม่ใช่: Mi legis <strong>la ambaŭ</strong> librojn. และก็ไม่ใช่: Mi legis <strong>ambaŭ la</strong> librojn.</p></div></div>
 <div class="row p"><div lang="eo"><p>Ne uzu la antaŭ <strong>vokativo</strong>:</p></div><div lang="th"><p>ห้ามใช้ la ก่อน <strong>คำเรียกชื่อ</strong>:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kelnero</strong>, alportu al mi glason da biero!<ul><li>Kelnero, alportu al mi glason da biero!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kelnero</strong>, alportu al mi glason da biero!<ul><li>บริกร, นำเบียร์มาให้ฉัน!</li></ul></li></ul></div></div>
@@ -281,57 +219,40 @@ La Angloj ≈ ĉiuj Angloj.<ul><li>เย็นวันนี้ชาวอั
 <div class="row item"><div lang="eo"><ul><li>Unu vidvino havis du filinojn. <strong>La pli maljuna</strong> [filino] estis tiel simila al la patrino per sia karaktero kaj vizaĝo, ke ĉiu, kiu ŝin vidis, povis pensi, ke li vidas la patrinon.<ul><li>Unu vidvino havis du filinojn. La pli maljuna [filino] estis tiel simila al la patrino per sia karaktero kaj vizaĝo, ke ĉiu, kiu ŝin vidis, povis pensi, ke li vidas la patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Unu vidvino havis du filinojn. <strong>La pli maljuna</strong> [filino] estis tiel simila al la patrino per sia karaktero kaj vizaĝo, ke ĉiu, kiu ŝin vidis, povis pensi, ke li vidas la patrinon.<ul><li>หญิงม่ายคนหนึ่งมีลูกสาวสองคน ลูกสาวคนโตมีลักษณะนิสัยและใบหน้าคล้ายกับแม่มากจนทุกคนที่เห็นเธอคิดว่าเขากำลังมองเห็นแม่ของเธอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Kelkfoje plej ne montras ion unikan, sed plej altan gradon de eco aŭ maniero. Tiam oni ne uzu la:</p></div><div lang="th"><p>บางครั้ง plej ไม่ได้แสดงถึงสิ่งที่เป็นเอกลักษณ์ แต่หมายถึงระดับสูงสุดของคุณสมบัติหรือวิธีการ ในกรณีนี้ไม่ควรใช้ la:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Eĉ <strong>vulpo plej ruza</strong> fine estas kaptata.<ul><li>Eĉ vulpo plej ruza fine estas kaptata.</li></ul></li></ul></div><div lang="th"><ul><li>Eĉ <strong>vulpo plej ruza</strong> fine estas kaptata.<ul><li>ถึงแม้ว่าจิ้งจอกที่ฉลาดที่สุดก็ยังถูกจับได้ในที่สุด</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ne temas pri certa konata vulpo, sed pri iu ajn vulpo maksimume ruza.
-- Li estas <strong>plej laca</strong> en la mateno.
-   - Li estas plej laca en la mateno.</p></div><div lang="th"><p>  ไม่ได้หมายถึงจิ้งจอกที่รู้จักกันโดยเฉพาะ แต่หมายถึงจิ้งจอกตัวใดก็ได้ที่มีความฉลาดที่สุด
-- Li estas <strong>plej laca</strong> en la mateno.
-   - เขาเหนื่อยที่สุดในตอนเช้า</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne temas pri komparo inter diversaj personoj, sed pri komparo inter diversaj lacecoj de unu sama persono en diversaj tempoj.
-- Kiu venas <strong>plej frue</strong>, sidas <strong>plej ĝue</strong>.
-   - Kiu venas plej frue, sidas plej ĝue.</p></div><div lang="th"><p>  ไม่ได้หมายถึงการเปรียบเทียบระหว่างบุคคล แต่เป็นการเปรียบเทียบความเหนื่อยของบุคคลเดียวในเวลาต่าง ๆ
-- Kiu venas <strong>plej frue</strong>, sidas <strong>plej ĝue</strong>.
-   - ผู้ที่มาถึงเร็วที่สุด จะนั่งสะดวกที่สุด</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ne temas pri certa konata vulpo, sed pri iu ajn vulpo maksimume ruza.</p></div><div lang="th"><p>  ไม่ได้หมายถึงจิ้งจอกที่รู้จักกันโดยเฉพาะ แต่หมายถึงจิ้งจอกตัวใดก็ได้ที่มีความฉลาดที่สุด</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li estas <strong>plej laca</strong> en la mateno.<ul><li>Li estas plej laca en la mateno.</li></ul></li></ul></div><div lang="th"><ul><li>Li estas <strong>plej laca</strong> en la mateno.<ul><li>เขาเหนื่อยที่สุดในตอนเช้า</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne temas pri komparo inter diversaj personoj, sed pri komparo inter diversaj lacecoj de unu sama persono en diversaj tempoj.</p></div><div lang="th"><p>  ไม่ได้หมายถึงการเปรียบเทียบระหว่างบุคคล แต่เป็นการเปรียบเทียบความเหนื่อยของบุคคลเดียวในเวลาต่าง ๆ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiu venas <strong>plej frue</strong>, sidas <strong>plej ĝue</strong>.<ul><li>Kiu venas plej frue, sidas plej ĝue.</li></ul></li></ul></div><div lang="th"><ul><li>Kiu venas <strong>plej frue</strong>, sidas <strong>plej ĝue</strong>.<ul><li>ผู้ที่มาถึงเร็วที่สุด จะนั่งสะดวกที่สุด</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Plej ne staras antaŭ substantiva frazparto, sed antaŭ adverba frazparto.</p></div><div lang="th"><p>  Plej ไม่อยู่หน้าภาคประโยคที่เป็นคำนาม แต่ยืนอยู่หน้าภาคประโยคที่เป็นกริยาวิเศษณ์</p></div></div>
 <div class="row h3"><div lang="eo"><h3>La ĉe propraj nomoj</h3></div><div lang="th"><h3>La ใช้กับชื่อเฉพาะ</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ne uzu la ĉe vorto, kiu per si mem estas propra nomo, ĉar tiaj nomoj estas klare difinitaj per si mem:</p></div><div lang="th"><p>ไม่ควรใช้ la กับคำที่เป็นชื่อเฉพาะเอง เนื่องจากชื่อนั้น ๆ ถูกกำหนดไว้อย่างชัดเจนแล้วด้วยตัวมันเอง:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Pasintjare mi vojaĝis al <strong>Kanado</strong>.<ul><li>Pasintjare mi vojaĝis al Kanado.</li></ul></li></ul></div><div lang="th"><ul><li>Pasintjare mi vojaĝis al <strong>Kanado</strong>.<ul><li>ปีที่แล้วฉันเดินทางไปแคนาดา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ne diru: ...al <strong>la Kanado</strong>.
-- Kie estas <strong>Francisko</strong>?
-   - Kie estas Francisko?</p></div><div lang="th"><p>  ไม่ใช่: ...al <strong>la Kanado</strong>.
-- Kie estas <strong>Francisko</strong>?
-   - ฟรานซิสโกอยู่ที่ไหน?</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ne diru: ...al <strong>la Kanado</strong>.</p></div><div lang="th"><p>  ไม่ใช่: ...al <strong>la Kanado</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kie estas <strong>Francisko</strong>?<ul><li>Kie estas Francisko?</li></ul></li></ul></div><div lang="th"><ul><li>Kie estas <strong>Francisko</strong>?<ul><li>ฟรานซิสโกอยู่ที่ไหน?</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ne diru: Kie estas <strong>la Francisko</strong>?</p></div><div lang="th"><p>  ไม่ใช่: Kie estas <strong>la Francisko</strong>?</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe ordinaraj vortoj, kiuj fariĝis propraj nomoj, oni normale ja uzas la, ĉar tiaj vortoj ne estas per si mem difinitaj:</p></div><div lang="th"><p>กับคำทั่วไปที่กลายเป็นชื่อเฉพาะ มักจะใช้ la เนื่องจากคำเหล่านั้นไม่ได้ถูกกำหนดไว้อย่างชัดเจนด้วยตัวมันเอง:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kaj tiam <strong>la Nokto</strong> diris: "Tenu vin dekstre kaj eniru en la malluman pinarbaron, mi vidis, ke tien foriris <strong>la Morto</strong> kun via malgranda infano."<ul><li>Kaj tiam la Nokto diris: "Tenu vin dekstre kaj eniru en la malluman pinarbaron, mi vidis, ke tien foriris la Morto kun via malgranda infano."</li></ul></li></ul></div><div lang="th"><ul><li>Kaj tiam <strong>la Nokto</strong> diris: "Tenu vin dekstre kaj eniru en la malluman pinarbaron, mi vidis, ke tien foriris <strong>la Morto</strong> kun via malgranda infano."<ul><li>และในขณะนั้น ราตรีก็พูดว่า: "ยึดทางขวาและเข้าไปในป่าสนมืด ฉันเห็นว่า มันได้พาเจ้ามรณะไปพร้อมกับลูกน้อยของเจ้าแล้ว."</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La nokto kaj la morto rolas en fabelo kiel personoj kun propraj nomoj (tion montras la majuskla skribo), sed nokto kaj morto estas ordinaraj substantivoj, kaj tial bezonas la.</p></div><div lang="th"><p>  ราตรีและความตายมีบทบาทในนิทานเหมือนกับเป็นบุคคลที่มีชื่อเฉพาะ (ซึ่งแสดงด้วยการเขียนตัวพิมพ์ใหญ่) แต่ nokto และ morto เป็นคำนามธรรมดา และด้วยเหตุนี้จึงต้องใช้ la</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam ordinara propra nomo havas adjektivon kiel epiteton, kaj se tiu adjektivo ne estas mem parto de la propra nomo, oni normale ja uzas la. Tion oni faras precipe, kiam temas pri elekto (reala aŭ ŝajna) inter pluraj aferoj kun la sama nomo:</p></div><div lang="th"><p>เมื่อชื่อเฉพาะทั่วไปมีคำคุณศัพท์เป็นคำขยาย และหากคำคุณศัพท์นั้นไม่เป็นส่วนหนึ่งของชื่อเฉพาะเอง โดยปกติแล้วจะใช้ la ซึ่งมักจะใช้เมื่อมีการเลือก (จริงหรือเสมือน) ระหว่างหลายสิ่งที่มีชื่อเดียวกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Duoble montriĝis la bildo de Venero, de <strong>la surtera Venero</strong>.<ul><li>Duoble montriĝis la bildo de Venero, de la surtera Venero.</li></ul></li></ul></div><div lang="th"><ul><li>Duoble montriĝis la bildo de Venero, de <strong>la surtera Venero</strong>.<ul><li>ภาพของวีนัสปรากฏขึ้นสองครั้ง ของวีนัสบนโลก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Venero estas propra nomo de diino. Unue Venero aperas sen la, laŭ la bazaj reguloj por normalaj propraj nomoj. Poste ĉeestas la epiteto surtera, kaj oni devas uzi la por montri difinitecon. Temas kvazaŭ pri du malsamaj Veneroj, la ĉiela Venero kaj la surtera Venero.
-- Ĉiuj konas <strong>Londonon</strong>, la ĉefurbon de Britio, sed ne ĉiuj konas <strong>la aliajn Londonojn</strong> en Usono kaj Kanado.
-   - Ĉiuj konas Londonon, la ĉefurbon de Britio, sed ne ĉiuj konas la aliajn Londonojn en Usono kaj Kanado.</p></div><div lang="th"><p>  วีนัสเป็นชื่อเฉพาะของเทพี ในตอนแรก Venero ปรากฏโดยไม่ใช้ la ตามกฎพื้นฐานสำหรับชื่อเฉพาะปกติ หลังจากนั้นมีคำขยาย surtera ที่ต้องใช้ la เพื่อแสดงความชัดเจนว่าเป็นการกล่าวถึงเฉพาะเจาะจง เป็นเหมือนการพูดถึงวีนัสสองตัวที่แตกต่างกัน, วีนัสบนสวรรค์และวีนัสบนโลก.
-- Ĉiuj konas <strong>Londonon</strong>, la ĉefurbon de Britio, sed ne ĉiuj konas <strong>la aliajn Londonojn</strong> en Usono kaj Kanado.
-   - ทุกคนรู้จักลอนดอน เมืองหลวงของอังกฤษ แต่ไม่ใช่ทุกคนที่รู้จักลอนดอนอื่น ๆ ในสหรัฐอเมริกาและแคนาดา</p></div></div>
-<div class="row p"><div lang="eo"><p>  Londono ne havas la. La esprimo aliaj Londonoj tamen havas la epiteton aliaj, kaj do ricevas ankaŭ la.
-- Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ <strong>aliajn Londonojn</strong>.
-   - Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ aliajn Londonojn.</p></div><div lang="th"><p>  Londono ไม่มี la เนื่องจากเป็นชื่อเฉพาะ แต่ในกรณีของ aliaj Londonoj มีคำขยาย aliaj จึงต้องใช้ la ร่วมด้วย
-- Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ <strong>aliajn Londonojn</strong>.
-   - หลายคนเคยไปเยือนลอนดอน เมืองหลวงของอังกฤษ แต่ฉันก็เคยไปเยือนลอนดอนที่อื่น ๆ ด้วยเช่นกัน</p></div></div>
+<div class="row p"><div lang="eo"><p>  Venero estas propra nomo de diino. Unue Venero aperas sen la, laŭ la bazaj reguloj por normalaj propraj nomoj. Poste ĉeestas la epiteto surtera, kaj oni devas uzi la por montri difinitecon. Temas kvazaŭ pri du malsamaj Veneroj, la ĉiela Venero kaj la surtera Venero.</p></div><div lang="th"><p>  วีนัสเป็นชื่อเฉพาะของเทพี ในตอนแรก Venero ปรากฏโดยไม่ใช้ la ตามกฎพื้นฐานสำหรับชื่อเฉพาะปกติ หลังจากนั้นมีคำขยาย surtera ที่ต้องใช้ la เพื่อแสดงความชัดเจนว่าเป็นการกล่าวถึงเฉพาะเจาะจง เป็นเหมือนการพูดถึงวีนัสสองตัวที่แตกต่างกัน, วีนัสบนสวรรค์และวีนัสบนโลก.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉiuj konas <strong>Londonon</strong>, la ĉefurbon de Britio, sed ne ĉiuj konas <strong>la aliajn Londonojn</strong> en Usono kaj Kanado.<ul><li>Ĉiuj konas Londonon, la ĉefurbon de Britio, sed ne ĉiuj konas la aliajn Londonojn en Usono kaj Kanado.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉiuj konas <strong>Londonon</strong>, la ĉefurbon de Britio, sed ne ĉiuj konas <strong>la aliajn Londonojn</strong> en Usono kaj Kanado.<ul><li>ทุกคนรู้จักลอนดอน เมืองหลวงของอังกฤษ แต่ไม่ใช่ทุกคนที่รู้จักลอนดอนอื่น ๆ ในสหรัฐอเมริกาและแคนาดา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Londono ne havas la. La esprimo aliaj Londonoj tamen havas la epiteton aliaj, kaj do ricevas ankaŭ la.</p></div><div lang="th"><p>  Londono ไม่มี la เนื่องจากเป็นชื่อเฉพาะ แต่ในกรณีของ aliaj Londonoj มีคำขยาย aliaj จึงต้องใช้ la ร่วมด้วย</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ <strong>aliajn Londonojn</strong>.<ul><li>Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ aliajn Londonojn.</li></ul></li></ul></div><div lang="th"><ul><li>Multaj vizitis Londonon, la ĉefurbon de Britio, sed mi vizitis ankaŭ <strong>aliajn Londonojn</strong>.<ul><li>หลายคนเคยไปเยือนลอนดอน เมืองหลวงของอังกฤษ แต่ฉันก็เคยไปเยือนลอนดอนที่อื่น ๆ ด้วยเช่นกัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ankaŭ ĉi tie Londono havas epiteton, sed oni ne uzu la, ĉar ne temas pri ĉiuj aliaj Londonoj, kaj la aŭskultanto ankaŭ ne povas scii, precize pri kiuj Londonoj temas.</p></div><div lang="th"><p>  สำหรับคำว่า Londono มีคำขยาย แต่ไม่ควรใช้ la เนื่องจากไม่ได้หมายถึงลอนดอนในที่อื่น และผู้ฟังก็ไม่สามารถทราบได้แน่ชัดว่าหมายถึงลอนดอนที่ใด</p></div></div>
 <div class="row p"><div lang="eo"><p>Aliaj difiniloj ol la povas aperi antaŭ ĉiaj propraj nomoj, sed nur malofte estas bezono de tiaj esprimoj:</p></div><div lang="th"><p>คำชื้เฉพาะอื่น ๆ ที่ไม่ใช่ la อาจปรากฏหน้าชื่อเฉพาะทุกชนิดได้ แต่มีความจำเป็นเพียงเล็กน้อยเท่านั้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ha, tie vi estas, <strong>mia Elizabeto</strong>!<ul><li>Ha, tie vi estas, mia Elizabeto!</li></ul></li></ul></div><div lang="th"><ul><li>Ha, tie vi estas, <strong>mia Elizabeto</strong>!<ul><li>อา! เธออยู่นั่นเอง, เอลิซาเบธของฉัน!</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi sentas teruron antaŭ <strong>tiu Karolo</strong>?<ul><li>Ĉu vi sentas teruron antaŭ tiu Karolo?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi sentas teruron antaŭ <strong>tiu Karolo</strong>?<ul><li>คุณรู้สึกกลัวชายคนนั้นที่ชื่อคาโรโลหรือเปล่า?</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="duondifina-unu"></a>Duondifina unu</h2></div><div lang="th"><h2>คำชี้เฉพาะ unu</h2></div></div>
+<a id="duondifina-unu"></a><div class="row h2"><div lang="eo"><h2>Duondifina unu</h2></div><div lang="th"><h2>คำชี้เฉพาะ unu</h2></div></div>
 <div class="row p"><div lang="eo"><p>Iuj lingvoj uzas specialan nedifinan artikolon, kiu ofte estas vorto simila al la <a href="19_nombraj_vortoj.html">numeralo</a> unu. Nedifina artikolo tamen tute ne ekzistas en Esperanto. Plenan nedifinitecon oni montras simple per neuzo de difinilo. Sed oni iafoje uzas unu kiel <strong>duondifinan artikolon</strong>. Tia unu ne montras nombron, sed individuecon. Ĝi montras, ke temas pri io, kio estas <strong>nekonata al la aŭskultanto, sed konata al la parolanto</strong>:</p></div><div lang="th"><p>บางภาษาใช้คำบ่งชี้ที่ไม่ชี้เฉพาะมีการใช้อย่างพิเศษ ซึ่งมักจะเป็นคำที่คล้ายกับคำจำพวก <a href="19_nombraj_vortoj.html">คำบอกจำนวน</a> unu อย่างไรก็ตามในภาษาเอสเปรันโตไม่มีคำบ่งชี้ที่ไม่ชี้เฉพาะ การแสดงความไม่ชัดเจนทั้งหมดสามารถทำได้โดยการไม่ใช้คำบ่งชี้ใด ๆ แต่บางครั้งคำว่า unu ก็ถูกใช้เป็น <strong>คำชี้เฉพาะ</strong> คำว่า unu นี้ไม่ได้แสดงจำนวน แต่แสดงถึงความเป็นเอกเทศ มันบ่งชี้ว่าเป็นสิ่งที่ <strong>ไม่รู้จักสำหรับผู้ฟัง แต่รู้จักสำหรับผู้พูด</strong></p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Unu vidvino</strong> havis du filinojn.<ul><li>Unu vidvino havis du filinojn.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Unu vidvino</strong> havis du filinojn.<ul><li>หญิงม่ายคนหนึ่งมีลูกสาวสองคน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Komenco de fabelo. Ankoraŭ nur la rakontanto konas la vidvinon.
-- <strong>Unu vesperon</strong> fariĝis granda uragano.
-   - Unu vesperon fariĝis granda uragano.</p></div><div lang="th"><p>  การเริ่มต้นในการเล่านิทาน ตอนนี้มีเพียงแค่ผู้เล่าเรื่องที่รู้จักหญิงม่าย
-- <strong>Unu vesperon</strong> fariĝis granda uragano.
-   - ค่ำคืนหนึ่งเกิดพายุเฮอริเคนใหญ่ขึ้น</p></div></div>
+<div class="row p"><div lang="eo"><p>  Komenco de fabelo. Ankoraŭ nur la rakontanto konas la vidvinon.</p></div><div lang="th"><p>  การเริ่มต้นในการเล่านิทาน ตอนนี้มีเพียงแค่ผู้เล่าเรื่องที่รู้จักหญิงม่าย</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Unu vesperon</strong> fariĝis granda uragano.<ul><li>Unu vesperon fariĝis granda uragano.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Unu vesperon</strong> fariĝis granda uragano.<ul><li>ค่ำคืนหนึ่งเกิดพายุเฮอริเคนใหญ่ขึ้น</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>La duondifina artikolo unu tamen neniam estas deviga. Ĝi estas nuancilo, kiun oni uzu je bezono.</p></div><div lang="th"><p>คำชี้เฉพาะ unu นั้นไม่มีความจำเป็นเสมอไป โดยจะเป็น๋าที่ใช้สำหรับการแสดงเน้นให้เห็นถึงความแตกต่างเท่านั้น</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="08_singularo_pluralo.html">← <span lang="eo">8 Singularo kaj pluralo</span><span lang="th">8 เอกพจน์และพหูพจน์</span></a><a rel="next" href="10_apostrofo.html"><span lang="eo">10 Apostrofo</span><span lang="th">10 การใช้เครื่องหมาย (&#x27;)</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

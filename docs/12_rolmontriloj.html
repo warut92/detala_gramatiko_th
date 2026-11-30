@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12 Rolmontriloj · 12 ส่วนแสดงหน้าที่ของคำ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,19 +65,20 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>12 Rolmontriloj</h1></div><div lang="th"><h1>12 ส่วนแสดงหน้าที่ของคำ</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/rolmontriloj" target="_blank" rel="noopener">https://lernu.net/gramatiko/rolmontriloj</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/rolmontriloj" target="_blank" rel="noopener">https://lernu.net/gramatiko/rolmontriloj</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Por montri la frazrolojn de frazpartoj oni uzas rolmontrilojn:</p></div><div lang="th"><p>สำหรับการแสดงหน้าที่ทางไวยากรณ์ในส่วนต่าง ๆ ของประโยคนั้น เราจะสังเกตได้จากส่วนแสดงหน้าที่ของคำ:</p></div></div>
-<div class="row dl"><div lang="eo"><a id="specoj-de-rolmontriloj"></a><dl><dt><a href="12-01_nominativo.html">nominativo</a></dt><dd>Kelkaj frazroloj, precipe subjekto, rekoneblas per tio, ke ili <strong>ne</strong> havas rolmontrilon. Foreston de rolmontrilo oni nomas <strong>nominativo</strong>.</dd></dl></div><div lang="th"><dl><dt><a href="12-01_nominativo.html">กรรตุการก</a></dt><dd>ในส่วนแสดงหน้าที่ทางไวยากรณ์บางส่วน โดยเฉพาะ ประธาน สามารถสังเกตได้จากการที่คำนั้น <strong>ไม่มี</strong> ส่วนที่แสดงหน้าที่ของคำ การละการใช้ส่วนแสดงหน้าที่ของคำนี้เราเรียกคำนั้นว่าเป็น <strong>กรรตุการก</strong></dd></dl></div></div>
+<a id="specoj-de-rolmontriloj"></a><div class="row dl"><div lang="eo"><dl><dt><a href="12-01_nominativo.html">nominativo</a></dt><dd>Kelkaj frazroloj, precipe subjekto, rekoneblas per tio, ke ili <strong>ne</strong> havas rolmontrilon. Foreston de rolmontrilo oni nomas <strong>nominativo</strong>.</dd></dl></div><div lang="th"><dl><dt><a href="12-01_nominativo.html">กรรตุการก</a></dt><dd>ในส่วนแสดงหน้าที่ทางไวยากรณ์บางส่วน โดยเฉพาะ ประธาน สามารถสังเกตได้จากการที่คำนั้น <strong>ไม่มี</strong> ส่วนที่แสดงหน้าที่ของคำ การละการใช้ส่วนแสดงหน้าที่ของคำนี้เราเรียกคำนั้นว่าเป็น <strong>กรรตุการก</strong></dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="12-02_akuzativo.html">akuzativo</a></dt><dd>La frazrolo objekto, kaj ankaŭ kelkaj aliaj roloj, rekoneblas per la finaĵo N. Tiun finaĵon oni nomas <strong>akuzativa finaĵo</strong> aŭ simple <strong>akuzativo</strong>.</dd></dl></div><div lang="th"><dl><dt><a href="12-02_akuzativo.html">กรรมการก</a></dt><dd>ในส่วนของ กรรม หรือหน้าที่ทางไวยากรณ์ในบางหน้าที่ จะสามารถสังเกตได้โดยตัวลงท้าย N ซึ่งเราเรียนกตัวลงท้ายนี้ว่า <strong>ตัวลงท้ายของกรรมการก</strong> หรือ <strong>กรรมการก</strong></dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="12-03_prepozicioj.html">prepozicioj</a></dt><dd>Tre multaj diversspecaj frazroloj rekoneblas per diversaj vortetoj, kiujn oni nomas <strong>prepozicioj</strong>.</dd></dl></div><div lang="th"><dl><dt><a href="12-03_prepozicioj.html">คำบุพบท</a></dt><dd>มีหน้าที่ทางไวยากรณ์หลายประเภทที่สามารถสังเกตได้โดยคำจุลศัพท์ ซึ่งเราเรียกคำจุลศัพท์เหล่านี้ว่า <strong>คำบุพบท</strong></dd></dl></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="11_pronomoj.html">← <span lang="eo">11 Pronomoj</span><span lang="th">11 คำสรรพนาม</span></a><a rel="next" href="12-01_nominativo.html"><span lang="eo">12.1 Nominativo</span><span lang="th">12.1 กรรตุการก</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

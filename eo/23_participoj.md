@@ -299,12 +299,13 @@ Se oni povas aldoni **definitive** sen detrui la sencon, tiam taŭgas IT, ĉar d
 - Dum la teatraĵo estis [iom post iom] **montrata**, okazis strangaj aferoj en la salono.
    - Dum la teatraĵo estis [iom post iom] montrata, okazis strangaj aferoj en la salono.
 - Tiu ĉi komercaĵo estas ĉiam volonte [ree kaj ree] **aĉetata** de mi.
-   - Tiu ĉi komercaĵo estas ĉiam volonte [ree kaj ree] aĉetata de mi.- Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] **pagataj** de mi.
-     - Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] pagataj de mi.
-  - Estu trankvila, mia tuta ŝuldo estos [definitive] **pagita** al vi baldaŭ.
-     - Estu trankvila, mia tuta ŝuldo estos [definitive] pagita al vi baldaŭ.
-  - Georgo Vaŝington estis [definitive] **naskita** la dudek duan de Februaro de la jaro mil sepcent tridek dua.
-     - Georgo Vaŝington estis [definitive] naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+   - Tiu ĉi komercaĵo estas ĉiam volonte [ree kaj ree] aĉetata de mi.
+- Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] **pagataj** de mi.
+   - Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] pagataj de mi.
+- Estu trankvila, mia tuta ŝuldo estos [definitive] **pagita** al vi baldaŭ.
+   - Estu trankvila, mia tuta ŝuldo estos [definitive] pagita al vi baldaŭ.
+- Georgo Vaŝington estis [definitive] **naskita** la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+   - Georgo Vaŝington estis [definitive] naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
 
 Iuj verboj havas du malsamajn signifojn, kaj la elekto de participo dependas de tio, kiu el la du signifoj estas celata. Klasika ekzemplo estas la verbo okupi, kiu povas signifi aŭ "preni okupe" aŭ "teni okupe". Prenado estas ago normale momenta, kaj tial precipe la plenumiĝo estas interesa. Tenado tamen estas pli longdaŭra afero, kaj tial normale la daŭrado estas pli interesa. Post prenado tamen sekvas tenado, kaj antaŭ tenado normale okazis prenado. Tial ĉe okupi oni ofte povas uzi AT-formon aŭ IT-formon laŭplaĉe sen praktika diferenco: Mi estas tre **okupata** de mia laboro. = Mia laboro nun "tenas min" (plu kaj plu), ĉar ĝi antaŭe "prenis min". Mi estas tre **okupita** de mia laboro. = Mia laboro (definitive) "prenis min", kaj tial ĝi nun "tenas min". Alia ekzemplo estas la verbo "kovri": Li kovris la plankon per tapiŝo. → La planko estis **kovrita** (de li) per tapiŝo. Ĉi tie temas pri la definitiva rezulto de la ago "meti sur plankon". Tapiŝo kovris la plankon. → La planko estis **kovrata** de tapiŝo. Ĉi tie temas pri iom-post-ioma daŭrado de la ago "kuŝi sur planko". Plej ofte oni uzas IT-formon ĉe verboj kiel okupi kaj kovri, sed oni havas liberan elekton depende de la ideo, kiun oni volas esprimi.
 

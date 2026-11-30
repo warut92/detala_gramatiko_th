@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>20 Kvantaj vortoj · 20 คำศัพท์บอกปริมาณ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -69,48 +82,24 @@
 <div class="row h2"><div lang="eo"><h2>Kvantaj adverboj</h2></div><div lang="th"><h2>กริยาวิเศษณ์บอกปริมาณ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Kvantaj adverboj ofte aperas en frazoj kvazaŭ ili estus substantivoj rolante kiel subjekto, objekto k.t.p. Praktike temas preskaŭ nur pri multe, sufiĉe, kelke kaj variantoj de ili. Tia uzo de kelke estas nuntempe tamen tre malofta:</p></div><div lang="th"><p>กริยาวิเศษณ์บอกปริมาณมักปรากฏในประโยคราวกับเป็นคำนาม โดยทำหน้าที่เป็นประธาน กรรม ฯลฯ ในทางปฏิบัติแทบจะมีเพียง multe, sufiĉe, kelke และรูปแปรของคำเหล่านี้ อย่างไรก็ตาม ปัจจุบันการใช้ kelke แบบนี้พบน้อยมาก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>En la kelo troviĝas <strong>multe</strong> da rubaĵoj.<ul><li>En la kelo troviĝas multe da rubaĵoj.</li></ul></li></ul></div><div lang="th"><ul><li>En la kelo troviĝas <strong>multe</strong> da rubaĵoj.<ul><li>ในห้องใต้ดินมีขยะอยู่มาก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Multe estas subjekto. Oni povas diri ankaŭ multo da rubaĵoj.
-- El ŝia buŝo eliris <strong>kelke</strong> da perloj kaj <strong>kelke</strong> da diamantoj.
-   - El ŝia buŝo eliris kelke da perloj kaj kelke da diamantoj.</p></div><div lang="th"><p>  Multe เป็นประธาน อาจพูดว่า multo da rubaĵoj ก็ได้
-- El ŝia buŝo eliris <strong>kelke</strong> da perloj kaj <strong>kelke</strong> da diamantoj.
-   - จากปากของเธอมีไข่มุกจำนวนหนึ่งและเพชรจำนวนหนึ่งออกมา</p></div></div>
-<div class="row p"><div lang="eo"><p>  La du kelke estas subjektoj de eliris. Oni povus diri kelko da perloj/diamantoj, sed kelko estas praktike neniam uzata. Nuntempe oni plej ofte uzas kelkaj: kelkaj perloj, kelkaj diamantoj
-- La riĉulo havas <strong>multe</strong> da mono.
-   - La riĉulo havas multe da mono.</p></div><div lang="th"><p>  kelke ทั้งสองคำเป็นประธานของ eliris อาจพูดว่า kelko da perloj/diamantoj ก็ได้ แต่ในทางปฏิบัติแทบไม่มีการใช้ kelko เลย ปัจจุบันส่วนใหญ่ใช้ kelkaj: kelkaj perloj, kelkaj diamantoj
-- La riĉulo havas <strong>multe</strong> da mono.
-   - คนรวยมีเงินมาก</p></div></div>
-<div class="row p"><div lang="eo"><p>  Multe estas objekto, sed ĝi ne povas ricevi la finaĵon N, ĉar ĝi estas adverbo.
-- Mi havas <strong>sufiĉe</strong> da laboro.
-   - Mi havas sufiĉe da laboro.</p></div><div lang="th"><p>  Multe เป็นกรรม แต่ไม่สามารถรับตัวลงท้าย N ได้ เพราะเป็นกริยาวิเศษณ์
-- Mi havas <strong>sufiĉe</strong> da laboro.
-   - ฉันมีงานมากพอแล้ว</p></div></div>
+<div class="row p"><div lang="eo"><p>  Multe estas subjekto. Oni povas diri ankaŭ multo da rubaĵoj.</p></div><div lang="th"><p>  Multe เป็นประธาน อาจพูดว่า multo da rubaĵoj ก็ได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>El ŝia buŝo eliris <strong>kelke</strong> da perloj kaj <strong>kelke</strong> da diamantoj.<ul><li>El ŝia buŝo eliris kelke da perloj kaj kelke da diamantoj.</li></ul></li></ul></div><div lang="th"><ul><li>El ŝia buŝo eliris <strong>kelke</strong> da perloj kaj <strong>kelke</strong> da diamantoj.<ul><li>จากปากของเธอมีไข่มุกจำนวนหนึ่งและเพชรจำนวนหนึ่งออกมา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La du kelke estas subjektoj de eliris. Oni povus diri kelko da perloj/diamantoj, sed kelko estas praktike neniam uzata. Nuntempe oni plej ofte uzas kelkaj: kelkaj perloj, kelkaj diamantoj</p></div><div lang="th"><p>  kelke ทั้งสองคำเป็นประธานของ eliris อาจพูดว่า kelko da perloj/diamantoj ก็ได้ แต่ในทางปฏิบัติแทบไม่มีการใช้ kelko เลย ปัจจุบันส่วนใหญ่ใช้ kelkaj: kelkaj perloj, kelkaj diamantoj</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La riĉulo havas <strong>multe</strong> da mono.<ul><li>La riĉulo havas multe da mono.</li></ul></li></ul></div><div lang="th"><ul><li>La riĉulo havas <strong>multe</strong> da mono.<ul><li>คนรวยมีเงินมาก</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Multe estas objekto, sed ĝi ne povas ricevi la finaĵon N, ĉar ĝi estas adverbo.</p></div><div lang="th"><p>  Multe เป็นกรรม แต่ไม่สามารถรับตัวลงท้าย N ได้ เพราะเป็นกริยาวิเศษณ์</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi havas <strong>sufiĉe</strong> da laboro.<ul><li>Mi havas sufiĉe da laboro.</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas <strong>sufiĉe</strong> da laboro.<ul><li>ฉันมีงานมากพอแล้ว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Simile oni povas uzi adverbecajn vortetojn kvantajn:</p></div><div lang="th"><p>ในทำนองเดียวกัน อาจใช้กริยาวิเศษณ์จุลศัพท์บอกปริมาณได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi scias, <strong>kiom</strong> estis da mortigitoj?<ul><li>Ĉu vi scias, kiom estis da mortigitoj?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi scias, <strong>kiom</strong> estis da mortigitoj?<ul><li>คุณรู้ไหมว่ามีผู้ถูกฆ่าตายกี่คน?</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Kiom estas subjekto de estis.
-- Prenu <strong>tiom</strong> da mono, <strong>kiom</strong> vi volas.
-   - Prenu tiom da mono, kiom vi volas.</p></div><div lang="th"><p>  Kiom เป็นประธานของ estis
-- Prenu <strong>tiom</strong> da mono, <strong>kiom</strong> vi volas.
-   - เอาเงินไปเท่าที่คุณต้องการ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Tiom kaj kiom estas objektoj.
-- Pri <strong>tiom</strong> da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!
-   - Pri tiom da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!</p></div><div lang="th"><p>  Tiom และ kiom เป็นกรรม
-- Pri <strong>tiom</strong> da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!
-   - ความสุขมากมายขนาดนี้ ฉันไม่เคยแม้แต่จะฝันถึงตอนที่ฉันยังเป็นลูกเป็ดขี้เหร่!</p></div></div>
-<div class="row p"><div lang="eo"><p>  Tiom estas pri-adjekto.
-- Restas ankoraŭ <strong>iom</strong> da problemoj.
-   - Restas ankoraŭ iom da problemoj.</p></div><div lang="th"><p>  Tiom เป็นส่วนขยายภาคแสดง pri
-- Restas ankoraŭ <strong>iom</strong> da problemoj.
-   - ยังมีปัญหาเหลืออยู่บ้าง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Iom estas subjekto.
-- Observu <strong>pli</strong> da ordo!
-   - Observu pli da ordo!</p></div><div lang="th"><p>  Iom เป็นประธาน
-- Observu <strong>pli</strong> da ordo!
-   - จงรักษาความเป็นระเบียบให้มากขึ้น!</p></div></div>
-<div class="row p"><div lang="eo"><p>  Pli estas objekto.
-- <strong>Tro</strong> da kuiristoj kaĉon difektas.
-   - Tro da kuiristoj kaĉon difektas.</p></div><div lang="th"><p>  Pli เป็นกรรม
-- <strong>Tro</strong> da kuiristoj kaĉon difektas.
-   - พ่อครัวมากเกินไปทำให้ข้าวต้มเสีย</p></div></div>
+<div class="row p"><div lang="eo"><p>  Kiom estas subjekto de estis.</p></div><div lang="th"><p>  Kiom เป็นประธานของ estis</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Prenu <strong>tiom</strong> da mono, <strong>kiom</strong> vi volas.<ul><li>Prenu tiom da mono, kiom vi volas.</li></ul></li></ul></div><div lang="th"><ul><li>Prenu <strong>tiom</strong> da mono, <strong>kiom</strong> vi volas.<ul><li>เอาเงินไปเท่าที่คุณต้องการ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Tiom kaj kiom estas objektoj.</p></div><div lang="th"><p>  Tiom และ kiom เป็นกรรม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Pri <strong>tiom</strong> da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!<ul><li>Pri tiom da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!</li></ul></li></ul></div><div lang="th"><ul><li>Pri <strong>tiom</strong> da feliĉo mi eĉ ne sonĝis, kiam mi estis ankoraŭ la malbela anasido!<ul><li>ความสุขมากมายขนาดนี้ ฉันไม่เคยแม้แต่จะฝันถึงตอนที่ฉันยังเป็นลูกเป็ดขี้เหร่!</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Tiom estas pri-adjekto.</p></div><div lang="th"><p>  Tiom เป็นส่วนขยายภาคแสดง pri</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Restas ankoraŭ <strong>iom</strong> da problemoj.<ul><li>Restas ankoraŭ iom da problemoj.</li></ul></li></ul></div><div lang="th"><ul><li>Restas ankoraŭ <strong>iom</strong> da problemoj.<ul><li>ยังมีปัญหาเหลืออยู่บ้าง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Iom estas subjekto.</p></div><div lang="th"><p>  Iom เป็นประธาน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Observu <strong>pli</strong> da ordo!<ul><li>Observu pli da ordo!</li></ul></li></ul></div><div lang="th"><ul><li>Observu <strong>pli</strong> da ordo!<ul><li>จงรักษาความเป็นระเบียบให้มากขึ้น!</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Pli estas objekto.</p></div><div lang="th"><p>  Pli เป็นกรรม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Tro</strong> da kuiristoj kaĉon difektas.<ul><li>Tro da kuiristoj kaĉon difektas.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Tro</strong> da kuiristoj kaĉon difektas.<ul><li>พ่อครัวมากเกินไปทำให้ข้าวต้มเสีย</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Tro estas subjekto.</p></div><div lang="th"><p>  Tro เป็นประธาน</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam kvanta adverbo havas da-esprimon post si, povas ofte ŝajni, ke la adverbo tute ne estas ĉefvorto, sed ke la substantivo de la posta da-esprimo estas ĉefvorto. El senca vidpunkto la da-esprimo estas fakte pli grava, sed el gramatika vidpunkto la adverbo ja estas ĉefvorto. Sed kiam kvanta adverbo + da-esprimo havas priskribon, oni normale rilatigas la priskribon al la da-esprimo, kvankam ĝi ne estas ĉefvorto: <strong>Multe</strong> da akvo estis verŝita sur ĝin. Sed se mankas da-esprimo, oni povas rilatigi la priskribon nur al la adverbo, kaj konsekvence oni devas uzi E-formon: <strong>Multe</strong> estis farite.</p></div><div lang="th"><p>เมื่อกริยาวิเศษณ์บอกปริมาณมีสำนวน da ตามหลัง บ่อยครั้งอาจดูเหมือนว่ากริยาวิเศษณ์นั้นไม่ใช่คำหลักเลย แต่คำนามในสำนวน da ที่ตามมาเป็นคำหลัก ในแง่ความหมาย สำนวน da สำคัญกว่าจริง แต่ในแง่ไวยากรณ์ กริยาวิเศษณ์เป็นคำหลักแน่นอน แต่เมื่อกริยาวิเศษณ์บอกปริมาณ + สำนวน da มีคำขยาย ตามปกติจะถือว่าคำขยายนั้นเกี่ยวข้องกับสำนวน da แม้จะไม่ใช่คำหลัก: <strong>Multe</strong> da akvo estis verŝita sur ĝin. แต่ถ้าไม่มีสำนวน da คำขยายจะเกี่ยวข้องได้เฉพาะกับกริยาวิเศษณ์ และจึงต้องใช้รูป E: <strong>Multe</strong> estis farite.</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Kvantaj adjektivoj anstataŭ kvantaj adverboj</h3></div><div lang="th"><h3>คำคุณศัพท์บอกปริมาณแทนกริยาวิเศษณ์บอกปริมาณ</h3></div></div>
@@ -139,27 +128,22 @@
 <div class="row h3"><div lang="eo"><h3>Kiel kaj tiel</h3></div><div lang="th"><h3>Kiel และ tiel</h3></div></div>
 <div class="row p"><div lang="eo"><p>La tabelvortoj <a href="13_tabelvortoj.html#tabelvortoj-el">kiel kaj tiel</a> montras ne nur manieron, sed ankaŭ gradon. Oni uzu ilin en la samaj lokoj, kie oni povus uzi tre:</p></div><div lang="th"><p>คำตาราง <a href="13_tabelvortoj.html#tabelvortoj-el">kiel และ tiel</a> ไม่ได้แสดงเพียงวิธีการ แต่ยังแสดงระดับด้วย ควรใช้คำเหล่านี้ในตำแหน่งเดียวกับที่สามารถใช้ tre ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Vi estas <strong>tiel</strong> bela, <strong>tiel</strong> bona kaj <strong>tiel</strong> honesta, ke mi devas fari al vi donacon.<ul><li>Vi estas tiel bela, tiel bona kaj tiel honesta, ke mi devas fari al vi donacon.</li></ul></li></ul></div><div lang="th"><ul><li>Vi estas <strong>tiel</strong> bela, <strong>tiel</strong> bona kaj <strong>tiel</strong> honesta, ke mi devas fari al vi donacon.<ul><li>คุณสวยมาก ดีมาก และซื่อสัตย์มาก จนฉันต้องให้ของขวัญแก่คุณ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Oni povas diri: tre bela, tre bona kaj tre honesta.
-- La nokto estis <strong>tiel</strong> malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.
-   - La nokto estis tiel malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.</p></div><div lang="th"><p>  อาจพูดว่า: tre bela, tre bona และ tre honesta
-- La nokto estis <strong>tiel</strong> malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.
-   - คืนนั้นมืดมากเสียจนเรามองไม่เห็นอะไรเลยแม้แต่ตรงหน้าจมูกของเรา</p></div></div>
+<div class="row p"><div lang="eo"><p>  Oni povas diri: tre bela, tre bona kaj tre honesta.</p></div><div lang="th"><p>  อาจพูดว่า: tre bela, tre bona และ tre honesta</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La nokto estis <strong>tiel</strong> malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.<ul><li>La nokto estis tiel malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.</li></ul></li></ul></div><div lang="th"><ul><li>La nokto estis <strong>tiel</strong> malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.<ul><li>คืนนั้นมืดมากเสียจนเรามองไม่เห็นอะไรเลยแม้แต่ตรงหน้าจมูกของเรา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Eblas diri: tre malluma.</p></div><div lang="th"><p>  อาจพูดว่า: tre malluma</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Kiom kaj tiom</h3></div><div lang="th"><h3>Kiom และ tiom</h3></div></div>
 <div class="row p"><div lang="eo"><p>La tabelvortoj <a href="13_tabelvortoj.html#tabelvortoj-om">kiom kaj tiom</a> montras kvanton. Oni uzu ilin tie, kie oni povus uzi multe:</p></div><div lang="th"><p>คำตาราง <a href="13_tabelvortoj.html#tabelvortoj-om">kiom และ tiom</a> แสดงปริมาณ ควรใช้คำเหล่านี้ในตำแหน่งที่สามารถใช้ multe ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi volas <strong>tiom</strong> da terpomoj, <strong>kiom</strong> mi povas porti.<ul><li>Mi volas tiom da terpomoj, kiom mi povas porti.</li></ul></li></ul></div><div lang="th"><ul><li>Mi volas <strong>tiom</strong> da terpomoj, <strong>kiom</strong> mi povas porti.<ul><li>ฉันต้องการมันฝรั่งมากเท่าที่ฉันจะแบกไหว</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Oni povas diri: volas multe kaj povas porti multe.
-- Ŝi <strong>tiom</strong> laboris, ke ŝi fariĝis ĉefo de la firmao.
-   - Ŝi tiom laboris, ke ŝi fariĝis ĉefo de la firmao.</p></div><div lang="th"><p>  อาจพูดว่า: volas multe และ povas porti multe
-- Ŝi <strong>tiom</strong> laboris, ke ŝi fariĝis ĉefo de la firmao.
-   - เธอทำงานหนักจนได้เป็นหัวหน้าบริษัท</p></div></div>
+<div class="row p"><div lang="eo"><p>  Oni povas diri: volas multe kaj povas porti multe.</p></div><div lang="th"><p>  อาจพูดว่า: volas multe และ povas porti multe</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi <strong>tiom</strong> laboris, ke ŝi fariĝis ĉefo de la firmao.<ul><li>Ŝi tiom laboris, ke ŝi fariĝis ĉefo de la firmao.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi <strong>tiom</strong> laboris, ke ŝi fariĝis ĉefo de la firmao.<ul><li>เธอทำงานหนักจนได้เป็นหัวหน้าบริษัท</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Oni povas diri: multe laboris.</p></div><div lang="th"><p>  อาจพูดว่า: multe laboris</p></div></div>
 <div class="row p"><div lang="eo"><p>Antaŭ multe oni ofte preferas tiom, ĉar multe estas kvanta vorto: Nun li estis ja riĉa, havante <strong>tiom</strong> multe da mono. Aŭ …havante tiel multe da mono. Aŭ ...havante tiom da mono.</p></div><div lang="th"><p>หน้า multe มักนิยมใช้ tiom เพราะ multe เป็นคำบอกปริมาณ: Nun li estis ja riĉa, havante <strong>tiom</strong> multe da mono. หรือ …havante tiel multe da mono. หรือ ...havante tiom da mono.</p></div></div>
 <div class="row h3"><div lang="eo"><h3>"Tiom-kiom-ismo"</h3></div><div lang="th"><h3>"แนวคิด Tiom-kiom"</h3></div></div>
 <div class="row p"><div lang="eo"><p><a href="13_tabelvortoj.html">Kiom kaj tiom</a> estas iafoje uzataj pri grado anstataŭ kiel kaj tiel, kiam oni volas tre forte emfazi. Tio estas tute bona. Sed iuj Esperantistoj uzas sisteme nur kiom kaj tiom anstataŭ kiel kaj tiel por montri gradon, kvazaŭ ili ĉiam emfazus, ekz.: Mi estas tiom forta, kiom vi. Komparu kun la Fundamenta frazo: Mi estas tiel forta, kiel vi. Tia "tiom-kiom-ismo" estas komplete fremda al la Fundamento kaj al la uzado de Zamenhof. Krome tiom-kiom-istoj perdas la eblon uzi tiom kaj kiom por emfazi.</p></div><div lang="th"><p>บางครั้ง <a href="13_tabelvortoj.html">Kiom และ tiom</a> ใช้บอกระดับแทน kiel และ tiel เมื่อต้องการเน้นอย่างมาก ซึ่งถือว่าดีเลย แต่ผู้ใช้ภาษาเอสเปรันโตบางคนใช้เฉพาะ kiom และ tiom แทน kiel และ tiel อย่างเป็นระบบเพื่อแสดงระดับ ราวกับว่าเน้นอยู่ตลอดเวลา เช่น: Mi estas tiom forta, kiom vi. เปรียบเทียบกับประโยคตาม Fundamento: Mi estas tiel forta, kiel vi. (ฉันแข็งแรงพอ ๆ กับคุณ) "ลัทธิ tiom-kiom" แบบนี้แปลกแยกโดยสิ้นเชิงจากFundamentoและการใช้ของซาเมนฮอฟ นอกจากนี้ผู้ที่ยึดถือ tiom-kiom ยังสูญเสียโอกาสที่จะใช้ tiom และ kiom เพื่อเน้นด้วย</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="19_nombraj_vortoj.html">← <span lang="eo">19 Nombraj vortoj</span><span lang="th">19 คำศัพท์บอกจำนวน</span></a><a rel="next" href="21_apozicio.html"><span lang="eo">21 Apozicio</span><span lang="th">21 ส่วนขยายหลังคำนาม</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

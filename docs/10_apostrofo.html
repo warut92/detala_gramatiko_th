@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>10 Apostrofo · 10 การใช้เครื่องหมาย (&#x27;) – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -93,14 +106,15 @@ el La Tagiĝo de Antoni GRABOWSKI</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Jes, <strong>dank' al</strong> Dio, ĉio estas en bona ordo.<ul><li>Jes, dank' al Dio, ĉio estas en bona ordo.</li></ul></li></ul></div><div lang="th"><ul><li>Jes, <strong>dank' al</strong> Dio, ĉio estas en bona ordo.<ul><li>ใช่, ขอบคุณพระเจ้า ทุกอย่างโอเคดี</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Dank' al</strong> lia instruado mi sukcesis en la ekzameno.<ul><li>Dank' al lia instruado mi sukcesis en la ekzameno.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Dank' al</strong> lia instruado mi sukcesis en la ekzameno.<ul><li>ขอบคุณการสอนของเขาที่ทำให้ฉันประสบความสำเร็จในการสอบ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Samsignife oni povas uzi danke al.</p></div><div lang="th"><p>หรือสามารถใช้ danke al ก็ได้ โดยมีความหมายเดียวกัน</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="un"></a>Un'</h2></div><div lang="th"><h2>Un'</h2></div></div>
+<a id="un"></a><div class="row h2"><div lang="eo"><h2>Un'</h2></div><div lang="th"><h2>Un'</h2></div></div>
 <div class="row p"><div lang="eo"><p>Kiam oni kalkulas taktojn, ritmojn k.s., oni povas uzi mallongigitan apostrofan formon de la numeralo <a href="19_nombraj_vortoj.html">unu</a>:</p></div><div lang="th"><p>สำหรับการนับจังหวะ, และอื่น ๆ, สามารถใช้รูปแบบย่อของเครื่องหมายอะพอสทรอฟของคำบอกจำนวน <a href="19_nombraj_vortoj.html">unu</a> ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Un'</strong>! du! <strong>un'</strong>! du! — La soldatoj marŝis. = Unu! du!...<ul><li>Un'! du! un'! du! — La soldatoj marŝis.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Un'</strong>! du! <strong>un'</strong>! du! — La soldatoj marŝis. = Unu! du!...<ul><li>หนึ่ง! สอง! หนึ่ง! สอง! — เหมือนกับที่ทหารนับเวลาวิ่ง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>"<strong>Un'</strong>, du, tri, kvar", li kalkulis laŭte. = Unu, du...<ul><li>"Un', du, tri, kvar", li kalkulis laŭte.</li></ul></li></ul></div><div lang="th"><ul><li>"<strong>Un'</strong>, du, tri, kvar", li kalkulis laŭte. = Unu, du...<ul><li>"หนึ่ง , สอง , สาม , สี่" เขานับด้วยเสียงที่ดัง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Un' povas aperi nur en memstara, kvazaŭ interjekcia uzo, kiel en la ĉi-antaŭaj ekzemploj. Ĝi ne povas aperi en ordinaraj frazoj. Ne eblas ekz.: Mi havas nur un' amikon. Eblas nur: Mi havas nur unu amikon.</p></div><div lang="th"><p>Un' สามารถปรากฏได้เฉพาะในกรณีที่เป็นคำรูปย่อที่แยกออกมา เช่นในตัวอย่างที่หทารนับตอนเวลาวิ่ง โดยไม่สามารถปรากฏในประโยคปกติได้ ตัวอย่างที่ไม่ถูกต้องคือ: Mi havas nur un' amikon. ต้องใช้ในรูปแบบที่ถูกต้องคือ: Mi havas nur unu amikon.</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="09_difiniloj.html">← <span lang="eo">9 Artikolo kaj aliaj difiniloj</span><span lang="th">9 คำนำหน้านามและคำกำหนดอื่น ๆ</span></a><a rel="next" href="11_pronomoj.html"><span lang="eo">11 Pronomoj</span><span lang="th">11 คำสรรพนาม</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

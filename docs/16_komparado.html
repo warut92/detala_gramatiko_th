@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>16 Komparado · 16 การเปรียบเทียบ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,55 +65,34 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>16 Komparado</h1></div><div lang="th"><h1>16 การเปรียบเทียบ</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/komparado" target="_blank" rel="noopener">https://lernu.net/gramatiko/komparado</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/komparado" target="_blank" rel="noopener">https://lernu.net/gramatiko/komparado</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="pli-plej"></a>Pli, plej</h2></div><div lang="th"><h2>Pli, plej</h2></div></div>
+<a id="pli-plej"></a><div class="row h2"><div lang="eo"><h2>Pli, plej</h2></div><div lang="th"><h2>Pli, plej</h2></div></div>
 <div class="row p"><div lang="eo"><p>Por montri gradojn de komparado oni uzas pli kaj plej, kiuj normale priskribas adjektivojn aŭ adverbojn, sed ankaŭ aliajn vortojn.</p></div><div lang="th"><p>เพื่อแสดงระดับของการเปรียบเทียบจะใช้ pli และ plej ซึ่งตามปกติใช้ขยายคำคุณศัพท์หรือกริยาวิเศษณ์ แต่ก็ใช้ขยายคำอื่น ๆ ได้ด้วย</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="pli"></a>Pli</h3></div><div lang="th"><h3>Pli</h3></div></div>
+<a id="pli"></a><div class="row h3"><div lang="eo"><h3>Pli</h3></div><div lang="th"><h3>Pli</h3></div></div>
 <div class="row p"><div lang="eo"><p>Pli montras, ke la priskribata eco, maniero, ago aŭ simile, superas ion alian, kun kio oni komparas. Por montri, kion pli-esprimo superas, oni uzas la vorteton ol:</p></div><div lang="th"><p>Pli แสดงว่าลักษณะ วิธีการ การกระทำ หรือสิ่งที่คล้ายกันที่ถูกขยายนั้นเหนือกว่าสิ่งอื่นที่นำมาเปรียบเทียบ เพื่อแสดงว่าสำนวน pli เหนือกว่าสิ่งใด จะใช้จุลศัพท์ ol:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La papero estas tre blanka, sed la neĝo estas <strong>pli</strong> blanka.<ul><li>La papero estas tre blanka, sed la neĝo estas pli blanka.</li></ul></li></ul></div><div lang="th"><ul><li>La papero estas tre blanka, sed la neĝo estas <strong>pli</strong> blanka.<ul><li>กระดาษขาวมาก แต่หิมะขาวกว่า</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La blankeco de la neĝo superas la blankecon de la papero.
-- Mi havas <strong>pli</strong> freŝan panon, ol vi.
-   - Mi havas pli freŝan panon, ol vi.</p></div><div lang="th"><p>  ความขาวของหิมะเหนือกว่าความขาวของกระดาษ
-- Mi havas <strong>pli</strong> freŝan panon, ol vi.
-   - ผมมีขนมปังที่สดกว่าของคุณ</p></div></div>
-<div class="row p"><div lang="eo"><p>  La freŝeco de mia pano superas la freŝecon de via pano.
-- Nu, iru <strong>pli</strong> rapide!
-   - Nu, iru pli rapide!</p></div><div lang="th"><p>  ความสดของขนมปังของผมเอาชนะความสดของขนมปังของคุณได้
-- Nu, iru <strong>pli</strong> rapide!
-   - เอาล่ะ ไปให้เร็วกว่านี้สิ!</p></div></div>
-<div class="row p"><div lang="eo"><p>  Via rapideco superu la nunan rapidecon.
-- Du homoj povas <strong>pli</strong> multe fari ol unu.
-   - Du homoj povas pli multe fari ol unu.</p></div><div lang="th"><p>  ขอให้ความเร็วของคุณเหนือกว่าความเร็วในตอนนี้
-- Du homoj povas <strong>pli</strong> multe fari ol unu.
-   - คนสองคนทำได้มากกว่าคนเดียว</p></div></div>
-<div class="row p"><div lang="eo"><p>  La kvanto, kiun povas fari du homoj, superas la kvanton, kiun povas fari unu homo.
-- Mia frato diris al Stefano, ke li amas lin <strong>pli</strong>, ol sin mem.
-   - Mia frato diris al Stefano, ke li amas lin pli, ol sin mem.</p></div><div lang="th"><p>  ปริมาณงานที่คนสองคนทำได้ เหนือกว่าปริมาณงานที่คนคนเดียวทำได้
-- Mia frato diris al Stefano, ke li amas lin <strong>pli</strong>, ol sin mem.
-   - พี่ชายของฉันบอกสเตฟาโนว่าเขารักสเตฟาโนมากกว่ารักตัวเอง</p></div></div>
-<div class="row p"><div lang="eo"><p>  La frato amas kaj Stefanon, kaj sin mem, sed lia amo al Stefano superas lian memamon.
-- Mieno lia montris <strong>pli</strong> suferon, sed ne koleron.
-   - Mieno lia montris pli suferon, sed ne koleron.</p></div><div lang="th"><p>  พี่ชายรักทั้งสเตฟาโนและตัวเอง แต่ความรักที่มีต่อสเตฟาโนเหนือกว่าความรักตัวเอง
-- Mieno lia montris <strong>pli</strong> suferon, sed ne koleron.
-   - สีหน้าของเขาแสดงความทุกข์ทรมานมากกว่า แต่ไม่ได้แสดงความโกรธ</p></div></div>
-<div class="row p"><div lang="eo"><p>  La mieno montris diversajn aferojn, sed suferon ĝi montris pli multe.
-- Ĝi eĉ unu minuton <strong>pli</strong> ne povus elteni.
-  Pli =
-  pli longe.
-   - Ĝi eĉ unu minuton pli ne povus elteni. Pli = pli longe.
-- Restas ĉirkaŭ dek personoj, ne <strong>pli</strong>. Pli = pli multaj.
-   - Restas ĉirkaŭ dek personoj, ne pli. Pli = pli multaj.</p></div><div lang="th"><p>  สีหน้าแสดงหลายสิ่ง แต่แสดงความทุกข์ทรมานมากกว่า
-- Ĝi eĉ unu minuton <strong>pli</strong> ne povus elteni.
-  Pli =
-  pli longe.
-   - เขาทนต่อไปไม่ได้แม้อีกนาทีเดียว Pli = pli longe (นานกว่า)
-- Restas ĉirkaŭ dek personoj, ne <strong>pli</strong>. Pli = pli multaj.
-   - เหลืออยู่ประมาณสิบคน ไม่มากกว่านั้น Pli = pli multaj (มากกว่า)</p></div></div>
+<div class="row p"><div lang="eo"><p>  La blankeco de la neĝo superas la blankecon de la papero.</p></div><div lang="th"><p>  ความขาวของหิมะเหนือกว่าความขาวของกระดาษ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi havas <strong>pli</strong> freŝan panon, ol vi.<ul><li>Mi havas pli freŝan panon, ol vi.</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas <strong>pli</strong> freŝan panon, ol vi.<ul><li>ผมมีขนมปังที่สดกว่าของคุณ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La freŝeco de mia pano superas la freŝecon de via pano.</p></div><div lang="th"><p>  ความสดของขนมปังของผมเอาชนะความสดของขนมปังของคุณได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Nu, iru <strong>pli</strong> rapide!<ul><li>Nu, iru pli rapide!</li></ul></li></ul></div><div lang="th"><ul><li>Nu, iru <strong>pli</strong> rapide!<ul><li>เอาล่ะ ไปให้เร็วกว่านี้สิ!</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Via rapideco superu la nunan rapidecon.</p></div><div lang="th"><p>  ขอให้ความเร็วของคุณเหนือกว่าความเร็วในตอนนี้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Du homoj povas <strong>pli</strong> multe fari ol unu.<ul><li>Du homoj povas pli multe fari ol unu.</li></ul></li></ul></div><div lang="th"><ul><li>Du homoj povas <strong>pli</strong> multe fari ol unu.<ul><li>คนสองคนทำได้มากกว่าคนเดียว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La kvanto, kiun povas fari du homoj, superas la kvanton, kiun povas fari unu homo.</p></div><div lang="th"><p>  ปริมาณงานที่คนสองคนทำได้ เหนือกว่าปริมาณงานที่คนคนเดียวทำได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mia frato diris al Stefano, ke li amas lin <strong>pli</strong>, ol sin mem.<ul><li>Mia frato diris al Stefano, ke li amas lin pli, ol sin mem.</li></ul></li></ul></div><div lang="th"><ul><li>Mia frato diris al Stefano, ke li amas lin <strong>pli</strong>, ol sin mem.<ul><li>พี่ชายของฉันบอกสเตฟาโนว่าเขารักสเตฟาโนมากกว่ารักตัวเอง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La frato amas kaj Stefanon, kaj sin mem, sed lia amo al Stefano superas lian memamon.</p></div><div lang="th"><p>  พี่ชายรักทั้งสเตฟาโนและตัวเอง แต่ความรักที่มีต่อสเตฟาโนเหนือกว่าความรักตัวเอง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mieno lia montris <strong>pli</strong> suferon, sed ne koleron.<ul><li>Mieno lia montris pli suferon, sed ne koleron.</li></ul></li></ul></div><div lang="th"><ul><li>Mieno lia montris <strong>pli</strong> suferon, sed ne koleron.<ul><li>สีหน้าของเขาแสดงความทุกข์ทรมานมากกว่า แต่ไม่ได้แสดงความโกรธ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La mieno montris diversajn aferojn, sed suferon ĝi montris pli multe.</p></div><div lang="th"><p>  สีหน้าแสดงหลายสิ่ง แต่แสดงความทุกข์ทรมานมากกว่า</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĝi eĉ unu minuton <strong>pli</strong> ne povus elteni.
+Pli =
+pli longe.<ul><li>Ĝi eĉ unu minuton pli ne povus elteni. Pli = pli longe.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi eĉ unu minuton <strong>pli</strong> ne povus elteni.
+Pli =
+pli longe.<ul><li>เขาทนต่อไปไม่ได้แม้อีกนาทีเดียว Pli = pli longe (นานกว่า)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Restas ĉirkaŭ dek personoj, ne <strong>pli</strong>. Pli = pli multaj.<ul><li>Restas ĉirkaŭ dek personoj, ne pli. Pli = pli multaj.</li></ul></li></ul></div><div lang="th"><ul><li>Restas ĉirkaŭ dek personoj, ne <strong>pli</strong>. Pli = pli multaj.<ul><li>เหลืออยู่ประมาณสิบคน ไม่มากกว่านั้น Pli = pli multaj (มากกว่า)</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ne konfuzu pli kun la vorteto plu, kiu montras, ke ago aŭ stato ne ĉesas, sed daŭras. Plu estas tempa vorteto: Tenu ankaŭ <strong>plu</strong> ĝin en sekreto. = Ne ĉesu teni ĝin en sekreto. Daŭrigu teni ĝin en sekreto. Ni ne ĉesis labori, sed <strong>plu</strong> faris niajn taskojn. Mi <strong>plu</strong> amos vin ĝis la morto.</p></div><div lang="th"><p>อย่าสับสน pli กับจุลศัพท์ plu ซึ่งแสดงว่าการกระทำหรือสถานะไม่หยุด แต่ดำเนินต่อไป Plu เป็นจุลศัพท์บอกเวลา: Tenu ankaŭ <strong>plu</strong> ĝin en sekreto. = Ne ĉesu teni ĝin en sekreto. Daŭrigu teni ĝin en sekreto. (เก็บเป็นความลับต่อไปด้วย) Ni ne ĉesis labori, sed <strong>plu</strong> faris niajn taskojn. (เราไม่ได้หยุดทำงาน แต่ทำหน้าที่ของเราต่อไป) Mi <strong>plu</strong> amos vin ĝis la morto. (ฉันจะรักเธอต่อไปจนตาย)</p></div></div>
 <div class="row p"><div lang="eo"><p>Pli povas montri tempon nur se alia tempa vorto ĉeestas aŭ estas subkomprenata:</p></div><div lang="th"><p>Pli จะแสดงเวลาได้ก็ต่อเมื่อมีคำบอกเวลาอื่นอยู่ด้วย หรือละไว้ในฐานที่เข้าใจ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li rakontis <strong>plu</strong>. = Li daŭrigis sian rakontadon.<ul><li>Li rakontis plu. = Li daŭrigis sian rakontadon.</li></ul></li></ul></div><div lang="th"><ul><li>Li rakontis <strong>plu</strong>. = Li daŭrigis sian rakontadon.<ul><li>เขาเล่าต่อไป = เขาเล่าเรื่องต่อ</li></ul></li></ul></div></div>
@@ -108,29 +100,17 @@
 <div class="row item"><div lang="eo"><ul><li>Li ne vivos <strong>plu</strong>. = Li ne vivos <strong>pli longe</strong>.<ul><li>Li ne vivos plu. = Li ne vivos pli longe.</li></ul></li></ul></div><div lang="th"><ul><li>Li ne vivos <strong>plu</strong>. = Li ne vivos <strong>pli longe</strong>.<ul><li>เขาจะไม่มีชีวิตอยู่ต่อไปอีกแล้ว = เขาจะไม่มีชีวิตอยู่นานกว่านี้</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi pensas, ke ĝi estos konstruata <strong>pli</strong> [longe] ol tri jarojn.<ul><li>Mi pensas, ke ĝi estos konstruata pli [longe] ol tri jarojn.</li></ul></li></ul></div><div lang="th"><ul><li>Mi pensas, ke ĝi estos konstruata <strong>pli</strong> [longe] ol tri jarojn.<ul><li>ฉันคิดว่ามันจะสร้าง [นาน] กว่าสามปี</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ĉi tie ne eblas plu, ĉar sekvas ol-esprimo, kiu postulas pli aŭ similan vorton.</p></div><div lang="th"><p>  ในที่นี้ใช้ plu ไม่ได้ เพราะตามด้วยสำนวน ol ซึ่งต้องใช้ pli หรือคำที่คล้ายกัน</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="plej"></a>Plej</h3></div><div lang="th"><h3>Plej</h3></div></div>
+<a id="plej"></a><div class="row h3"><div lang="eo"><h3>Plej</h3></div><div lang="th"><h3>Plej</h3></div></div>
 <div class="row p"><div lang="eo"><p>Plej montras, ke la priskribata eco, maniero, ago aŭ simile, superas ĉiujn aliajn, kun kiuj oni komparas. Povas esti ĉiuj aliaj, kiuj ekzistas, aŭ ĉiuj aliaj ene de la kunteksto:</p></div><div lang="th"><p>Plej แสดงว่าลักษณะ วิธีการ การกระทำ หรือสิ่งที่คล้ายกันที่ถูกขยายนั้นเหนือกว่าสิ่งอื่นทั้งหมดที่นำมาเปรียบเทียบ อาจเป็นสิ่งอื่นทั้งหมดที่มีอยู่ หรือสิ่งอื่นทั้งหมดภายในบริบทนั้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Aŭgusto estas mia <strong>plej</strong> amata filo.<ul><li>Aŭgusto estas mia plej amata filo.</li></ul></li></ul></div><div lang="th"><ul><li>Aŭgusto estas mia <strong>plej</strong> amata filo.<ul><li>เอากุสโตเป็นลูกชายที่ฉันรักที่สุด</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ne ekzistas filo, kiun mi amas pli.
-- Ŝi prenis la <strong>plej</strong> belan arĝentan vazon, kiu estis en la loĝejo.
-   - Ŝi prenis la plej belan arĝentan vazon, kiu estis en la loĝejo.</p></div><div lang="th"><p>  ไม่มีลูกชายคนไหนที่ฉันรักมากกว่านี้
-- Ŝi prenis la <strong>plej</strong> belan arĝentan vazon, kiu estis en la loĝejo.
-   - เธอหยิบแจกันเงินที่สวยที่สุดในบ้านมา</p></div></div>
-<div class="row p"><div lang="eo"><p>  Pli bela vazo tie ne ekzistis.
-- Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la <strong>plej</strong> malgranda bagatelo.
-   - Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la plej malgranda bagatelo.
-- Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de <strong>plej</strong> kuraĝa viro.
-   - Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de plej kuraĝa viro.
-- <strong>Plej</strong> multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. =
-  Li <strong>plej</strong> amas, ke...
-   - Plej multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. = Li plej amas, ke...</p></div><div lang="th"><p>  ที่นั่นไม่มีแจกันที่สวยกว่านี้
-- Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la <strong>plej</strong> malgranda bagatelo.
-   - เขาเป็นคนโกรธง่ายมาก และมักตื่นเต้นกับเรื่องเล็กน้อยที่สุด
-- Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de <strong>plej</strong> kuraĝa viro.
-   - เขาได้ยินเสียงดังที่อาจทำให้หัวใจแม้ของชายที่กล้าหาญที่สุดหวาดกลัว
-- <strong>Plej</strong> multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. =
-  Li <strong>plej</strong> amas, ke...
-   - สิ่งที่เขาชอบที่สุดคือการได้รับการต้อนรับอย่างดี และการเลี้ยงดูที่ดี = เขาชอบที่สุด...</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ne ekzistas filo, kiun mi amas pli.</p></div><div lang="th"><p>  ไม่มีลูกชายคนไหนที่ฉันรักมากกว่านี้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi prenis la <strong>plej</strong> belan arĝentan vazon, kiu estis en la loĝejo.<ul><li>Ŝi prenis la plej belan arĝentan vazon, kiu estis en la loĝejo.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi prenis la <strong>plej</strong> belan arĝentan vazon, kiu estis en la loĝejo.<ul><li>เธอหยิบแจกันเงินที่สวยที่สุดในบ้านมา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Pli bela vazo tie ne ekzistis.</p></div><div lang="th"><p>  ที่นั่นไม่มีแจกันที่สวยกว่านี้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la <strong>plej</strong> malgranda bagatelo.<ul><li>Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la plej malgranda bagatelo.</li></ul></li></ul></div><div lang="th"><ul><li>Li estas tre ekkolerema kaj ekscitiĝas ofte ĉe la <strong>plej</strong> malgranda bagatelo.<ul><li>เขาเป็นคนโกรธง่ายมาก และมักตื่นเต้นกับเรื่องเล็กน้อยที่สุด</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de <strong>plej</strong> kuraĝa viro.<ul><li>Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de plej kuraĝa viro.</li></ul></li></ul></div><div lang="th"><ul><li>Li ekaŭdis bruan tonon, kiu povis ektimigi la koron eĉ de <strong>plej</strong> kuraĝa viro.<ul><li>เขาได้ยินเสียงดังที่อาจทำให้หัวใจแม้ของชายที่กล้าหาญที่สุดหวาดกลัว</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Plej</strong> multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. =
+Li <strong>plej</strong> amas, ke...<ul><li>Plej multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. = Li plej amas, ke...</li></ul></li></ul></div><div lang="th"><ul><li><strong>Plej</strong> multe li amas, ke oni lin bone akceptu, ke la regalado estu bona. =
+Li <strong>plej</strong> amas, ke...<ul><li>สิ่งที่เขาชอบที่สุดคือการได้รับการต้อนรับอย่างดี และการเลี้ยงดูที่ดี = เขาชอบที่สุด...</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Por montri tiun grupon, ene de kiu validas plej-esprimo, oni uzas normale la prepozicion el: Ŝi estas la plej saĝa <strong>el ĉiuj</strong>, kiujn mi konas. Oni povas ankaŭ montri, kie plej-esprimo validas, per en, sur, inter aŭ alia loka prepozicio: Ĝi estas la plej alta montaro <strong>en Azio</strong>.</p></div><div lang="th"><p>เพื่อแสดงกลุ่มที่สำนวน plej มีผลใช้ ตามปกติจะใช้คำบุพบท el: Ŝi estas la plej saĝa <strong>el ĉiuj</strong>, kiujn mi konas. (เธอฉลาดที่สุดในบรรดาทุกคนที่ฉันรู้จัก) อาจแสดงว่าสำนวน plej มีผลใช้ที่ใดด้วย en, sur, inter หรือคำบุพบทบอกสถานที่อื่น ๆ: Ĝi estas la plej alta montaro <strong>en Azio</strong>. (นี่คือเทือกเขาที่สูงที่สุดในเอเชีย)</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam oni komparas ekzakte du aferojn, malaperas la diferenco inter la pli kaj la plej. Se unu afero el du estas pli granda ol la alia, ĝi estas aŭtomate ankaŭ la plej granda el ili:</p></div><div lang="th"><p>เมื่อเปรียบเทียบสองสิ่งพอดี ความแตกต่างระหว่าง la pli กับ la plej จะหายไป ถ้าสิ่งหนึ่งในสองสิ่งใหญ่กว่าอีกสิ่งหนึ่ง สิ่งนั้นก็ย่อมเป็นสิ่งที่ใหญ่ที่สุดในสองสิ่งนั้นโดยอัตโนมัติ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĝi estas <strong>la pli</strong> bona el la du. = Ĝi estas <strong>la plej</strong> bona el la du.<ul><li>Ĝi estas la pli bona el la du. = Ĝi estas la plej bona el la du.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi estas <strong>la pli</strong> bona el la du. = Ĝi estas <strong>la plej</strong> bona el la du.<ul><li>มันดีกว่าในสองอย่างนั้น = มันดีที่สุดในสองอย่างนั้น</li></ul></li></ul></div></div>
@@ -138,7 +118,7 @@
 <div class="row item"><div lang="eo"><ul><li>Ŝi estas <strong>la pli</strong> aĝa. = Ŝi estas <strong>la plej</strong> aĝa el la du.<ul><li>Ŝi estas la pli aĝa. = Ŝi estas la plej aĝa el la du.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi estas <strong>la pli</strong> aĝa. = Ŝi estas <strong>la plej</strong> aĝa el la du.<ul><li>เธอเป็นคนที่อายุมากกว่า = เธออายุมากที่สุดในสองคนนั้น</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Sed en iaj kuntekstoj ne nepre estas nur du: Ĉu tiu estas unu el viaj malpli aĝaj fratinoj? Ne, ŝi estas <strong>la pli</strong> aĝa. Ŝi estas tiu el miaj multaj fratinoj, kiu estas pli aĝa ol mi.</p></div><div lang="th"><p>แต่ในบางบริบทก็ไม่จำเป็นต้องมีเพียงสองสิ่ง: Ĉu tiu estas unu el viaj malpli aĝaj fratinoj? Ne, ŝi estas <strong>la pli</strong> aĝa. (นั่นเป็นน้องสาวคนหนึ่งของคุณหรือ? ไม่ใช่ เธอเป็นพี่) เธอเป็นคนหนึ่งในบรรดาพี่น้องผู้หญิงหลายคนของฉันที่อายุมากกว่าฉัน</p></div></div>
 <div class="row p"><div lang="eo"><p>Multaj eĉ opinias, ke oni devas uzi la pli, kiam oni komparas du aferojn, kaj ke la plej tiam estas malkorekta. Ĉiuokaze estas ofte pli elegante uzi la pli.</p></div><div lang="th"><p>หลายคนถึงกับเห็นว่า เมื่อเปรียบเทียบสองสิ่ง ต้องใช้ la pli และการใช้ la plej ในกรณีนั้นไม่ถูกต้อง อย่างไรก็ตาม การใช้ la pli มักจะดูสละสลวยกว่า</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="malpli-malplej"></a>Malpli, malplej</h3></div><div lang="th"><h3>Malpli, malplej</h3></div></div>
+<a id="malpli-malplej"></a><div class="row h3"><div lang="eo"><h3>Malpli, malplej</h3></div><div lang="th"><h3>Malpli, malplej</h3></div></div>
 <div class="row p"><div lang="eo"><p>Por kompari oni ankaŭ povas uzi la formojn malpli kaj malplej:</p></div><div lang="th"><p>ในการเปรียบเทียบ อาจใช้รูป malpli และ malplej ได้ด้วย:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Via pano estas <strong>malpli</strong> freŝa, ol mia. ≈
 ...<strong>pli</strong> malfreŝa...<ul><li>Via pano estas malpli freŝa, ol mia. ≈ ...pli malfreŝa...</li></ul></li></ul></div><div lang="th"><ul><li>Via pano estas <strong>malpli</strong> freŝa, ol mia. ≈
@@ -156,67 +136,34 @@
 ...la <strong>pli</strong> juna...<ul><li>Li estas la malpli aĝa frato (el la du fratoj). ≈ ...la pli juna...</li></ul></li></ul></div><div lang="th"><ul><li>Li estas la <strong>malpli</strong> aĝa frato (el la du fratoj). ≈
 ...la <strong>pli</strong> juna...<ul><li>เขาเป็นคนที่อายุน้อยกว่า (ในพี่น้องชายสองคน) ≈ ...คนที่เด็กกว่า...</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje oni povas movi la MAL-prefikson laŭplaĉe en tiaj ĉi frazoj, sed ofte estas nuanca diferenco. La diferenco eĉ povas esti grandega: Li estas <strong>malpli</strong> bela ol vi. Li estas <strong>pli</strong> malbela ol vi. La unua varianto estas komplimento. La dua estas insulto.</p></div><div lang="th"><p>บางครั้งในประโยคแบบนี้สามารถย้ายอุปสรรค MAL ไปไว้ตรงไหนก็ได้ตามต้องการ แต่บ่อยครั้งจะมีความแตกต่างทางความหมายเล็กน้อย ความแตกต่างนั้นอาจมากมหาศาลด้วยซ้ำ: Li estas <strong>malpli</strong> bela ol vi. Li estas <strong>pli</strong> malbela ol vi. แบบแรกเป็นคำชม แบบที่สองเป็นคำดูถูก</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="kiel-eble-plej"></a>Kiel eble plej</h3></div><div lang="th"><h3>Kiel eble plej</h3></div></div>
+<a id="kiel-eble-plej"></a><div class="row h3"><div lang="eo"><h3>Kiel eble plej</h3></div><div lang="th"><h3>Kiel eble plej</h3></div></div>
 <div class="row p"><div lang="eo"><p>La esprimo kiel eble plej montras volon maksimumigi ion. Ĝi montras, ke oni uzu ĉiujn eblojn por atingi plej altan gradon:</p></div><div lang="th"><p>สำนวน kiel eble plej แสดงความต้องการทำให้บางสิ่งถึงขีดสุด แสดงว่าควรใช้ทุกวิถีทางเพื่อให้ถึงระดับสูงสุด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La vortaro devis havi amplekson <strong>kiel eble plej</strong> malgrandan.<ul><li>La vortaro devis havi amplekson kiel eble plej malgrandan.</li></ul></li></ul></div><div lang="th"><ul><li>La vortaro devis havi amplekson <strong>kiel eble plej</strong> malgrandan.<ul><li>พจนานุกรมต้องมีขนาดเล็กที่สุดเท่าที่จะเป็นไปได้</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ju pli malgranda, des pli bone.
-- Diru <strong>kiel eble plej</strong> rapide, per kio mi povas esti utila al vi!
-   - Diru kiel eble plej rapide, per kio mi povas esti utila al vi!</p></div><div lang="th"><p>  ยิ่งเล็กยิ่งดี
-- Diru <strong>kiel eble plej</strong> rapide, per kio mi povas esti utila al vi!
-   - บอกมาให้เร็วที่สุดเท่าที่จะทำได้ว่าฉันจะช่วยอะไรคุณได้บ้าง!</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ju pli malgranda, des pli bone.</p></div><div lang="th"><p>  ยิ่งเล็กยิ่งดี</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Diru <strong>kiel eble plej</strong> rapide, per kio mi povas esti utila al vi!<ul><li>Diru kiel eble plej rapide, per kio mi povas esti utila al vi!</li></ul></li></ul></div><div lang="th"><ul><li>Diru <strong>kiel eble plej</strong> rapide, per kio mi povas esti utila al vi!<ul><li>บอกมาให้เร็วที่สุดเท่าที่จะทำได้ว่าฉันจะช่วยอะไรคุณได้บ้าง!</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Uzu vian maksimuman rapidecon.</p></div><div lang="th"><p>  ใช้ความเร็วสูงสุดของคุณ</p></div></div>
 <div class="row p"><div lang="eo"><p>Alia populara varianto estas plejeble: Faru tion <strong>plejeble</strong> rapide!</p></div><div lang="th"><p>อีกรูปแบบหนึ่งที่นิยมคือ plejeble: Faru tion <strong>plejeble</strong> rapide!</p></div></div>
 <div class="row p"><div lang="eo"><p>Ne konfuzu kiel eble plej kun kiom eble (plej/pli), kiu havas limigan nuancon. Dum kiel eble plej instigas al maksimumo, kiom eble (pli/plej) montras, ke troviĝas limoj de la ebloj:</p></div><div lang="th"><p>อย่าสับสน kiel eble plej กับ kiom eble (plej/pli) ซึ่งมีความหมายแฝงเชิงจำกัด ขณะที่ kiel eble plej กระตุ้นให้ไปถึงขีดสุด kiom eble (pli/plej) แสดงว่าความเป็นไปได้นั้นมีขีดจำกัด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Estas dezirinde ke ĉiuj uzu la novajn vortojn <strong>kiom eble</strong> egale.<ul><li>Estas dezirinde ke ĉiuj uzu la novajn vortojn kiom eble egale.</li></ul></li></ul></div><div lang="th"><ul><li>Estas dezirinde ke ĉiuj uzu la novajn vortojn <strong>kiom eble</strong> egale.<ul><li>ควรให้ทุกคนใช้คำใหม่ ๆ เท่า ๆ กันเท่าที่จะเป็นไปได้</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Tute plena egaleco verŝajne ne estas ebla.
-- Mi <strong>kiom eble</strong> evitas tiun vorton. =
-  Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.
-   - Mi kiom eble evitas tiun vorton. = Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.
-- Li devas — <strong>kiom</strong> tio estas <strong>ebla</strong> — uzi lingvon <strong>kiom eble plej</strong> neŭtralan.
-   - Li devas — kiom tio estas ebla — uzi lingvon kiom eble plej neŭtralan.</p></div><div lang="th"><p>  ความเท่าเทียมกันอย่างสมบูรณ์คงเป็นไปไม่ได้
-- Mi <strong>kiom eble</strong> evitas tiun vorton. =
-  Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.
-   - ฉันพยายามหลีกเลี่ยงคำนั้นเท่าที่ทำได้ = ฉันพยายามหลีกเลี่ยงคำนั้นจริง ๆ แต่ก็อาจเป็นไปได้ว่าทำแบบนั้นไม่ได้ทุกครั้ง
-- Li devas — <strong>kiom</strong> tio estas <strong>ebla</strong> — uzi lingvon <strong>kiom eble plej</strong> neŭtralan.
-   - เขาต้อง — เท่าที่เป็นไปได้ — ใช้ภาษาที่เป็นกลางที่สุดเท่าที่จะทำได้</p></div></div>
+<div class="row p"><div lang="eo"><p>  Tute plena egaleco verŝajne ne estas ebla.</p></div><div lang="th"><p>  ความเท่าเทียมกันอย่างสมบูรณ์คงเป็นไปไม่ได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi <strong>kiom eble</strong> evitas tiun vorton. =
+Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.<ul><li>Mi kiom eble evitas tiun vorton. = Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.</li></ul></li></ul></div><div lang="th"><ul><li>Mi <strong>kiom eble</strong> evitas tiun vorton. =
+Mi vere provas eviti tiun vorton, sed povas esti, ke tio ne ĉiam eblas.<ul><li>ฉันพยายามหลีกเลี่ยงคำนั้นเท่าที่ทำได้ = ฉันพยายามหลีกเลี่ยงคำนั้นจริง ๆ แต่ก็อาจเป็นไปได้ว่าทำแบบนั้นไม่ได้ทุกครั้ง</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li devas — <strong>kiom</strong> tio estas <strong>ebla</strong> — uzi lingvon <strong>kiom eble plej</strong> neŭtralan.<ul><li>Li devas — kiom tio estas ebla — uzi lingvon kiom eble plej neŭtralan.</li></ul></li></ul></div><div lang="th"><ul><li>Li devas — <strong>kiom</strong> tio estas <strong>ebla</strong> — uzi lingvon <strong>kiom eble plej</strong> neŭtralan.<ul><li>เขาต้อง — เท่าที่เป็นไปได้ — ใช้ภาษาที่เป็นกลางที่สุดเท่าที่จะทำได้</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Alia varianto kun limiga nuanco estas laŭeble plej.</p></div><div lang="th"><p>อีกรูปแบบหนึ่งที่มีความหมายแฝงเชิงจำกัดคือ laŭeble plej</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="kiel-ol"></a>Kiel kaj ol</h2></div><div lang="th"><h2>Kiel และ ol</h2></div></div>
+<a id="kiel-ol"></a><div class="row h2"><div lang="eo"><h2>Kiel kaj ol</h2></div><div lang="th"><h2>Kiel และ ol</h2></div></div>
 <div class="row p"><div lang="eo"><p>Per la vortetoj kiel kaj ol oni povas montri, kun kio oni komparas. En tia uzado kiel kaj ol similas al <a href="12-03_prepozicioj.html">prepozicioj</a>, sed ankaŭ al <a href="25_subfrazoj.html">subjunkcioj</a>. Oni povas diri, ke ili formas propran vortkategorion: <strong>komparaj vortetoj</strong>.</p></div><div lang="th"><p>ด้วยจุลศัพท์ kiel และ ol สามารถแสดงสิ่งที่นำมาเปรียบเทียบได้ ในการใช้แบบนี้ kiel และ ol คล้ายกับ<a href="12-03_prepozicioj.html">คำบุพบท</a> แต่ก็คล้ายกับ<a href="25_subfrazoj.html">คำเชื่อมอนุประโยค</a>ด้วย อาจกล่าวได้ว่าคำเหล่านี้เป็นหมวดคำของตัวเอง คือ<strong>จุลศัพท์เปรียบเทียบ</strong></p></div></div>
 <div class="row p"><div lang="eo"><p>Per kiel oni faras <strong>egalecajn komparojn</strong>, kiuj montras, al kio io similas. Kiel povas kunlabori kun TI-vorto aŭ sama/same, sed ofte tia vorto estas nur subkomprenata:</p></div><div lang="th"><p>ด้วย kiel สามารถสร้าง<strong>การเปรียบเทียบแบบเท่ากัน</strong> ซึ่งแสดงว่าบางสิ่งคล้ายกับอะไร Kiel อาจทำงานร่วมกับคำที่ขึ้นต้นด้วย TI หรือ sama/same แต่บ่อยครั้งคำเหล่านั้นถูกละไว้ในฐานที่เข้าใจ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tiu ĉi malfreŝa pano estas malmola, <strong>kiel ŝtono</strong>.<ul><li>Tiu ĉi malfreŝa pano estas malmola, kiel ŝtono.</li></ul></li></ul></div><div lang="th"><ul><li>Tiu ĉi malfreŝa pano estas malmola, <strong>kiel ŝtono</strong>.<ul><li>ขนมปังเก่านี้แข็งเหมือนหิน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La malmoleco de la pano similas al la malmoleco de ŝtono.
-- Ŝiaj okuloj estis <strong>kiel du steloj</strong>. = Ŝiaj okuloj similis al du steloj.
-   - Ŝiaj okuloj estis kiel du steloj. = Ŝiaj okuloj similis al du steloj.
-- Nia regimentestro estas por siaj soldatoj <strong>kiel bona patro</strong>.
-   - Nia regimentestro estas por siaj soldatoj kiel bona patro.
-- Mi ĝojas, ke vi havas tian saman opinion, <strong>kiel mi</strong>.
-   - Mi ĝojas, ke vi havas tian saman opinion, kiel mi.
-- Li estis <strong>kiel senviva</strong>. = Lia eco similis al senviveco.
-   - Li estis kiel senviva. = Lia eco similis al senviveco.
-- Sentu vin tute <strong>kiel hejme</strong>.
-   - Sentu vin tute kiel hejme.
-- Diskuti kun li estas same senutile, <strong>kiel draŝi venton</strong>.
-   - Diskuti kun li estas same senutile, kiel draŝi venton.
-- Mi zorgas pri ŝi tiel, <strong>kiel mi zorgas pri mi mem</strong>.
-   - Mi zorgas pri ŝi tiel, kiel mi zorgas pri mi mem.
-- La afero ne estas tia, <strong>kiel oni pensas</strong>.
-   - La afero ne estas tia, kiel oni pensas.</p></div><div lang="th"><p>  ความแข็งของขนมปังคล้ายกับความแข็งของหิน
-- Ŝiaj okuloj estis <strong>kiel du steloj</strong>. = Ŝiaj okuloj similis al du steloj.
-   - ดวงตาของเธอเหมือนดาวสองดวง = ดวงตาของเธอคล้ายกับดาวสองดวง
-- Nia regimentestro estas por siaj soldatoj <strong>kiel bona patro</strong>.
-   - ผู้บังคับกองพันของเราเป็นเหมือนพ่อที่ดีสำหรับทหารของเขา
-- Mi ĝojas, ke vi havas tian saman opinion, <strong>kiel mi</strong>.
-   - ฉันดีใจที่คุณมีความเห็นแบบเดียวกับฉัน
-- Li estis <strong>kiel senviva</strong>. = Lia eco similis al senviveco.
-   - เขาเหมือนคนไร้ชีวิต = สภาพของเขาคล้ายกับความไร้ชีวิต
-- Sentu vin tute <strong>kiel hejme</strong>.
-   - ทำตัวตามสบายเหมือนอยู่บ้านเลยนะ
-- Diskuti kun li estas same senutile, <strong>kiel draŝi venton</strong>.
-   - การถกเถียงกับเขาไร้ประโยชน์พอ ๆ กับการนวดลม
-- Mi zorgas pri ŝi tiel, <strong>kiel mi zorgas pri mi mem</strong>.
-   - ฉันดูแลเธอเหมือนกับที่ฉันดูแลตัวเอง
-- La afero ne estas tia, <strong>kiel oni pensas</strong>.
-   - เรื่องนี้ไม่ได้เป็นอย่างที่คนคิดกัน</p></div></div>
+<div class="row p"><div lang="eo"><p>  La malmoleco de la pano similas al la malmoleco de ŝtono.</p></div><div lang="th"><p>  ความแข็งของขนมปังคล้ายกับความแข็งของหิน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝiaj okuloj estis <strong>kiel du steloj</strong>. = Ŝiaj okuloj similis al du steloj.<ul><li>Ŝiaj okuloj estis kiel du steloj. = Ŝiaj okuloj similis al du steloj.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝiaj okuloj estis <strong>kiel du steloj</strong>. = Ŝiaj okuloj similis al du steloj.<ul><li>ดวงตาของเธอเหมือนดาวสองดวง = ดวงตาของเธอคล้ายกับดาวสองดวง</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Nia regimentestro estas por siaj soldatoj <strong>kiel bona patro</strong>.<ul><li>Nia regimentestro estas por siaj soldatoj kiel bona patro.</li></ul></li></ul></div><div lang="th"><ul><li>Nia regimentestro estas por siaj soldatoj <strong>kiel bona patro</strong>.<ul><li>ผู้บังคับกองพันของเราเป็นเหมือนพ่อที่ดีสำหรับทหารของเขา</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi ĝojas, ke vi havas tian saman opinion, <strong>kiel mi</strong>.<ul><li>Mi ĝojas, ke vi havas tian saman opinion, kiel mi.</li></ul></li></ul></div><div lang="th"><ul><li>Mi ĝojas, ke vi havas tian saman opinion, <strong>kiel mi</strong>.<ul><li>ฉันดีใจที่คุณมีความเห็นแบบเดียวกับฉัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li estis <strong>kiel senviva</strong>. = Lia eco similis al senviveco.<ul><li>Li estis kiel senviva. = Lia eco similis al senviveco.</li></ul></li></ul></div><div lang="th"><ul><li>Li estis <strong>kiel senviva</strong>. = Lia eco similis al senviveco.<ul><li>เขาเหมือนคนไร้ชีวิต = สภาพของเขาคล้ายกับความไร้ชีวิต</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Sentu vin tute <strong>kiel hejme</strong>.<ul><li>Sentu vin tute kiel hejme.</li></ul></li></ul></div><div lang="th"><ul><li>Sentu vin tute <strong>kiel hejme</strong>.<ul><li>ทำตัวตามสบายเหมือนอยู่บ้านเลยนะ</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Diskuti kun li estas same senutile, <strong>kiel draŝi venton</strong>.<ul><li>Diskuti kun li estas same senutile, kiel draŝi venton.</li></ul></li></ul></div><div lang="th"><ul><li>Diskuti kun li estas same senutile, <strong>kiel draŝi venton</strong>.<ul><li>การถกเถียงกับเขาไร้ประโยชน์พอ ๆ กับการนวดลม</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi zorgas pri ŝi tiel, <strong>kiel mi zorgas pri mi mem</strong>.<ul><li>Mi zorgas pri ŝi tiel, kiel mi zorgas pri mi mem.</li></ul></li></ul></div><div lang="th"><ul><li>Mi zorgas pri ŝi tiel, <strong>kiel mi zorgas pri mi mem</strong>.<ul><li>ฉันดูแลเธอเหมือนกับที่ฉันดูแลตัวเอง</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La afero ne estas tia, <strong>kiel oni pensas</strong>.<ul><li>La afero ne estas tia, kiel oni pensas.</li></ul></li></ul></div><div lang="th"><ul><li>La afero ne estas tia, <strong>kiel oni pensas</strong>.<ul><li>เรื่องนี้ไม่ได้เป็นอย่างที่คนคิดกัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Per ol oni faras <strong>malegalecajn komparojn</strong>, kiuj montras, al kio io malsimilas. Ol normale kunlaboras kun pli, malpli, malsama, malsame, alia aŭ alie:</p></div><div lang="th"><p>ด้วย ol สามารถสร้าง<strong>การเปรียบเทียบแบบไม่เท่ากัน</strong> ซึ่งแสดงว่าบางสิ่งต่างจากอะไร ตามปกติ Ol ทำงานร่วมกับ pli, malpli, malsama, malsame, alia หรือ alie:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Lakto estas pli nutra, <strong>ol vino</strong>. = Lakto malsimilas al vino laŭ la nutreco.<ul><li>Lakto estas pli nutra, ol vino. = Lakto malsimilas al vino laŭ la nutreco.</li></ul></li></ul></div><div lang="th"><ul><li>Lakto estas pli nutra, <strong>ol vino</strong>. = Lakto malsimilas al vino laŭ la nutreco.<ul><li>นมมีคุณค่าทางอาหารมากกว่าไวน์ = นมต่างจากไวน์ในด้านคุณค่าทางอาหาร</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi havas pli freŝan panon, <strong>ol vi</strong>. = Se oni komparas kun vi (kun la pano, kiun vi havas), mi havas pli freŝan panon.<ul><li>Mi havas pli freŝan panon, ol vi. = Se oni komparas kun vi (kun la pano, kiun vi havas), mi havas pli freŝan panon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas pli freŝan panon, <strong>ol vi</strong>. = Se oni komparas kun vi (kun la pano, kiun vi havas), mi havas pli freŝan panon.<ul><li>ฉันมีขนมปังที่สดกว่าของคุณ = ถ้าเปรียบเทียบกับคุณ (กับขนมปังที่คุณมี) ฉันมีขนมปังที่สดกว่า</li></ul></li></ul></div></div>
@@ -232,95 +179,41 @@
 ...ol elekti la vivon...<ul><li>Preferos la morton ol la vivon ĉiuj restintoj. = ...ol elekti la vivon...</li></ul></li></ul></div><div lang="th"><ul><li>Preferos la morton <strong>ol la vivon</strong> ĉiuj restintoj. =
 ...ol elekti la vivon...<ul><li>บรรดาผู้ที่เหลืออยู่จะเลือกความตายมากกว่าชีวิต = ...มากกว่าการเลือกชีวิต...</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ol rilatas al subkomprenata infinitivo. Tial oni uzas ol.</p></div><div lang="th"><p>  Ol เกี่ยวข้องกับสภาวมาลาที่ละไว้ในฐานที่เข้าใจ ดังนั้นจึงใช้ ol</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="kiel-ol-rolmontriloj"></a>Kiel kaj ol kune kun rolmontriloj</h3></div><div lang="th"><h3>Kiel และ ol ที่ใช้ร่วมกับตัวบอกหน้าที่</h3></div></div>
+<a id="kiel-ol-rolmontriloj"></a><div class="row h3"><div lang="eo"><h3>Kiel kaj ol kune kun rolmontriloj</h3></div><div lang="th"><h3>Kiel และ ol ที่ใช้ร่วมกับตัวบอกหน้าที่</h3></div></div>
 <div class="row p"><div lang="eo"><p>Se post kompara kiel aŭ ol aperas substantiva frazparto (aŭ pronomo) sen rolmontrilo, la komparo rilatas al la subjekto de la frazo. La kiel-afero aŭ ol-afero iel estas subjekto en fraza ideo. Tia kiel-esprimo aŭ ol-esprimo ankaŭ povas respondi al alia frazrolo, kiu ne havu rolmontrilon, ekz. <a href="12-01_nominativo.html#predikativo">predikativo</a>.</p></div><div lang="th"><p>ถ้าหลัง kiel หรือ ol ที่ใช้เปรียบเทียบมีส่วนของประโยคที่เป็นคำนาม (หรือคำสรรพนาม) ที่ไม่มีตัวบอกหน้าที่ การเปรียบเทียบนั้นจะเกี่ยวกับประธานของประโยค สิ่งที่อยู่หลัง kiel หรือ ol เป็นเหมือนประธานในความคิดของประโยค สำนวน kiel หรือ ol แบบนี้อาจตรงกับหน้าที่ในประโยคอื่นที่ไม่มีตัวบอกหน้าที่ได้ด้วย เช่น <a href="12-01_nominativo.html#predikativo">ส่วนขยายผ่านทางกริยา</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Se tia kompara esprimo estu komprenata kiel objekto aŭ adjekto, oni devas uzi rolmontrilon por montri tion:</p></div><div lang="th"><p>ถ้าต้องการให้สำนวนเปรียบเทียบแบบนี้เข้าใจเป็นกรรมหรือส่วนขยายภาคแสดง ต้องใช้ตัวบอกหน้าที่เพื่อแสดงสิ่งนั้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi elektis lin <strong>kiel prezidanto</strong>.<ul><li>Mi elektis lin kiel prezidanto.</li></ul></li></ul></div><div lang="th"><ul><li>Mi elektis lin <strong>kiel prezidanto</strong>.<ul><li>ฉันในฐานะประธานเลือกเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Subkomprenata ideo: Prezidanto elektis lin. La prezidanto estis mi, la subjekto de la frazo.
-- Mi elektis lin <strong>kiel prezidanton</strong>.
-   - Mi elektis lin kiel prezidanton.</p></div><div lang="th"><p>  นัยของประโยค: Prezidanto elektis lin. (ประธานเลือกเขา) ประธานคือฉัน ซึ่งเป็นประธานของประโยค
-- Mi elektis lin <strong>kiel prezidanton</strong>.
-   - ฉันเลือกเขาให้เป็นประธาน</p></div></div>
-<div class="row p"><div lang="eo"><p>  Subkomprenata ideo: Mi elektis prezidanton. Prezidanto fariĝis li, la objekto de la frazo.
-- Li amos sian landon pli <strong>ol ĉiuj aliaj landoj</strong>. (Ĉiuj aliaj landoj amos lian landon malpli.)
-   - Li amos sian landon pli ol ĉiuj aliaj landoj. (Ĉiuj aliaj landoj amos lian landon malpli.)
-- Li amos sian landon pli <strong>ol ĉiujn aliajn landojn</strong>. (Li amos ĉiujn aliajn landojn malpli.)
-   - Li amos sian landon pli ol ĉiujn aliajn landojn. (Li amos ĉiujn aliajn landojn malpli.)
-- Tie la suno lumis multe pli hele <strong>ol ni</strong>. (Ni lumis malpli hele.)
-   - Tie la suno lumis multe pli hele ol ni. (Ni lumis malpli hele.)
-- Tie la suno lumis multe pli hele <strong>ol ĉe ni</strong>. (Ĉe ni la suno lumis malpli hele.)
-   - Tie la suno lumis multe pli hele ol ĉe ni. (Ĉe ni la suno lumis malpli hele.)
-- Li uzas Esperanton, <strong>kiel sekretan lingvon</strong>. (Li uzas sekretan lingvon.)
-   - Li uzas Esperanton, kiel sekretan lingvon. (Li uzas sekretan lingvon.)
-- Ŝi havas multe da ne-Esperantistoj <strong>kiel amikojn</strong>. (Ŝi havas amikojn.)
-   - Ŝi havas multe da ne-Esperantistoj kiel amikojn. (Ŝi havas amikojn.)
-- Al vi <strong>kiel al esperantistoj</strong> mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)
-   - Al vi kiel al esperantistoj mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)
-- Estis tie tiel lume, preskaŭ kiel <strong>dum la tago</strong>. (Dum la tago estas tiel lume.)
-   - Estis tie tiel lume, preskaŭ kiel dum la tago. (Dum la tago estas tiel lume.)
-- Mia frato diris al Stefano, ke li amas lin pli, <strong>ol sin mem</strong>. (Li amas sin mem.)
-   - Mia frato diris al Stefano, ke li amas lin pli, ol sin mem. (Li amas sin mem.)
-- Estas ja pli bone havi ion, <strong>ol nenion</strong>. (Oni povus havi nenion.)
-   - Estas ja pli bone havi ion, ol nenion. (Oni povus havi nenion.)
-- Neniam mi amis lin pli multe, <strong>ol en la tago, kiam li de tie ĉi forveturis</strong>. (En tiu tago mi amis lin multe.)
-   - Neniam mi amis lin pli multe, ol en la tago, kiam li de tie ĉi forveturis. (En tiu tago mi amis lin multe.)
-- Antono devis pensi pri io alia <strong>ol pri sia ama aflikto</strong>. (Li ne pensu nur pri sia ama aflikto.)
-   - Antono devis pensi pri io alia ol pri sia ama aflikto. (Li ne pensu nur pri sia ama aflikto.)</p></div><div lang="th"><p>  นัยของประโยค: Mi elektis prezidanton. (ฉันเลือกประธาน) ผู้ที่ได้เป็นประธานคือเขา ซึ่งเป็นกรรมของประโยค
-- Li amos sian landon pli <strong>ol ĉiuj aliaj landoj</strong>. (Ĉiuj aliaj landoj amos lian landon malpli.)
-   - เขาจะรักประเทศของเขามากกว่าที่ประเทศอื่น ๆ ทั้งหมดรัก (ประเทศอื่น ๆ ทั้งหมดจะรักประเทศของเขาน้อยกว่า)
-- Li amos sian landon pli <strong>ol ĉiujn aliajn landojn</strong>. (Li amos ĉiujn aliajn landojn malpli.)
-   - เขาจะรักประเทศของเขามากกว่าประเทศอื่น ๆ ทั้งหมด (เขาจะรักประเทศอื่น ๆ ทั้งหมดน้อยกว่า)
-- Tie la suno lumis multe pli hele <strong>ol ni</strong>. (Ni lumis malpli hele.)
-   - ที่นั่นดวงอาทิตย์ส่องแสงสว่างกว่าพวกเรามาก (พวกเราส่องแสงสว่างน้อยกว่า)
-- Tie la suno lumis multe pli hele <strong>ol ĉe ni</strong>. (Ĉe ni la suno lumis malpli hele.)
-   - ที่นั่นดวงอาทิตย์ส่องแสงสว่างกว่าที่บ้านเรามาก (ที่บ้านเราดวงอาทิตย์ส่องแสงสว่างน้อยกว่า)
-- Li uzas Esperanton, <strong>kiel sekretan lingvon</strong>. (Li uzas sekretan lingvon.)
-   - เขาใช้ภาษาเอสเปรันโตเป็นภาษาลับ (เขาใช้ภาษาลับ)
-- Ŝi havas multe da ne-Esperantistoj <strong>kiel amikojn</strong>. (Ŝi havas amikojn.)
-   - เธอมีคนที่ไม่ใช่ผู้ใช้ภาษาเอสเปรันโตจำนวนมากเป็นเพื่อน (เธอมีเพื่อน)
-- Al vi <strong>kiel al esperantistoj</strong> mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)
-   - แก่พวกคุณในฐานะผู้ใช้ภาษาเอสเปรันโต ฉันอยากจะบอกเพียงว่ากำแพงระหว่างชนชาติยังคงสูงและหนาอย่างน่ากลัว (ฉันจะบอกเรื่องนี้แก่ผู้ใช้ภาษาเอสเปรันโต)
-- Estis tie tiel lume, preskaŭ kiel <strong>dum la tago</strong>. (Dum la tago estas tiel lume.)
-   - ที่นั่นสว่างมาก เกือบเหมือนตอนกลางวัน (ตอนกลางวันสว่างแบบนั้น)
-- Mia frato diris al Stefano, ke li amas lin pli, <strong>ol sin mem</strong>. (Li amas sin mem.)
-   - พี่ชายของฉันบอกสเตฟาโนว่าเขารักสเตฟาโนมากกว่ารักตัวเอง (เขารักตัวเอง)
-- Estas ja pli bone havi ion, <strong>ol nenion</strong>. (Oni povus havi nenion.)
-   - การมีบางสิ่งย่อมดีกว่าไม่มีอะไรเลย (อาจไม่มีอะไรเลยก็ได้)
-- Neniam mi amis lin pli multe, <strong>ol en la tago, kiam li de tie ĉi forveturis</strong>. (En tiu tago mi amis lin multe.)
-   - ฉันไม่เคยรักเขามากเท่ากับในวันที่เขาเดินทางจากที่นี่ไป (ในวันนั้นฉันรักเขามาก)
-- Antono devis pensi pri io alia <strong>ol pri sia ama aflikto</strong>. (Li ne pensu nur pri sia ama aflikto.)
-   - อันโตโนต้องคิดถึงเรื่องอื่นนอกเหนือจากความทุกข์ใจเรื่องความรักของเขา (เขาไม่ควรคิดถึงแต่ความทุกข์ใจเรื่องความรัก)</p></div></div>
+<div class="row p"><div lang="eo"><p>  Subkomprenata ideo: Prezidanto elektis lin. La prezidanto estis mi, la subjekto de la frazo.</p></div><div lang="th"><p>  นัยของประโยค: Prezidanto elektis lin. (ประธานเลือกเขา) ประธานคือฉัน ซึ่งเป็นประธานของประโยค</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi elektis lin <strong>kiel prezidanton</strong>.<ul><li>Mi elektis lin kiel prezidanton.</li></ul></li></ul></div><div lang="th"><ul><li>Mi elektis lin <strong>kiel prezidanton</strong>.<ul><li>ฉันเลือกเขาให้เป็นประธาน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Subkomprenata ideo: Mi elektis prezidanton. Prezidanto fariĝis li, la objekto de la frazo.</p></div><div lang="th"><p>  นัยของประโยค: Mi elektis prezidanton. (ฉันเลือกประธาน) ผู้ที่ได้เป็นประธานคือเขา ซึ่งเป็นกรรมของประโยค</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li amos sian landon pli <strong>ol ĉiuj aliaj landoj</strong>. (Ĉiuj aliaj landoj amos lian landon malpli.)<ul><li>Li amos sian landon pli ol ĉiuj aliaj landoj. (Ĉiuj aliaj landoj amos lian landon malpli.)</li></ul></li></ul></div><div lang="th"><ul><li>Li amos sian landon pli <strong>ol ĉiuj aliaj landoj</strong>. (Ĉiuj aliaj landoj amos lian landon malpli.)<ul><li>เขาจะรักประเทศของเขามากกว่าที่ประเทศอื่น ๆ ทั้งหมดรัก (ประเทศอื่น ๆ ทั้งหมดจะรักประเทศของเขาน้อยกว่า)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li amos sian landon pli <strong>ol ĉiujn aliajn landojn</strong>. (Li amos ĉiujn aliajn landojn malpli.)<ul><li>Li amos sian landon pli ol ĉiujn aliajn landojn. (Li amos ĉiujn aliajn landojn malpli.)</li></ul></li></ul></div><div lang="th"><ul><li>Li amos sian landon pli <strong>ol ĉiujn aliajn landojn</strong>. (Li amos ĉiujn aliajn landojn malpli.)<ul><li>เขาจะรักประเทศของเขามากกว่าประเทศอื่น ๆ ทั้งหมด (เขาจะรักประเทศอื่น ๆ ทั้งหมดน้อยกว่า)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tie la suno lumis multe pli hele <strong>ol ni</strong>. (Ni lumis malpli hele.)<ul><li>Tie la suno lumis multe pli hele ol ni. (Ni lumis malpli hele.)</li></ul></li></ul></div><div lang="th"><ul><li>Tie la suno lumis multe pli hele <strong>ol ni</strong>. (Ni lumis malpli hele.)<ul><li>ที่นั่นดวงอาทิตย์ส่องแสงสว่างกว่าพวกเรามาก (พวกเราส่องแสงสว่างน้อยกว่า)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tie la suno lumis multe pli hele <strong>ol ĉe ni</strong>. (Ĉe ni la suno lumis malpli hele.)<ul><li>Tie la suno lumis multe pli hele ol ĉe ni. (Ĉe ni la suno lumis malpli hele.)</li></ul></li></ul></div><div lang="th"><ul><li>Tie la suno lumis multe pli hele <strong>ol ĉe ni</strong>. (Ĉe ni la suno lumis malpli hele.)<ul><li>ที่นั่นดวงอาทิตย์ส่องแสงสว่างกว่าที่บ้านเรามาก (ที่บ้านเราดวงอาทิตย์ส่องแสงสว่างน้อยกว่า)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li uzas Esperanton, <strong>kiel sekretan lingvon</strong>. (Li uzas sekretan lingvon.)<ul><li>Li uzas Esperanton, kiel sekretan lingvon. (Li uzas sekretan lingvon.)</li></ul></li></ul></div><div lang="th"><ul><li>Li uzas Esperanton, <strong>kiel sekretan lingvon</strong>. (Li uzas sekretan lingvon.)<ul><li>เขาใช้ภาษาเอสเปรันโตเป็นภาษาลับ (เขาใช้ภาษาลับ)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi havas multe da ne-Esperantistoj <strong>kiel amikojn</strong>. (Ŝi havas amikojn.)<ul><li>Ŝi havas multe da ne-Esperantistoj kiel amikojn. (Ŝi havas amikojn.)</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi havas multe da ne-Esperantistoj <strong>kiel amikojn</strong>. (Ŝi havas amikojn.)<ul><li>เธอมีคนที่ไม่ใช่ผู้ใช้ภาษาเอสเปรันโตจำนวนมากเป็นเพื่อน (เธอมีเพื่อน)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Al vi <strong>kiel al esperantistoj</strong> mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)<ul><li>Al vi kiel al esperantistoj mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)</li></ul></li></ul></div><div lang="th"><ul><li>Al vi <strong>kiel al esperantistoj</strong> mi volas nur diri, ke terure altaj kaj dikaj estas ankoraŭ la interpopolaj muroj. (Mi diros tion al esperantistoj.)<ul><li>แก่พวกคุณในฐานะผู้ใช้ภาษาเอสเปรันโต ฉันอยากจะบอกเพียงว่ากำแพงระหว่างชนชาติยังคงสูงและหนาอย่างน่ากลัว (ฉันจะบอกเรื่องนี้แก่ผู้ใช้ภาษาเอสเปรันโต)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Estis tie tiel lume, preskaŭ kiel <strong>dum la tago</strong>. (Dum la tago estas tiel lume.)<ul><li>Estis tie tiel lume, preskaŭ kiel dum la tago. (Dum la tago estas tiel lume.)</li></ul></li></ul></div><div lang="th"><ul><li>Estis tie tiel lume, preskaŭ kiel <strong>dum la tago</strong>. (Dum la tago estas tiel lume.)<ul><li>ที่นั่นสว่างมาก เกือบเหมือนตอนกลางวัน (ตอนกลางวันสว่างแบบนั้น)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mia frato diris al Stefano, ke li amas lin pli, <strong>ol sin mem</strong>. (Li amas sin mem.)<ul><li>Mia frato diris al Stefano, ke li amas lin pli, ol sin mem. (Li amas sin mem.)</li></ul></li></ul></div><div lang="th"><ul><li>Mia frato diris al Stefano, ke li amas lin pli, <strong>ol sin mem</strong>. (Li amas sin mem.)<ul><li>พี่ชายของฉันบอกสเตฟาโนว่าเขารักสเตฟาโนมากกว่ารักตัวเอง (เขารักตัวเอง)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Estas ja pli bone havi ion, <strong>ol nenion</strong>. (Oni povus havi nenion.)<ul><li>Estas ja pli bone havi ion, ol nenion. (Oni povus havi nenion.)</li></ul></li></ul></div><div lang="th"><ul><li>Estas ja pli bone havi ion, <strong>ol nenion</strong>. (Oni povus havi nenion.)<ul><li>การมีบางสิ่งย่อมดีกว่าไม่มีอะไรเลย (อาจไม่มีอะไรเลยก็ได้)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Neniam mi amis lin pli multe, <strong>ol en la tago, kiam li de tie ĉi forveturis</strong>. (En tiu tago mi amis lin multe.)<ul><li>Neniam mi amis lin pli multe, ol en la tago, kiam li de tie ĉi forveturis. (En tiu tago mi amis lin multe.)</li></ul></li></ul></div><div lang="th"><ul><li>Neniam mi amis lin pli multe, <strong>ol en la tago, kiam li de tie ĉi forveturis</strong>. (En tiu tago mi amis lin multe.)<ul><li>ฉันไม่เคยรักเขามากเท่ากับในวันที่เขาเดินทางจากที่นี่ไป (ในวันนั้นฉันรักเขามาก)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Antono devis pensi pri io alia <strong>ol pri sia ama aflikto</strong>. (Li ne pensu nur pri sia ama aflikto.)<ul><li>Antono devis pensi pri io alia ol pri sia ama aflikto. (Li ne pensu nur pri sia ama aflikto.)</li></ul></li></ul></div><div lang="th"><ul><li>Antono devis pensi pri io alia <strong>ol pri sia ama aflikto</strong>. (Li ne pensu nur pri sia ama aflikto.)<ul><li>อันโตโนต้องคิดถึงเรื่องอื่นนอกเหนือจากความทุกข์ใจเรื่องความรักของเขา (เขาไม่ควรคิดถึงแต่ความทุกข์ใจเรื่องความรัก)</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje kiel-esprimo aŭ ol-esprimo rilatas nur al epiteto de vorto. Se tia epiteto havas N-finaĵon, la kompara esprimo tamen ne havu N-finaĵon, ĉar la kompara esprimo ne estas objekto en subkomprenata frazo:</p></div><div lang="th"><p>บางครั้งสำนวน kiel หรือสำนวน ol เกี่ยวข้องกับคำขยายโดยตรงของคำเพียงคำเดียว ถ้าคำขยายโดยตรงนั้นมีตัวลงท้าย N สำนวนเปรียบเทียบก็ไม่ต้องมีตัวลงท้าย N เพราะสำนวนเปรียบเทียบไม่ได้เป็นกรรมในประโยคที่ละไว้ในฐานที่เข้าใจ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li uzas domon grandan <strong>kiel palaco</strong>. ≈ Li uzas domon. La domo estas granda kiel palaco.<ul><li>Li uzas domon grandan kiel palaco. ≈ Li uzas domon. La domo estas granda kiel palaco.</li></ul></li></ul></div><div lang="th"><ul><li>Li uzas domon grandan <strong>kiel palaco</strong>. ≈ Li uzas domon. La domo estas granda kiel palaco.<ul><li>เขาใช้บ้านที่ใหญ่เหมือนวัง ≈ เขาใช้บ้าน บ้านนั้นใหญ่เหมือนวัง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La komparo rilatas nur al la grandeco de la domo. Komparu kun: Li uzas grandan domon <strong>kiel palacon</strong>. (Li uzas palacon.)
-- Mi neniam renkontis homon (tian) <strong>kiel ŝi</strong>. ≈
-  Mi ne renkontis homon, kiu estas simila al ŝi.
-   - Mi neniam renkontis homon (tian) kiel ŝi. ≈ Mi ne renkontis homon, kiu estas simila al ŝi.
-- Ĝi havas du okulojn tiel grandajn, <strong>kiel du tasoj</strong>. ≈
-  La okuloj estas tiel grandaj kiel du tasoj.
-   - Ĝi havas du okulojn tiel grandajn, kiel du tasoj. ≈ La okuloj estas tiel grandaj kiel du tasoj.
-- Li lernis gravajn lingvojn, <strong>kiel la Angla lingvo kaj la Franca</strong>. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)
-   - Li lernis gravajn lingvojn, kiel la Angla lingvo kaj la Franca. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)</p></div><div lang="th"><p>  การเปรียบเทียบเกี่ยวข้องกับขนาดของบ้านเท่านั้น เปรียบเทียบกับ: Li uzas grandan domon <strong>kiel palacon</strong>. (เขาใช้บ้านหลังใหญ่เป็นวัง) (Li uzas palacon.)
-- Mi neniam renkontis homon (tian) <strong>kiel ŝi</strong>. ≈
-  Mi ne renkontis homon, kiu estas simila al ŝi.
-   - ฉันไม่เคยพบคน (แบบ) เธอเลย ≈ ฉันไม่เคยพบคนที่เหมือนเธอ
-- Ĝi havas du okulojn tiel grandajn, <strong>kiel du tasoj</strong>. ≈
-  La okuloj estas tiel grandaj kiel du tasoj.
-   - มันมีดวงตาสองดวงใหญ่เท่าถ้วยสองใบ ≈ ดวงตาใหญ่เท่าถ้วยสองใบ
-- Li lernis gravajn lingvojn, <strong>kiel la Angla lingvo kaj la Franca</strong>. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)
-   - เขาเรียนภาษาสำคัญ ๆ อย่างเช่นภาษาอังกฤษและภาษาฝรั่งเศส (ภาษาอังกฤษและภาษาฝรั่งเศสเป็นภาษาสำคัญแบบนั้น)</p></div></div>
-<div class="row p"><div lang="eo"><p>  La Angla kaj la Franca estas ekzemploj de tiu speco de lingvoj, kiujn li lernis. Eble li ne lernis ĝuste ilin.
-- Mi havas alian proponon, <strong>ol la ĵus prezentita</strong>. (Mia propono estas alia, ol la ĵus prezentita.)
-   - Mi havas alian proponon, ol la ĵus prezentita. (Mia propono estas alia, ol la ĵus prezentita.)
-- Li havas korpon pli larĝan <strong>ol alta</strong>. =
-  ... pli larĝan ol ĝi estas alta.
-   - Li havas korpon pli larĝan ol alta. = ... pli larĝan ol ĝi estas alta.</p></div><div lang="th"><p>  ภาษาอังกฤษและภาษาฝรั่งเศสเป็นตัวอย่างของภาษาประเภทที่เขาเรียน บางทีเขาอาจไม่ได้เรียนสองภาษานี้จริง ๆ ก็ได้
-- Mi havas alian proponon, <strong>ol la ĵus prezentita</strong>. (Mia propono estas alia, ol la ĵus prezentita.)
-   - ฉันมีข้อเสนออื่นที่ต่างจากข้อเสนอที่เพิ่งนำเสนอไป (ข้อเสนอของฉันต่างจากข้อเสนอที่เพิ่งนำเสนอไป)
-- Li havas korpon pli larĝan <strong>ol alta</strong>. =
-  ... pli larĝan ol ĝi estas alta.
-   - เขามีร่างกายที่กว้างมากกว่าสูง = ...กว้างมากกว่าที่สูง</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="identa-rola-kiel"></a>Identa kaj rola kiel</h3></div><div lang="th"><h3>kiel ที่แสดงความเป็นสิ่งเดียวกันและแสดงบทบาท</h3></div></div>
+<div class="row p"><div lang="eo"><p>  La komparo rilatas nur al la grandeco de la domo. Komparu kun: Li uzas grandan domon <strong>kiel palacon</strong>. (Li uzas palacon.)</p></div><div lang="th"><p>  การเปรียบเทียบเกี่ยวข้องกับขนาดของบ้านเท่านั้น เปรียบเทียบกับ: Li uzas grandan domon <strong>kiel palacon</strong>. (เขาใช้บ้านหลังใหญ่เป็นวัง) (Li uzas palacon.)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi neniam renkontis homon (tian) <strong>kiel ŝi</strong>. ≈
+Mi ne renkontis homon, kiu estas simila al ŝi.<ul><li>Mi neniam renkontis homon (tian) kiel ŝi. ≈ Mi ne renkontis homon, kiu estas simila al ŝi.</li></ul></li></ul></div><div lang="th"><ul><li>Mi neniam renkontis homon (tian) <strong>kiel ŝi</strong>. ≈
+Mi ne renkontis homon, kiu estas simila al ŝi.<ul><li>ฉันไม่เคยพบคน (แบบ) เธอเลย ≈ ฉันไม่เคยพบคนที่เหมือนเธอ</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĝi havas du okulojn tiel grandajn, <strong>kiel du tasoj</strong>. ≈
+La okuloj estas tiel grandaj kiel du tasoj.<ul><li>Ĝi havas du okulojn tiel grandajn, kiel du tasoj. ≈ La okuloj estas tiel grandaj kiel du tasoj.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi havas du okulojn tiel grandajn, <strong>kiel du tasoj</strong>. ≈
+La okuloj estas tiel grandaj kiel du tasoj.<ul><li>มันมีดวงตาสองดวงใหญ่เท่าถ้วยสองใบ ≈ ดวงตาใหญ่เท่าถ้วยสองใบ</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li lernis gravajn lingvojn, <strong>kiel la Angla lingvo kaj la Franca</strong>. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)<ul><li>Li lernis gravajn lingvojn, kiel la Angla lingvo kaj la Franca. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)</li></ul></li></ul></div><div lang="th"><ul><li>Li lernis gravajn lingvojn, <strong>kiel la Angla lingvo kaj la Franca</strong>. (La Angla lingvo kaj la Franca estas tiaj gravaj lingvoj.)<ul><li>เขาเรียนภาษาสำคัญ ๆ อย่างเช่นภาษาอังกฤษและภาษาฝรั่งเศส (ภาษาอังกฤษและภาษาฝรั่งเศสเป็นภาษาสำคัญแบบนั้น)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La Angla kaj la Franca estas ekzemploj de tiu speco de lingvoj, kiujn li lernis. Eble li ne lernis ĝuste ilin.</p></div><div lang="th"><p>  ภาษาอังกฤษและภาษาฝรั่งเศสเป็นตัวอย่างของภาษาประเภทที่เขาเรียน บางทีเขาอาจไม่ได้เรียนสองภาษานี้จริง ๆ ก็ได้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi havas alian proponon, <strong>ol la ĵus prezentita</strong>. (Mia propono estas alia, ol la ĵus prezentita.)<ul><li>Mi havas alian proponon, ol la ĵus prezentita. (Mia propono estas alia, ol la ĵus prezentita.)</li></ul></li></ul></div><div lang="th"><ul><li>Mi havas alian proponon, <strong>ol la ĵus prezentita</strong>. (Mia propono estas alia, ol la ĵus prezentita.)<ul><li>ฉันมีข้อเสนออื่นที่ต่างจากข้อเสนอที่เพิ่งนำเสนอไป (ข้อเสนอของฉันต่างจากข้อเสนอที่เพิ่งนำเสนอไป)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li havas korpon pli larĝan <strong>ol alta</strong>. =
+... pli larĝan ol ĝi estas alta.<ul><li>Li havas korpon pli larĝan ol alta. = ... pli larĝan ol ĝi estas alta.</li></ul></li></ul></div><div lang="th"><ul><li>Li havas korpon pli larĝan <strong>ol alta</strong>. =
+... pli larĝan ol ĝi estas alta.<ul><li>เขามีร่างกายที่กว้างมากกว่าสูง = ...กว้างมากกว่าที่สูง</li></ul></li></ul></div></div>
+<a id="identa-rola-kiel"></a><div class="row h3"><div lang="eo"><h3>Identa kaj rola kiel</h3></div><div lang="th"><h3>kiel ที่แสดงความเป็นสิ่งเดียวกันและแสดงบทบาท</h3></div></div>
 <div class="row p"><div lang="eo"><p>Normale kompara kiel montras similecon (...tia kiel..., ...tiel kiel... k.s.), sed iafoje ĝi montras identecon aŭ rolon. Tiam kiel signifas "estante, estanta, en la rolo de" aŭ simile:</p></div><div lang="th"><p>ตามปกติ kiel ที่ใช้เปรียบเทียบแสดงความคล้ายคลึง (...tia kiel..., ...tiel kiel... ฯลฯ) แต่บางครั้งก็แสดงความเป็นสิ่งเดียวกันหรือบทบาท ในกรณีนั้น kiel หมายถึง "estante, estanta, en la rolo de" (โดยเป็น, ในฐานะ, ในบทบาทของ) หรือคล้ายกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi elektis lin <strong>kiel prezidanto</strong>. =
 ...estante prezidanto.
@@ -337,63 +230,46 @@
 <div class="row item"><div lang="eo"><ul><li>Li naskiĝis <strong>kiel Franco</strong>, sed mortis <strong>kiel homarano</strong>.<ul><li>Li naskiĝis kiel Franco, sed mortis kiel homarano.</li></ul></li></ul></div><div lang="th"><ul><li>Li naskiĝis <strong>kiel Franco</strong>, sed mortis <strong>kiel homarano</strong>.<ul><li>เขาเกิดเป็นชาวฝรั่งเศส แต่ตายในฐานะพลเมืองของมนุษยชาติ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Li estis Franco, kiam li naskiĝis, sed homarano, kiam li mortis.</p></div><div lang="th"><p>  เขาเป็นชาวฝรั่งเศสเมื่อเขาเกิด แต่เป็นพลเมืองของมนุษยชาติเมื่อเขาตาย</p></div></div>
 <div class="row p"><div lang="eo"><p>Nur la kunteksto povas montri, ĉu kiel montras similecon, identecon aŭ rolon.</p></div><div lang="th"><p>มีเพียงบริบทเท่านั้นที่บอกได้ว่า kiel แสดงความคล้ายคลึง ความเป็นสิ่งเดียวกัน หรือบทบาท</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="chu-mallongigitaj-frazoj"></a>Komparaj esprimoj — ĉu mallongigitaj frazoj?</h3></div><div lang="th"><h3>สำนวนเปรียบเทียบ — เป็นประโยคที่ย่อลงหรือไม่?</h3></div></div>
+<a id="chu-mallongigitaj-frazoj"></a><div class="row h3"><div lang="eo"><h3>Komparaj esprimoj — ĉu mallongigitaj frazoj?</h3></div><div lang="th"><h3>สำนวนเปรียบเทียบ — เป็นประโยคที่ย่อลงหรือไม่?</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ofte oni povas anstataŭigi komparan kiel-esprimon per plena subfrazo kun predikato, sed ne ĉiam tio eblas:</p></div><div lang="th"><p>บ่อยครั้งสามารถแทนสำนวน kiel ที่ใช้เปรียบเทียบด้วยอนุประโยคเต็มที่มีภาคแสดงได้ แต่ไม่ใช่ทุกครั้ง:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li uzas sian hejmon <strong>kiel laborejon</strong>. →
 Li uzas sian hejmon (tiel), <strong>kiel oni uzas laborejon</strong>.<ul><li>Li uzas sian hejmon kiel laborejon. → Li uzas sian hejmon (tiel), kiel oni uzas laborejon.</li></ul></li></ul></div><div lang="th"><ul><li>Li uzas sian hejmon <strong>kiel laborejon</strong>. →
 Li uzas sian hejmon (tiel), <strong>kiel oni uzas laborejon</strong>.<ul><li>เขาใช้บ้านของเขาเป็นที่ทำงาน → เขาใช้บ้านของเขา (แบบ) ที่คนใช้ที่ทำงาน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La plena kiel-frazo havas la saman signifon kiel la kompara kiel-esprimo.
-- Mi elektis ŝin <strong>kiel prezidanton</strong>. →
-  Mi elektis ŝin (tiel), <strong>kiel oni elektas prezidanton</strong>.
-   - Mi elektis ŝin kiel prezidanton. → Mi elektis ŝin (tiel), kiel oni elektas prezidanton.</p></div><div lang="th"><p>  ประโยค kiel แบบเต็มมีความหมายเดียวกับสำนวน kiel ที่ใช้เปรียบเทียบ
-- Mi elektis ŝin <strong>kiel prezidanton</strong>. →
-  Mi elektis ŝin (tiel), <strong>kiel oni elektas prezidanton</strong>.
-   - ฉันเลือกเธอให้เป็นประธาน → ฉันเลือกเธอ (แบบ) ที่คนเลือกประธาน</p></div></div>
+<div class="row p"><div lang="eo"><p>  La plena kiel-frazo havas la saman signifon kiel la kompara kiel-esprimo.</p></div><div lang="th"><p>  ประโยค kiel แบบเต็มมีความหมายเดียวกับสำนวน kiel ที่ใช้เปรียบเทียบ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi elektis ŝin <strong>kiel prezidanton</strong>. →
+Mi elektis ŝin (tiel), <strong>kiel oni elektas prezidanton</strong>.<ul><li>Mi elektis ŝin kiel prezidanton. → Mi elektis ŝin (tiel), kiel oni elektas prezidanton.</li></ul></li></ul></div><div lang="th"><ul><li>Mi elektis ŝin <strong>kiel prezidanton</strong>. →
+Mi elektis ŝin (tiel), <strong>kiel oni elektas prezidanton</strong>.<ul><li>ฉันเลือกเธอให้เป็นประธาน → ฉันเลือกเธอ (แบบ) ที่คนเลือกประธาน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La plena kiel-frazo havas alian signifon ol la kompara esprimo. La kompara esprimo informas pri la posteno, kiun ŝi ricevis. La kiel-frazo montras la manieron, en kiu oni elektis ŝin.</p></div><div lang="th"><p>  ประโยค kiel แบบเต็มมีความหมายต่างจากสำนวนเปรียบเทียบ สำนวนเปรียบเทียบบอกเกี่ยวกับตำแหน่งที่เธอได้รับ ส่วนประโยค kiel แสดงวิธีที่เธอถูกเลือก</p></div></div>
 <div class="row p"><div lang="eo"><p>Komparaj kiel-esprimoj do ne estas (ĉiam) mallongigitaj subfrazoj.</p></div><div lang="th"><p>ดังนั้นสำนวน kiel ที่ใช้เปรียบเทียบจึงไม่ใช่อนุประโยคที่ย่อลง (เสมอไป)</p></div></div>
 <div class="row p"><div lang="eo"><p>Iuj pensas, ke oni ĉiam uzu tiun KI-vorton, kiun oni uzus en plena frazo. Ili tiam ofte uzas kia(j)(n) anstataŭ kiel por montri egalecan komparon. Tia uzo estas netradicia kaj malrekomendinda. Ĝi krome povas iafoje fariĝi tre maleleganta:</p></div><div lang="th"><p>บางคนคิดว่าควรใช้คำที่ขึ้นต้นด้วย KI ตัวเดียวกับที่จะใช้ในประโยคเต็มเสมอ แล้วจึงมักใช้ kia(j)(n) แทน kiel เพื่อแสดงการเปรียบเทียบแบบเท่ากัน การใช้แบบนี้ไม่เป็นไปตามธรรมเนียมและไม่แนะนำให้ใช้ นอกจากนี้บางครั้งยังอาจดูไม่สละสลวยอย่างมากด้วย:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li vizitis tiajn urbojn, <strong>kia</strong> estas Parizo.<ul><li>Li vizitis tiajn urbojn, kia estas Parizo. →
 Li vizitis (tiajn) urbojn <strong>kia</strong> Parizo.</li></ul></li></ul></div><div lang="th"><ul><li>Li vizitis tiajn urbojn, <strong>kia</strong> estas Parizo.<ul><li>เขาไปเยือนเมืองแบบที่ปารีสเป็น →
 Li vizitis (tiajn) urbojn <strong>kia</strong> Parizo.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Prefere diru: Li vizitis (tiajn) urbojn <strong>kiel</strong> Parizo.
-- Li loĝas en la sama urbo, <strong>en kiu</strong> mi loĝas.
-   - Li loĝas en la sama urbo, en kiu mi loĝas. →
-  Li loĝas en la sama urbo, <strong>en kiu</strong> mi.</p></div><div lang="th"><p>  ควรพูดว่า: Li vizitis (tiajn) urbojn <strong>kiel</strong> Parizo.
-- Li loĝas en la sama urbo, <strong>en kiu</strong> mi loĝas.
-   - เขาอาศัยอยู่ในเมืองเดียวกับที่ฉันอาศัยอยู่ →
-  Li loĝas en la sama urbo, <strong>en kiu</strong> mi.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Prefere diru: Li loĝas en la sama urbo <strong>kiel</strong> mi.
-- Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi naskiĝis.
-   - Li naskiĝis en la sama tago kaj en la sama loko, kiam kaj kie mi naskiĝis. →
-  Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi.</p></div><div lang="th"><p>  ควรพูดว่า: Li loĝas en la sama urbo <strong>kiel</strong> mi.
-- Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi naskiĝis.
-   - เขาเกิดในวันเดียวกันและในที่เดียวกันกับเวลาและสถานที่ที่ฉันเกิด →
-  Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Prefere diru: Li naskiĝis en la sama tago kaj (en la sama) loko <strong>kiel</strong> mi.
-- Emilio havis sur si eĉ la saman veston, <strong>kiun</strong> ŝi tiam havis sur si.
-   - Emilio havis sur si eĉ la saman veston, kiun ŝi tiam havis sur si. →
-  Emilio havis sur si eĉ la saman veston <strong>kiun</strong> tiam.</p></div><div lang="th"><p>  ควรพูดว่า: Li naskiĝis en la sama tago kaj (en la sama) loko <strong>kiel</strong> mi.
-- Emilio havis sur si eĉ la saman veston, <strong>kiun</strong> ŝi tiam havis sur si.
-   - เอมีลีโอสวมเสื้อผ้าชุดเดียวกับที่เธอสวมในตอนนั้นเสียด้วย →
-  Emilio havis sur si eĉ la saman veston <strong>kiun</strong> tiam.</p></div></div>
+<div class="row p"><div lang="eo"><p>  Prefere diru: Li vizitis (tiajn) urbojn <strong>kiel</strong> Parizo.</p></div><div lang="th"><p>  ควรพูดว่า: Li vizitis (tiajn) urbojn <strong>kiel</strong> Parizo.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li loĝas en la sama urbo, <strong>en kiu</strong> mi loĝas.<ul><li>Li loĝas en la sama urbo, en kiu mi loĝas. →
+Li loĝas en la sama urbo, <strong>en kiu</strong> mi.</li></ul></li></ul></div><div lang="th"><ul><li>Li loĝas en la sama urbo, <strong>en kiu</strong> mi loĝas.<ul><li>เขาอาศัยอยู่ในเมืองเดียวกับที่ฉันอาศัยอยู่ →
+Li loĝas en la sama urbo, <strong>en kiu</strong> mi.</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Prefere diru: Li loĝas en la sama urbo <strong>kiel</strong> mi.</p></div><div lang="th"><p>  ควรพูดว่า: Li loĝas en la sama urbo <strong>kiel</strong> mi.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi naskiĝis.<ul><li>Li naskiĝis en la sama tago kaj en la sama loko, kiam kaj kie mi naskiĝis. →
+Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi.</li></ul></li></ul></div><div lang="th"><ul><li>Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi naskiĝis.<ul><li>เขาเกิดในวันเดียวกันและในที่เดียวกันกับเวลาและสถานที่ที่ฉันเกิด →
+Li naskiĝis en la sama tago kaj en la sama loko, <strong>kiam kaj kie</strong> mi.</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Prefere diru: Li naskiĝis en la sama tago kaj (en la sama) loko <strong>kiel</strong> mi.</p></div><div lang="th"><p>  ควรพูดว่า: Li naskiĝis en la sama tago kaj (en la sama) loko <strong>kiel</strong> mi.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Emilio havis sur si eĉ la saman veston, <strong>kiun</strong> ŝi tiam havis sur si.<ul><li>Emilio havis sur si eĉ la saman veston, kiun ŝi tiam havis sur si. →
+Emilio havis sur si eĉ la saman veston <strong>kiun</strong> tiam.</li></ul></li></ul></div><div lang="th"><ul><li>Emilio havis sur si eĉ la saman veston, <strong>kiun</strong> ŝi tiam havis sur si.<ul><li>เอมีลีโอสวมเสื้อผ้าชุดเดียวกับที่เธอสวมในตอนนั้นเสียด้วย →
+Emilio havis sur si eĉ la saman veston <strong>kiun</strong> tiam.</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Diru kiel Zamenhof: Emilio havis sur si eĉ la saman veston <strong>kiel</strong> tiam.</p></div><div lang="th"><p>  จงพูดอย่างซาเมนฮอฟ: Emilio havis sur si eĉ la saman veston <strong>kiel</strong> tiam.</p></div></div>
 <div class="row p"><div lang="eo"><p>Se kompara esprimo estas plena subfrazo, oni povas ĝin enkonduki per kia, kiu, kiam k.t.p., sed se kompara esprimo estas sola frazparto (aŭ kelkaj frazpartoj sen predikato), oni uzu komparan kiel.</p></div><div lang="th"><p>ถ้าสำนวนเปรียบเทียบเป็นอนุประโยคเต็ม สามารถนำด้วย kia, kiu, kiam ฯลฯ ได้ แต่ถ้าสำนวนเปรียบเทียบเป็นส่วนของประโยคเพียงส่วนเดียว (หรือหลายส่วนที่ไม่มีภาคแสดง) ควรใช้ kiel ที่ใช้เปรียบเทียบ</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="kvazau"></a>Kvazaŭ</h2></div><div lang="th"><h2>Kvazaŭ</h2></div></div>
+<a id="kvazau"></a><div class="row h2"><div lang="eo"><h2>Kvazaŭ</h2></div><div lang="th"><h2>Kvazaŭ</h2></div></div>
 <div class="row p"><div lang="eo"><p>En similecaj komparoj oni povas uzi kvazaŭ anstataŭ kompara kiel, se la simileco estas nur ŝajna, nereala, kaj oni volas tion emfazi:</p></div><div lang="th"><p>ในการเปรียบเทียบความคล้ายคลึง สามารถใช้ kvazaŭ แทน kiel ที่ใช้เปรียบเทียบได้ ถ้าความคล้ายคลึงนั้นเป็นเพียงสิ่งที่ดูเหมือน ไม่ใช่ความจริง และต้องการเน้นสิ่งนั้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Dum momento li staris senmova, <strong>kvazaŭ ŝtoniĝinta</strong>.<ul><li>Dum momento li staris senmova, kvazaŭ ŝtoniĝinta.</li></ul></li></ul></div><div lang="th"><ul><li>Dum momento li staris senmova, <strong>kvazaŭ ŝtoniĝinta</strong>.<ul><li>ชั่วขณะหนึ่งเขายืนนิ่งไม่ไหวติง ราวกับกลายเป็นหิน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Li ne vere estis ŝtoniĝinta.
-- Silente li migris tra la lando, kiu aperis al li <strong>kvazaŭ abunda fruktoĝardeno</strong>.
-   - Silente li migris tra la lando, kiu aperis al li kvazaŭ abunda fruktoĝardeno.
-- Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis <strong>kvazaŭ ricevinta vivon</strong>.
-   - Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis kvazaŭ ricevinta vivon.</p></div><div lang="th"><p>  เขาไม่ได้กลายเป็นหินจริง ๆ
-- Silente li migris tra la lando, kiu aperis al li <strong>kvazaŭ abunda fruktoĝardeno</strong>.
-   - เขาเดินท่องไปอย่างเงียบ ๆ ทั่วดินแดนที่ปรากฏต่อเขาราวกับสวนผลไม้อันอุดมสมบูรณ์
-- Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis <strong>kvazaŭ ricevinta vivon</strong>.
-   - รูปปั้นทุกองค์บนโลงศพอันหรูหราดูราวกับได้รับชีวิต</p></div></div>
+<div class="row p"><div lang="eo"><p>  Li ne vere estis ŝtoniĝinta.</p></div><div lang="th"><p>  เขาไม่ได้กลายเป็นหินจริง ๆ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Silente li migris tra la lando, kiu aperis al li <strong>kvazaŭ abunda fruktoĝardeno</strong>.<ul><li>Silente li migris tra la lando, kiu aperis al li kvazaŭ abunda fruktoĝardeno.</li></ul></li></ul></div><div lang="th"><ul><li>Silente li migris tra la lando, kiu aperis al li <strong>kvazaŭ abunda fruktoĝardeno</strong>.<ul><li>เขาเดินท่องไปอย่างเงียบ ๆ ทั่วดินแดนที่ปรากฏต่อเขาราวกับสวนผลไม้อันอุดมสมบูรณ์</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis <strong>kvazaŭ ricevinta vivon</strong>.<ul><li>Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis kvazaŭ ricevinta vivon.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉiu statuo sur la riĉaj sarkofagoj ŝajnis <strong>kvazaŭ ricevinta vivon</strong>.<ul><li>รูปปั้นทุกองค์บนโลงศพอันหรูหราดูราวกับได้รับชีวิต</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje oni devas uzi N-finaĵon (aŭ alian rolmontrilon) post kompara kvazaŭ same kiel ĉe kompara kiel: Tiesto ŝtelis filon de Atreo kaj lin edukis <strong>kvazaŭ sian propran</strong>.</p></div><div lang="th"><p>บางครั้งต้องใช้ตัวลงท้าย N (หรือตัวบอกหน้าที่อื่น) หลัง kvazaŭ ที่ใช้เปรียบเทียบ เช่นเดียวกับ kiel ที่ใช้เปรียบเทียบ: Tiesto ŝtelis filon de Atreo kaj lin edukis <strong>kvazaŭ sian propran</strong>. (ทีเอสเตสขโมยลูกชายของอาเทรอุสไปและเลี้ยงดูราวกับลูกของตนเอง)</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="15_kombinitaj_vortetoj.html">← <span lang="eo">15 Kombinitaj vortetoj</span><span lang="th">15 การใช้คำจุลศัพท์คู่กัน</span></a><a rel="next" href="17_negacio.html"><span lang="eo">17 Negacio</span><span lang="th">17 การปฏิเสธ</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

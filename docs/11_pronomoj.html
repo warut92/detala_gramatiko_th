@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>11 Pronomoj · 11 คำสรรพนาม – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,15 +65,15 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>11 Pronomoj</h1></div><div lang="th"><h1>11 คำสรรพนาม</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/pronomoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/pronomoj</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/pronomoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/pronomoj</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Pronomo estas vorteto, kiu povas anstataŭi tutan substantivan frazparton.</p></div><div lang="th"><p>คำสรรพนามคือคำที่สามารถใช้แทนที่คำนามหรือนามวลีได้</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="personaj"></a>Personaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนาม</h2></div></div>
-<div class="row dl"><div lang="eo"><a id="personaj-pronomoj"></a><dl><dt><a href="#unua">mi</a></dt><dd>≈ "la parolanto"</dd></dl></div><div lang="th"><dl><dt><a href="#unua">mi</a></dt><dd>≈ ข้าพเจ้า "ผู้พูด"</dd></dl></div></div>
+<a id="personaj"></a><div class="row h2"><div lang="eo"><h2>Personaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนาม</h2></div></div>
+<a id="personaj-pronomoj"></a><div class="row dl"><div lang="eo"><dl><dt><a href="#unua">mi</a></dt><dd>≈ "la parolanto"</dd></dl></div><div lang="th"><dl><dt><a href="#unua">mi</a></dt><dd>≈ ข้าพเจ้า "ผู้พูด"</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#unua">ni</a></dt><dd>≈ "la parolanto kaj alia(j) persono(j)"</dd></dl></div><div lang="th"><dl><dt><a href="#unua">ni</a></dt><dd>≈ พวกเรา "ผู้พูดและคณะ"</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#dua">vi</a></dt><dd>≈ "la alparolato(j)"</dd></dl></div><div lang="th"><dl><dt><a href="#dua">vi</a></dt><dd>≈ คุณ "ผู้ที่พูดด้วย"</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#li-shi">li</a></dt><dd>≈ "la priparolata vira persono aŭ persono kun nekonata sekso"</dd></dl></div><div lang="th"><dl><dt><a href="#li-shi">li</a></dt><dd>≈ เขา "บุคคลเพศชายหรือยังไม่รู้จักเพศ"</dd></dl></div></div>
@@ -74,9 +87,9 @@
 <div class="row item"><div lang="eo"><ul><li><strong>Ilin</strong> konas Karlo.<ul><li>Ilin konas Karlo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ilin</strong> konas Karlo.<ul><li>คาร์ลรู้จักพวกเขา</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi <strong>ĝin</strong> vidas?<ul><li>Ĉu vi ĝin vidas?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi <strong>ĝin</strong> vidas?<ul><li>คุณเห็นมันไหม?</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Elizabeto lavas <strong>sin</strong> en la lago.<ul><li>Elizabeto lavas sin en la lago.</li></ul></li></ul></div><div lang="th"><ul><li>Elizabeto lavas <strong>sin</strong> en la lago.<ul><li>เอลิซาเบธกำลังอาบน้ำอยู่ในทะเลสาบ</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="posedaj"></a>Posedaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนามแสดงความเป็นเจ้าของ</h2></div></div>
+<a id="posedaj"></a><div class="row h2"><div lang="eo"><h2>Posedaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนามแสดงความเป็นเจ้าของ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Se oni aldonas la finaĵon A al <a href="#personaj">personaj pronomoj</a>, oni kreas <strong>posedajn pronomojn</strong>:</p></div><div lang="th"><p>หากคุณเพิ่มคำลงท้าย A หลัง <a href="#personaj">คำบุรุษสรรพนาม</a> คำนั้นจะกลายเป็น<strong>คำสรรพนามแสดงความเป็นเจ้าของ</strong>:</p></div></div>
-<div class="row dl"><div lang="eo"><a id="posedaj-pronomoj"></a><dl><dt><a href="#mi">mia</a></dt><dd>"(la)... de mi"</dd></dl></div><div lang="th"><dl><dt><a href="#mi">mia</a></dt><dd>"... ของฉัน"</dd></dl></div></div>
+<a id="posedaj-pronomoj"></a><div class="row dl"><div lang="eo"><dl><dt><a href="#mi">mia</a></dt><dd>"(la)... de mi"</dd></dl></div><div lang="th"><dl><dt><a href="#mi">mia</a></dt><dd>"... ของฉัน"</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#ni">nia</a></dt><dd>"(la)... de ni"</dd></dl></div><div lang="th"><dl><dt><a href="#ni">nia</a></dt><dd>"...ของพวกเรา"</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#vi">via</a></dt><dd>"(la)... de vi"</dd></dl></div><div lang="th"><dl><dt><a href="#vi">via</a></dt><dd>“...ของคุณ”</dd></dl></div></div>
 <div class="row dl"><div lang="eo"><dl><dt><a href="#li-shi">lia</a></dt><dd>"(la)... de li"</dd></dl></div><div lang="th"><dl><dt><a href="#li-shi">lia</a></dt><dd>"...ของเขา"</dd></dl></div></div>
@@ -87,7 +100,7 @@
 <div class="row dl"><div lang="eo"><dl><dt><a href="#si">sia</a></dt><dd>"(la)... de si"</dd></dl></div><div lang="th"><dl><dt><a href="#si">sia</a></dt><dd>“...ของเขาเอง”</dd></dl></div></div>
 <div class="row p"><div lang="eo"><p>La posedaj pronomoj povas ricevi la finaĵojn <a href="08_singularo_pluralo.html">J</a> kaj <a href="12-02_akuzativo.html">N</a> same kiel aliaj <a href="06_adjektivoj.html">adjektivoj</a>: mia ĉambro — miaj ĉambroj — mian ĉambron — miajn ĉambrojn.</p></div><div lang="th"><p>คำสรรพนามแสดงความเป็นเจ้าของสามารถใช้ตัวลงท้าย <a href="08_singularo_pluralo.html">J</a> และ <a href="12-02_akuzativo.html">N</a> เช่นเดียวกับ <a href="06_adjektivoj.html">คำคุณศัพท์</a>อื่น ๆ : mia ĉambro — miaj ĉambroj — mian ĉambron — miajn ĉambrojn</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam poseda pronomo aperas antaŭ substantivo, ĝi estas <a href="09_difiniloj.html">difinilo</a>, kaj oni ne aldonas <a href="09_difiniloj.html">la</a>. La poseda pronomo informas pri la posedanto, kaj tio estas sufiĉa informo por esprimi difinitecon. Se oni anstataŭigas la posedan pronomon per de-esprimo, oni normale devas aldoni la: ilia ĉambro = la ĉambro de ili, mia edzo = la edzo de mi.</p></div><div lang="th"><p>เมื่อคำสรรพนามแสดงความเป็นเจ้าของปรากฏก่อนคำนาม จะเป็น<a href="09_difiniloj.html">คำนำหน้า</a>และไม่มีการเติม <a href="09_difiniloj.html">la</a> คำสรรพนามแสดงความเป็นเจ้าของเป็นการบอกเล่าถึงเจ้าของ และนั่นเป็นข้อมูลเพียงพอที่จะแสดงความแน่ชัด หากคุณแทนที่คำสรรพนามแสดงความเป็นเจ้าของด้วย de คุณจะต้องเติม la: ilia ĉambro = la ĉambro de ili, mia edzo = la edzo de mi</p></div></div>
-<div class="row p"><div lang="eo"><p><a id="ne-difinilo"></a>
+<a id="ne-difinilo"></a><div class="row p"><div lang="eo"><p>
 Kiam poseda pronomo aperas sola sen posta substantivo, ĝi ne estas difinilo, kaj ne montras difinan signifon. Por montri difinitecon oni tiam normale aldonas la:</p></div><div lang="th"><p>
 เมื่อคำสรรพนามแสดงความเป็นเจ้าของปรากฏเพียงลำพังโดยไม่มีคำนามที่ตามมา คำสรรพนามนั้นจะไม่เป็นคำประเภทคำนำหน้า และแสดงความหมายไม่ชัดเจน เพื่อแสดงความแน่นอนจะต้องเติม la:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tiu ĉi libro estas <strong>mia</strong>.<ul><li>Tiu ĉi libro estas mia.</li></ul></li></ul></div><div lang="th"><ul><li>Tiu ĉi libro estas <strong>mia</strong>.<ul><li>หนังสือเล่มนี้เป็นของฉัน</li></ul></li></ul></div></div>
@@ -97,41 +110,29 @@ La vian = vian aŭton.<ul><li>Mia aŭto estas difektita. Ni provu la vian. La vi
 La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลองของคุณกันดีกว่า ของคุณ = รถของคุณ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Sed iafoje oni povas forlasi ĉi tian la antaŭ memstara poseda pronomo, se la kunteksto estas tre klara:</p></div><div lang="th"><p>แต่บางครั้ง la นี้อาจถูกละไว้หน้าคำสรรพนามแสดงความเป็นเจ้าของ หากบริบทชัดเจนมาก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li pli ŝatas mian domon ol <strong>(la) sian</strong>. = ...ol sian domon.<ul><li>Li pli ŝatas mian domon ol (la) sian. = ...ol sian domon.</li></ul></li></ul></div><div lang="th"><ul><li>Li pli ŝatas mian domon ol <strong>(la) sian</strong>. = ...ol sian domon.<ul><li>เขาชอบบ้านของฉันมากกว่าของเขา = ...กว่าบ้านของเขา</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="aliaj"></a>Aliaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนามอื่น ๆ</h2></div></div>
+<a id="aliaj"></a><div class="row h2"><div lang="eo"><h2>Aliaj pronomoj</h2></div><div lang="th"><h2>คำสรรพนามอื่น ๆ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Ankaŭ aliaj vortetoj estas pronomoj (sed ne personaj), ekz. <a href="13_tabelvortoj.html">la tabelvortoj je O, U kaj ES</a> kaj la vorteto ambaŭ.</p></div><div lang="th"><p>คำจุลศัพท์อื่น ๆ นั้นก็เป็นคำสรรพนามเช่นกัน (แต่ไม่ใช่บุรุษสรรพนาม) เช่น <a href="13_tabelvortoj.html">คำตาราง O, U และ ES</a> และคำจุลศัพท์ ambaŭ</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="unua"></a>Unua persono</h2></div><div lang="th"><h2>บุรุษที่ 1</h2></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="mi"></a>Mi</h3></div><div lang="th"><h3>Mi</h3></div></div>
+<a id="unua"></a><div class="row h2"><div lang="eo"><h2>Unua persono</h2></div><div lang="th"><h2>บุรุษที่ 1</h2></div></div>
+<a id="mi"></a><div class="row h3"><div lang="eo"><h3>Mi</h3></div><div lang="th"><h3>Mi</h3></div></div>
 <div class="row p"><div lang="eo"><p>Mi estas singulara (kaj tute ne montras sekson). Mi kaj mia estas uzataj de la parolanto por paroli pri si mem. En gramatiko tio estas ofte nomata "la unua persono":</p></div><div lang="th"><p>Mi เป็นเอกพจน์ (และไม่ได้ระบุเพศเลย) ผู้พูดใช้ Mi และ mia เพื่อพูดคุยเกี่ยวกับตัวเอง ในทางไวยากรณ์เรียกว่า "บุรุษที่ 1":</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Mi</strong> venas de la avo, kaj <strong>mi</strong> iras nun al la onklo.<ul><li>Mi venas de la avo, kaj mi iras nun al la onklo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Mi</strong> venas de la avo, kaj <strong>mi</strong> iras nun al la onklo.<ul><li>ฉันมาจากปู่และตอนนี้ฉันกำลังไปหาลุง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Mi</strong> foriras, sed atendu <strong>min</strong>, ĉar <strong>mi</strong> baldaŭ revenos.<ul><li>Mi foriras, sed atendu min, ĉar mi baldaŭ revenos.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Mi</strong> foriras, sed atendu <strong>min</strong>, ĉar <strong>mi</strong> baldaŭ revenos.<ul><li>ฉันกำลังจะไป แต่รอฉันก่อน เพราะฉันก็จะกลับมาเร็ว ๆ นี้</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Por <strong>miaj</strong> kvar infanoj <strong>mi</strong> aĉetis dek du pomojn.<ul><li>Por miaj kvar infanoj mi aĉetis dek du pomojn.</li></ul></li></ul></div><div lang="th"><ul><li>Por <strong>miaj</strong> kvar infanoj <strong>mi</strong> aĉetis dek du pomojn.<ul><li>ฉันซื้อแอปเปิ้ลสิบสองลูกให้ลูกทั้งสี่คน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kiam <strong>mi</strong> finos <strong>mian</strong> laboron, <strong>mi</strong> serĉos <strong>mian</strong> horloĝon.<ul><li>Kiam mi finos mian laboron, mi serĉos mian horloĝon.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam <strong>mi</strong> finos <strong>mian</strong> laboron, <strong>mi</strong> serĉos <strong>mian</strong> horloĝon.<ul><li>เมื่อฉันกำลังจะทำงานเสร็จ ฉันจะค้นหานาฬิกาของฉัน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Mi</strong> prenos <strong>miajn</strong> glitilojn kaj iros gliti.<ul><li>Mi prenos miajn glitilojn kaj iros gliti.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Mi</strong> prenos <strong>miajn</strong> glitilojn kaj iros gliti.<ul><li>ฉันจะเอากระดานสเก็ตของฉัน และไปเล่นสเก็ต</li></ul></li></ul></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="ni"></a>Ni</h3></div><div lang="th"><h3>Ni</h3></div></div>
+<a id="ni"></a><div class="row h3"><div lang="eo"><h3>Ni</h3></div><div lang="th"><h3>Ni</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ni estas plurala (kaj tute ne montras sekson). Ni kaj nia estas uzataj de la parolanto por paroli pri si mem kaj alia(j) persono(j). Ni povas signifi mi kaj unu alia persono, mi kaj pluraj aliaj personoj, mi kaj ĉiuj aliaj homoj, aŭ mi kaj vi. La pronomo ni jen inkluzivas la alparolata(j)n homo(j)n, jen ne. Kiuj personoj estas inkluzivataj, povas montri nur la kunteksto:</p></div><div lang="th"><p>Ni เป็นพหูพจน์ (และไม่ได้ระบุเพศ) Niและniaถูกใช้โดยผู้พูดเพื่อพูดคุยเกี่ยวกับตัวเองและบุคคลอื่น Ni อาจหมายถึง ฉันและอีกคนหนึ่ง, ฉันและคนอื่น ๆ อีกหลายคน, ฉันและคนอื่น ๆ ทั้งหมด หรือ ฉันและคุณ สรรพนาม ni ในที่นี้จะรวมถึงบุคคลที่กล่าวถึง แต่ในกรณีนี้จะไม่รวมถึง มีเพียงบริบทเท่านั้นที่สามารถแสดงว่าบุคคลใดบ้างที่ถูกรวมไว้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ni</strong> vidas per la okuloj kaj aŭdas per la oreloj.<ul><li>Ni vidas per la okuloj kaj aŭdas per la oreloj.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ni</strong> vidas per la okuloj kaj aŭdas per la oreloj.<ul><li>เราเห็นด้วยตาและได้ยินด้วยหู</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ni</strong> disiĝis kaj iris en diversajn flankojn: mi iris dekstren, kaj li iris maldekstren.<ul><li>Ni disiĝis kaj iris en diversajn flankojn: mi iris dekstren, kaj li iris maldekstren.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ni</strong> disiĝis kaj iris en diversajn flankojn: mi iris dekstren, kaj li iris maldekstren.<ul><li>เราแยกทางกันเดินไปคนละทาง ฉันไปทางขวา และเขาก็ไปทางซ้าย</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ni = "mi kaj li".
-- Kiam vi ekparolis, <strong>ni</strong> atendis aŭdi ion novan, sed baldaŭ <strong>ni</strong> vidis, ke <strong>ni</strong> trompiĝis.
-   - Kiam vi ekparolis, ni atendis aŭdi ion novan, sed baldaŭ ni vidis, ke ni trompiĝis.</p></div><div lang="th"><p>  Ni = "ฉันและเขา"
-- Kiam vi ekparolis, <strong>ni</strong> atendis aŭdi ion novan, sed baldaŭ <strong>ni</strong> vidis, ke <strong>ni</strong> trompiĝis.
-   - เมื่อคุณเริ่มพูด เราคาดหวังว่าจะได้ยินสิ่งใหม่ ๆ แต่ไม่นานเราก็พบว่าเราถูกหลอก</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ni = "mi kaj aliaj homoj, sed ne la alparolato".
-- La nokto estis tiel malluma, ke <strong>ni</strong> nenion povis vidi eĉ antaŭ <strong>nia</strong> nazo.
-   - La nokto estis tiel malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.
-- La junulo aliĝis al <strong>nia</strong> militistaro kaj kuraĝe batalis kune kun <strong>ni</strong> kontraŭ <strong>niaj</strong> malamikoj.
-   - La junulo aliĝis al nia militistaro kaj kuraĝe batalis kune kun ni kontraŭ niaj malamikoj.
-- Kiam vi vidis <strong>nin</strong> en la salono, li jam antaŭe diris al mi la veron.
-   - Kiam vi vidis nin en la salono, li jam antaŭe diris al mi la veron.</p></div><div lang="th"><p>  Ni = "ฉันและบุคคลอื่น แต่ไม่ใช่ผู้พูดด้วย"
-- La nokto estis tiel malluma, ke <strong>ni</strong> nenion povis vidi eĉ antaŭ <strong>nia</strong> nazo.
-   - กลางคืนมืดมากจนเราไม่สามารถมองเห็นอะไรได้เลยแม้แต่สิ่งที่อยู่หน้าจมูกของเรา
-- La junulo aliĝis al <strong>nia</strong> militistaro kaj kuraĝe batalis kune kun <strong>ni</strong> kontraŭ <strong>niaj</strong> malamikoj.
-   - ชายหนุ่มเข้าร่วมกองทัพของเราและต่อสู้เคียงข้างเราอย่างกล้าหาญเพื่อต่อสู้กับศัตรูของเรา
-- Kiam vi vidis <strong>nin</strong> en la salono, li jam antaŭe diris al mi la veron.
-   - ตอนที่คุณเห็นเราในห้องนั่งเล่น เขาได้บอกความจริงกับฉันมาก่อนแล้ว</p></div></div>
 <div class="row p"><div lang="eo"><p>  Ni = "mi kaj li".</p></div><div lang="th"><p>  Ni = "ฉันและเขา"</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="dua"></a>Dua persono</h2></div><div lang="th"><h2>บุรุษที่ 2</h2></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="vi"></a>Vi</h3></div><div lang="th"><h3>Vi</h3></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiam vi ekparolis, <strong>ni</strong> atendis aŭdi ion novan, sed baldaŭ <strong>ni</strong> vidis, ke <strong>ni</strong> trompiĝis.<ul><li>Kiam vi ekparolis, ni atendis aŭdi ion novan, sed baldaŭ ni vidis, ke ni trompiĝis.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam vi ekparolis, <strong>ni</strong> atendis aŭdi ion novan, sed baldaŭ <strong>ni</strong> vidis, ke <strong>ni</strong> trompiĝis.<ul><li>เมื่อคุณเริ่มพูด เราคาดหวังว่าจะได้ยินสิ่งใหม่ ๆ แต่ไม่นานเราก็พบว่าเราถูกหลอก</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ni = "mi kaj aliaj homoj, sed ne la alparolato".</p></div><div lang="th"><p>  Ni = "ฉันและบุคคลอื่น แต่ไม่ใช่ผู้พูดด้วย"</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La nokto estis tiel malluma, ke <strong>ni</strong> nenion povis vidi eĉ antaŭ <strong>nia</strong> nazo.<ul><li>La nokto estis tiel malluma, ke ni nenion povis vidi eĉ antaŭ nia nazo.</li></ul></li></ul></div><div lang="th"><ul><li>La nokto estis tiel malluma, ke <strong>ni</strong> nenion povis vidi eĉ antaŭ <strong>nia</strong> nazo.<ul><li>กลางคืนมืดมากจนเราไม่สามารถมองเห็นอะไรได้เลยแม้แต่สิ่งที่อยู่หน้าจมูกของเรา</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La junulo aliĝis al <strong>nia</strong> militistaro kaj kuraĝe batalis kune kun <strong>ni</strong> kontraŭ <strong>niaj</strong> malamikoj.<ul><li>La junulo aliĝis al nia militistaro kaj kuraĝe batalis kune kun ni kontraŭ niaj malamikoj.</li></ul></li></ul></div><div lang="th"><ul><li>La junulo aliĝis al <strong>nia</strong> militistaro kaj kuraĝe batalis kune kun <strong>ni</strong> kontraŭ <strong>niaj</strong> malamikoj.<ul><li>ชายหนุ่มเข้าร่วมกองทัพของเราและต่อสู้เคียงข้างเราอย่างกล้าหาญเพื่อต่อสู้กับศัตรูของเรา</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiam vi vidis <strong>nin</strong> en la salono, li jam antaŭe diris al mi la veron.<ul><li>Kiam vi vidis nin en la salono, li jam antaŭe diris al mi la veron.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam vi vidis <strong>nin</strong> en la salono, li jam antaŭe diris al mi la veron.<ul><li>ตอนที่คุณเห็นเราในห้องนั่งเล่น เขาได้บอกความจริงกับฉันมาก่อนแล้ว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ni = "mi kaj li".</p></div><div lang="th"><p>  Ni = "ฉันและเขา"</p></div></div>
+<a id="dua"></a><div class="row h2"><div lang="eo"><h2>Dua persono</h2></div><div lang="th"><h2>บุรุษที่ 2</h2></div></div>
+<a id="vi"></a><div class="row h3"><div lang="eo"><h3>Vi</h3></div><div lang="th"><h3>Vi</h3></div></div>
 <div class="row p"><div lang="eo"><p>Vi kaj via estas uzataj de la parolanto por paroli pri la persono(j), al kiu(j) li parolas. Vi kaj via povas inkluzivi ankaŭ aliajn personojn, kiuj iel apartenas al la sama grupo kiel la alparolato(j). En gramatiko tio estas nomata "la dua persono". Oni uzas vi egale al unu aŭ pluraj personoj. Vi estas do jen singulara, jen plurala. Vi tute ne montras sekson, kaj estas ankaŭ tute neŭtrala pri rango aŭ pozicio k.t.p.:</p></div><div lang="th"><p>Vi และ via ใช้โดยผู้พูดเพื่อพูดเกี่ยวกับบุคคลที่เขากำลังพูดคุยด้วย vi และ via ยังสามารถรวมบุคคลอื่นที่อยู่ในกลุ่มเดียวกันกับผู้ฟังได้ ในไวยากรณ์สิ่งนี้เรียกว่า "บุรุษที่ 2" vi สามารถใช้กับคนตั้งแต่หนึ่งคนขึ้นไป vi บางครั้งจึงเป็นเอกพจน์ บางครั้งก็เป็นพหูพจน์ และ vi ไม่แสดงเพศ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Sinjoro, <strong>vi</strong> estas neĝentila.<ul><li>Sinjoro, vi estas neĝentila.</li></ul></li></ul></div><div lang="th"><ul><li>Sinjoro, <strong>vi</strong> estas neĝentila.<ul><li>คุณครับ คุณไม่สุภาพเลยนะครับ</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Sinjoroj, <strong>vi</strong> estas neĝentilaj.<ul><li>Sinjoroj, vi estas neĝentilaj.</li></ul></li></ul></div><div lang="th"><ul><li>Sinjoroj, <strong>vi</strong> estas neĝentilaj.<ul><li>คุณทุกคนครับ พวกคุณไม่สุภาพเลยนะครับ</li></ul></li></ul></div></div>
@@ -141,11 +142,11 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row item"><div lang="eo"><ul><li>Sidigu <strong>vin</strong>, sinjoro!<ul><li>Sidigu vin, sinjoro!</li></ul></li></ul></div><div lang="th"><ul><li>Sidigu <strong>vin</strong>, sinjoro!<ul><li>เชิญนั่งครับ คุณสุภาพบุรุษ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p><a href="22_verboj.html">Kiam vi estas subjekto de U-verbo en ĉeffrazo, oni kutime forlasas ĝin</a>.</p></div><div lang="th"><p><a href="22_verboj.html">ในกรณีที่ vi เป็นประธานในประโยคที่มีกริยารูป U เราจะไม่ใช้คำนั้นเป็นประธาน</a>.</p></div></div>
 <div class="row p"><div lang="eo"><p>En kelkaj lingvoj oni iafoje uzas vi-pronomon pri homoj ĝenerale. Por tio oni uzas en Esperanto la pronomon <a href="#tria">oni</a>.</p></div><div lang="th"><p>ในบางภาษา คำสรรพนาม vi บางครั้งใช้สำหรับการพูดถึงคนทั่ว ๆ ไป ซึ่งในภาษาเอสเปรันโตมีคำสรรพนาม <a href="#tria">oni</a> ใช้แยกออกมาเฉพาะ</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="ci"></a>Ci</h3></div><div lang="th"><h3>Ci</h3></div></div>
+<a id="ci"></a><div class="row h3"><div lang="eo"><h3>Ci</h3></div><div lang="th"><h3>Ci</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ci estas singulara alparola pronomo (kiu tute ne montras sekson). Ci kaj cia ekzistas nur teorie, kaj estas preskaŭ neniam praktike uzataj. Eblus imagi ci kiel pure singularan vi, aŭ kiel intiman familiaran (singularan) vi, aŭ eĉ kiel insultan (singularan) vi. Sed estas fakte tute neeble diri, kian nuancon ĝi montras, ĉar ĝi apenaŭ estas uzata. Iuj imagas, ke oni antaŭe uzis ci en Esperanto, kaj ke tiu uzo poste malaperis, sed fakte ci neniam vere estis praktike uzata. Ĝi nur aperis iafoje en eksperimenta lingvaĵo k.s. En normala Esperanto oni ĉiam uzadis nur vi kiel alparolan pronomon.</p></div><div lang="th"><p>Ci เป็นคำสรรพนามบุรุษที่ 2 เอกพจน์ (ซึ่งไม่ได้ระบุเพศ) Ci และ cia มีอยู่ในทางทฤษฎีเท่านั้น และแทบไม่เคยถูกนำมาใช้ในทางปฏิบัติเลย อาจเป็นไปได้ที่จะจินตนาการว่า ci เป็น vi เอกพจน์ล้วน ๆ หรือใช้ในกรณ์แบบคุ้นเคยใกล้ชิดของ vi หรือแม้กระทั่งเป็นรูปแบบดูถูกของ vi แต่จริง ๆ แล้วแทบจะเป็นไปไม่ได้เลยที่จะบอกว่ามันแสดงน้ำหนักเป็นแบบไหน เพราะแทบไม่มีการใช้ บางคนคิดว่า ci เคยใช้ในภาษาเอสเปรันโต และการใช้นี้หายไปในภายหลัง แต่อันที่จริง ci ไม่เคยถูกใช้ในทางปฏิบัติเลย ปรากฏเป็นภาษาทดลองเป็นครั้งคราวเท่านั้น ในภาษาเอสเปรันโตปกติ จะใช้เฉพาะ vi เป็นสรรพนามบุรุษที่ 2 เท่านั้น</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="tria"></a>Tria persono</h2></div><div lang="th"><h2>บุรุษที่ 3</h2></div></div>
+<a id="tria"></a><div class="row h2"><div lang="eo"><h2>Tria persono</h2></div><div lang="th"><h2>บุรุษที่ 3</h2></div></div>
 <div class="row p"><div lang="eo"><p>Ĉio, kio ne estas mi, ni aŭ vi (aŭ ci), estas nomata "la tria persono". La pronomoj <a href="#li-shi">li</a>, <a href="#li-shi">ŝi</a>, <a href="#ghi">ĝi</a> kaj <a href="#ili">ili</a>, kaj <a href="#li-shi">lia</a>, <a href="#li-shi">ŝia</a>, <a href="#ghi">ĝia</a>, <a href="#ili">ilia</a>, estas uzataj por paroli pri io konata, kio estas nek la parolanto, nek la alparolato. <a href="#oni">Oni kaj onia</a> estas uzataj por paroli pri nedifinita(j) persono(j). <a href="#si">Si kaj sia</a> anstataŭas la aliajn triapersonajn pronomojn en certaj okazoj.</p></div><div lang="th"><p>คำใดก็ตามที่ไม่ใช่ mi ni หรือ vi (หรือ ci) เราจะเรียกว่า "บุรุษที่ 3" คำสรรพนาม <a href="#li-shi">li</a>, <a href="#li-shi">ŝi</a>, <a href="#ghi">ĝi</a> และ <a href="#ili">ili</a> และ <a href="#li-shi">lia</a>, <a href="#li-shi">ŝia</a>, <a href="#ghi">ĝia</a>, <a href="#ili">ilia</a> นำมาใช้เพื่อพูดถึงสิ่งที่ไม่ใช่ทั้ง ผู้พูดหรือผู้ฟัง <a href="#oni">oni และ onia</a> ใช้เพื่อพูดเกี่ยวกับบุคคลที่ไม่ได้กำหนด <a href="#si">Si และ sia</a> แทนที่คำสรรพนามบุคคลที่สามอื่น ๆ ในกรณีเฉพาะ</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="li-shi"></a>Li kaj ŝi</h3></div><div lang="th"><h3>Li และ ŝi</h3></div></div>
+<a id="li-shi"></a><div class="row h3"><div lang="eo"><h3>Li kaj ŝi</h3></div><div lang="th"><h3>Li และ ŝi</h3></div></div>
 <div class="row p"><div lang="eo"><p>Li kaj ŝi estas singularaj. Li kaj lia estas uzataj, kiam oni parolas pri unu vira persono. Ŝi kaj ŝia estas uzataj pri unu ina persono:</p></div><div lang="th"><p>Li และ ŝi เป็นเอกพจน์ Li และ lia ใช้เมื่อพูดถึงผู้ชายคนเดียว Ŝi และ ŝia ใช้กับผู้หญิงคนเดียวเช่นกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Li</strong> estas knabo, kaj <strong>ŝi</strong> estas knabino.<ul><li>Li estas knabo, kaj ŝi estas knabino.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Li</strong> estas knabo, kaj <strong>ŝi</strong> estas knabino.<ul><li>เขาเป็นเด็กผู้ชายและหล่อนเป็นเด็กผู้หญิง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Li</strong> estas mia onklo.<ul><li>Li estas mia onklo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Li</strong> estas mia onklo.<ul><li>เขาเป็นลุงของฉัน</li></ul></li></ul></div></div>
@@ -154,15 +155,12 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row item"><div lang="eo"><ul><li>Mi renkontis vian patrinon kaj <strong>ŝian</strong> kolegon.<ul><li>Mi renkontis vian patrinon kaj ŝian kolegon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi renkontis vian patrinon kaj <strong>ŝian</strong> kolegon.<ul><li>ฉันได้พบกับแม่ของคุณและเพื่อนร่วมงานของเธอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Kiam oni parolas pri persono, kies sekso ne estas konata, aŭ kiam oni parolas ĝenerale pri homo de iu ajn sekso, oni normale uzas li. Li do havas du signifojn: la vira persono aŭ la homo:</p></div><div lang="th"><p>เมื่อพูดถึงบุคคลที่ไม่ทราบเพศ หรือเมื่อพูดถึงบุคคลทุกเพศโดยทั่วไป คุณจะใช้ Li ดังนั้น Liจึงมีสองความหมาย: ผู้ชาย หรือ คนโดยทั่วไป:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉiu, kiu ŝin vidis, povis pensi, ke <strong>li</strong> vidas la patrinon.<ul><li>Ĉiu, kiu ŝin vidis, povis pensi, ke li vidas la patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉiu, kiu ŝin vidis, povis pensi, ke <strong>li</strong> vidas la patrinon.<ul><li>ใครก็ตามที่เห็นเธอ คงคิดว่าเขาเห็นแม่</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Li respondas ĉi tie al ĉiu, do al ĉiu persono.
-- Se vi iros al kuracisto, <strong>li</strong> povos helpi vin.
-   - Se vi iros al kuracisto, li povos helpi vin.</p></div><div lang="th"><p>  Li เชื่อมโยงกับ ĉiu และ แต่ละคน ด้วยเช่นกัน
-- Se vi iros al kuracisto, <strong>li</strong> povos helpi vin.
-   - ถ้าคุณไปหาหมอ เขาจะช่วยคุณได้</p></div></div>
+<div class="row p"><div lang="eo"><p>  Li respondas ĉi tie al ĉiu, do al ĉiu persono.</p></div><div lang="th"><p>  Li เชื่อมโยงกับ ĉiu และ แต่ละคน ด้วยเช่นกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Se vi iros al kuracisto, <strong>li</strong> povos helpi vin.<ul><li>Se vi iros al kuracisto, li povos helpi vin.</li></ul></li></ul></div><div lang="th"><ul><li>Se vi iros al kuracisto, <strong>li</strong> povos helpi vin.<ul><li>ถ้าคุณไปหาหมอ เขาจะช่วยคุณได้</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Temas pri ĉiu ajn kuracisto, sendepende de la sekso.</p></div><div lang="th"><p>  พูดถึงหมอโดยทั่วไป โดยไม่คำนึงถึงเพศ</p></div></div>
 <div class="row p"><div lang="eo"><p>Tia ĉi uzo de li estas iafoje rigardata kiel seksa diskriminacio, sed estas fakte nur gramatika afero. Oni uzas li ne ĉar oni ignoras virinojn, sed ĉar li estas dusignifa: vira kaj sekse neŭtra. Tio ja povas iafoje kaŭzi malklaraĵojn. Tiam oni ne hezitu esprimi sin pli klare per ekz. ŝi aŭ li, tiu, tiu persono k.s.</p></div><div lang="th"><p>การใช้ Li ในลักษณะนี้บางครั้งอาจถูกมองว่าเป็นการเลือกปฏิบัติทางเพศ แต่จริง ๆ แล้วเป็นเพียงเรื่องของไวยากรณ์เท่านั้น พวกเขาใช้คำว่า Li ไม่ใช่เพราะพวกเขาเพิกเฉยต่อผู้หญิง แต่เป็นเพราะ Li มีสองความหมาย: เป็นผู้ชายและเป็นกลางทางเพศ ซึ่งบางครั้งอาจทำให้เกิดความสับสนได้ ถ้าอย่างนั้นอย่าลังเลที่จะใช้คำที่แสดงตัวตนให้ชัดเจนยิ่งขึ้น เช่น ŝi หรือli, tiu, tiu persono หรือคำอื่น ๆ</p></div></div>
 <div class="row p"><div lang="eo"><p>Noto: Iuj tamen ne hezitis proponi novajn pronomojn por anstataŭi la neŭtran uzon de li. Pli-malpli ĉiu libera konsonanto + "i" estas jam proponita sen tre multe da praktika rezulto. Sed nuntempe oni povas iafoje renkonti ŝli kaj ri, dum aliaj insistas pri gi aŭ ĵi aŭ ankoraŭ io alia.</p></div><div lang="th"><p>หมายเหตุ: อย่างไรก็ตาม บางคนไม่ลังเลเลยที่จะเสนอสรรพนามใหม่เพื่อแทนที่การใช้ Li ที่เป็นกลาง โดยเป็นพยัญชนะอิสระ + "i" ได้รับการแนะนำอยู่แล้วแต่ไม่ได้ผลในทางปฏิบัติมากนัก แต่ปัจจุบันนี้บางครั้งคุณสามารถพบกับ ŝli และ ri ได้ ในขณะที่คนอื่น ๆ มักยืนกรานที่จะใช้ gi หรือ ji หรือคำอย่างอื่น</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="ghi"></a>Ĝi</h3></div><div lang="th"><h3>Ĝi</h3></div></div>
+<a id="ghi"></a><div class="row h3"><div lang="eo"><h3>Ĝi</h3></div><div lang="th"><h3>Ĝi</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ĝi estas singulara. Ĝi kaj ĝia estas uzataj por paroli pri senseksaĵo:</p></div><div lang="th"><p>Ĝi เป็นเอกพจน์ Ĝi และ ĝia ใช้เพื่อพูดถึงสิ่งที่ไม่ระบุเพศ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La tranĉilo tranĉas bone, ĉar <strong>ĝi</strong> estas akra.<ul><li>La tranĉilo tranĉas bone, ĉar ĝi estas akra.</li></ul></li></ul></div><div lang="th"><ul><li>La tranĉilo tranĉas bone, ĉar <strong>ĝi</strong> estas akra.<ul><li>มีดตัดได้ดีเพราะมันคม</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Trovinte pomon, mi <strong>ĝin</strong> manĝis.<ul><li>Trovinte pomon, mi ĝin manĝis.</li></ul></li></ul></div><div lang="th"><ul><li>Trovinte pomon, mi <strong>ĝin</strong> manĝis.<ul><li>เมื่อพบแอปเปิ้ล ฉันก็กินมัน</li></ul></li></ul></div></div>
@@ -180,7 +178,7 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row p"><div lang="eo"><p>  La unua ĝi reprezentas la publikon (plurajn personojn). (La dua ĝi estas la problemo.)</p></div><div lang="th"><p>  Ĝi ตัวแรกแสดงถึงสาธารณะ (หลายคน) (ĝi ตัวที่สอง คือปัญหา)</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĝi normale reprezentas aĵon, beston kaj alian klare difinitan aferon. Tio estas uzata por abstrakta rilato, por reprezenti tutan frazon, aŭ por nedifinita afero (= tiu afero):</p></div><div lang="th"><p>Ĝi หมายถึงสิ่งของ สัตว์ และสิ่งอื่น ๆ ที่กำหนดไว้อย่างชัดเจน Tio ใช้สำหรับความสัมพันธ์เชิงนามธรรม เพื่อแสดงทั้งประโยค หรือสำหรับสิ่งที่ยังไม่ได้ระบุชัดเจน (= เรื่องนั้น, สิ่งนั้น):</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>— Ŝi forvojaĝis. — Jes, mi <strong>tion</strong> scias. = Jes, mi scias, ke ŝi forvojaĝis.<ul><li>— Ŝi forvojaĝis. — Jes, mi tion scias. = Jes, mi scias, ke ŝi forvojaĝis.</li></ul></li></ul></div><div lang="th"><ul><li>— Ŝi forvojaĝis. — Jes, mi <strong>tion</strong> scias. = Jes, mi scias, ke ŝi forvojaĝis.<ul><li>- เธอไปเที่ยวไกล - ใช่ ฉันรู้เรื่องนั้นแล้ว = ใช่ ฉันรู้ว่าเธอไปเที่ยว</li></ul></li></ul></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="ili"></a>Ili</h3></div><div lang="th"><h3>Ili</h3></div></div>
+<a id="ili"></a><div class="row h3"><div lang="eo"><h3>Ili</h3></div><div lang="th"><h3>Ili</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ili estas plurala. Ili kaj ilia estas uzataj por paroli pri pluraj konataj aferoj aŭ personoj (kiuj inkluzivas nek la parolanton, nek la alparolaton). Ili ne montras sekson:</p></div><div lang="th"><p>Ili เป็นพหูพจน์ Iliและiliaใช้ในการพูดคุยเกี่ยวกับสิ่งต่าง ๆ หรือผู้คนที่รู้จักหลายอย่าง (ซึ่งรวมถึงทั้งผู้พูดและผู้ฟัง) และ Ili ไม่แสดงเพศ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kie estas la knaboj? <strong>Ili</strong> estas en la ĝardeno.<ul><li>Kie estas la knaboj? Ili estas en la ĝardeno.</li></ul></li></ul></div><div lang="th"><ul><li>Kie estas la knaboj? <strong>Ili</strong> estas en la ĝardeno.<ul><li>พวกเด็กผู้ชายอยู่ที่ไหน พวกเขาอยู่ในสวน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kie estas la knabinoj? <strong>Ili</strong> ankaŭ estas en la ĝardeno.<ul><li>Kie estas la knabinoj? Ili ankaŭ estas en la ĝardeno.</li></ul></li></ul></div><div lang="th"><ul><li>Kie estas la knabinoj? <strong>Ili</strong> ankaŭ estas en la ĝardeno.<ul><li>พวกเด็กผู้หญิงอยู่ที่ไหน พวกเธอก็อยู่ในสวนด้วย</li></ul></li></ul></div></div>
@@ -188,7 +186,7 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row item"><div lang="eo"><ul><li>Donu al la birdoj akvon, ĉar <strong>ili</strong> volas trinki.<ul><li>Donu al la birdoj akvon, ĉar ili volas trinki.</li></ul></li></ul></div><div lang="th"><ul><li>Donu al la birdoj akvon, ĉar <strong>ili</strong> volas trinki.<ul><li>ให้นกกินน้ำ เพราะพวกมันอยากดื่ม</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Sinjoro Petro kaj lia edzino tre amas miajn infanojn; mi ankaŭ tre amas <strong>iliajn</strong> infanojn.<ul><li>Sinjoro Petro kaj lia edzino tre amas miajn infanojn; mi ankaŭ tre amas iliajn infanojn.</li></ul></li></ul></div><div lang="th"><ul><li>Sinjoro Petro kaj lia edzino tre amas miajn infanojn; mi ankaŭ tre amas <strong>iliajn</strong> infanojn.<ul><li>คุณปีเตอร์และภรรยารักลูก ๆ ของฉันมาก ฉันก็รักลูก ๆ ของพวกเขามากเช่นกัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>En kelkaj lingvoj oni iafoje uzas ili-pronomon pri nedifinitaj homoj. En Esperanto oni devas tiam uzi <a href="#oni">oni</a>.</p></div><div lang="th"><p>ในบางภาษา คำสรรพนาม ili บางครั้งใช้กับบุคคลที่ไม่ได้ระบุเจาะจง สำหรับภาษาเอสเปรันโต เราจะใช้ <a href="#oni">oni</a></p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="oni"></a>Oni</h3></div><div lang="th"><h3>Oni</h3></div></div>
+<a id="oni"></a><div class="row h3"><div lang="eo"><h3>Oni</h3></div><div lang="th"><h3>Oni</h3></div></div>
 <div class="row p"><div lang="eo"><p>Oni kaj onia estas nedifinitaj pronomoj, kiuj estas uzataj, kiam oni parolas pri ĉia ajn persono, pri multaj aŭ kelkaj nedifinitaj personoj, kiam ne gravas, pri kiuj personoj temas, k.s. Oni estas normale singulara, sed povas ankaŭ esti plurala. Oni tute ne montras sekson:</p></div><div lang="th"><p>Oni และ onia เป็นคำสรรพนามไม่ชี้เฉพาะที่ใช้เมื่อพูดถึงบุคคลใด ๆ โดยไม่คำนึงถึงจำนวน Oni ปกติจะเป็นเอกพจน์ แต่ก็สามารถเป็นพหูพจน์ได้เช่นกัน และ Oni ไม่แสดงเพศ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>En malbona vetero <strong>oni</strong> povas facile malvarmumi.<ul><li>En malbona vetero oni povas facile malvarmumi.</li></ul></li></ul></div><div lang="th"><ul><li>En malbona vetero <strong>oni</strong> povas facile malvarmumi.<ul><li>ในสภาพอากาศเลวร้าย จะเป็นหวัดได้ง่าย</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kiam <strong>oni</strong> estas riĉa (aŭ riĉaj), <strong>oni</strong> havas multajn amikojn.<ul><li>Kiam oni estas riĉa (aŭ riĉaj), oni havas multajn amikojn.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam <strong>oni</strong> estas riĉa (aŭ riĉaj), <strong>oni</strong> havas multajn amikojn.<ul><li>เมื่อคุณรวย คุณก็มีเพื่อนมากมาย</li></ul></li></ul></div></div>
@@ -199,88 +197,49 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row item"><div lang="eo"><ul><li>Kiam oni venas al tiu urbo, <strong>oni</strong> devas atenti pri la krimuloj. Ili kapablas ŝteli eĉ <strong>oniajn</strong> vestaĵojn.<ul><li>Kiam oni venas al tiu urbo, oni devas atenti pri la krimuloj. Ili kapablas ŝteli eĉ oniajn vestaĵojn.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam oni venas al tiu urbo, <strong>oni</strong> devas atenti pri la krimuloj. Ili kapablas ŝteli eĉ <strong>oniajn</strong> vestaĵojn.<ul><li>เมื่อมาถึงเมืองนั้นก็ต้องระวังคนร้ายด้วย พวกเขาสามารถขโมยแม้กระทั่งเสื้อผ้าของใครก็ได้</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ne kritiku <strong>onin</strong>, ĉar <strong>oni</strong> povas ankaŭ vin kritiki.<ul><li>Ne kritiku onin, ĉar oni povas ankaŭ vin kritiki.</li></ul></li></ul></div><div lang="th"><ul><li>Ne kritiku <strong>onin</strong>, ĉar <strong>oni</strong> povas ankaŭ vin kritiki.<ul><li>อย่าวิจารณ์ใคร เพราะคุณเองก็ถูกคนอื่นวิจารณ์ได้เช่นกัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>En la praktiko tre malofte aperas okazo, en kiu oni povas uzi onin kaj onia. Pro tiu maloftegeco, kelkaj sentas tiujn formojn kiel strangajn, kaj evitas uzi ilin, eĉ kiam ili povus esti utilaj.</p></div><div lang="th"><p>ในทางปฏิบัติ มีน้อยมากที่สามารถใช้ onin และ onia ได้ เนื่องจากเป็นสิ่งที่พบไม่บ่อย บางคนจึงรู้สึกว่ารูปแบบเหล่านี้แปลก และหลีกเลี่ยงการใช้มัน แม้ว่ามันจะมีประโยชน์ก็ตาม</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="si"></a>Si</h2></div><div lang="th"><h2>Si</h2></div></div>
+<a id="si"></a><div class="row h2"><div lang="eo"><h2>Si</h2></div><div lang="th"><h2>Si</h2></div></div>
 <div class="row p"><div lang="eo"><p>Si kaj sia estas specialaj triapersonaj pronomoj, kiujn oni en certaj okazoj devas uzi anstataŭ la ordinaraj pronomoj de la tria persono. Si estas jen singulara, jen plurala, depende de tio, kion ĝi reprezentas. Si per si mem ne montras sekson.</p></div><div lang="th"><p>Si และ sia เป็นสรรพนามบุรุษที่ 3 ชนิดพิเศษที่ต้องใช้แทนสรรพนามบุรุษที่ 3 ในกรณีเฉพาะ Si เป็นเอกพจน์หรือพหูพจน์ก็ได้ ขึ้นอยู่กับว่าคำนั้นสัมพันธ์กับคำใด Si โดยตัวมันเองไม่ได้ระบุเพศ</p></div></div>
 <div class="row p"><div lang="eo"><p>Ofte okazas, ke tio, kio rolas kiel subjekto, aperas ankaŭ en alia rolo en la sama frazo. Se la subjekto estas mi, ni aŭ vi (aŭ ci), oni simple ripetas la saman pronomon:</p></div><div lang="th"><p>คำที่ทำหน้าที่เป็นประธานในประโยค มักถูกนำมาใช้อีกในประโยคเดียวกันด้วย เช่น เป็นกรรม หากประธานคือ mi, ni หรือ vi (หรือ ci) เราก็จะใช้คำเหล่านั้นซ้ำ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi lavas <strong>min</strong>.<ul><li>Mi lavas min.</li></ul></li></ul></div><div lang="th"><ul><li>Mi lavas <strong>min</strong>.<ul><li>ฉันอาบน้ำ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La du mi estas la sama persono.
-- Mi vidas <strong>mian</strong> fraton.
-   - Mi vidas mian fraton.</p></div><div lang="th"><p>  mi ทั้งสองคำ หมายถึงคนคนเดียวกัน
-- Mi vidas <strong>mian</strong> fraton.
-   - ฉันเห็นพี่ชายของฉัน</p></div></div>
+<div class="row p"><div lang="eo"><p>  La du mi estas la sama persono.</p></div><div lang="th"><p>  mi ทั้งสองคำ หมายถึงคนคนเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi vidas <strong>mian</strong> fraton.<ul><li>Mi vidas mian fraton.</li></ul></li></ul></div><div lang="th"><ul><li>Mi vidas <strong>mian</strong> fraton.<ul><li>ฉันเห็นพี่ชายของฉัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Mi kaj mia montras la saman personon.</p></div><div lang="th"><p>  Mi และ mia แสดงบุคคลคนเดียวกัน</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni lavas <strong>nin</strong>.<ul><li>Ni lavas nin.</li></ul></li></ul></div><div lang="th"><ul><li>Ni lavas <strong>nin</strong>.<ul><li>พวกเราอาบน้ำ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La du ni estas la samaj personoj.
-- Ni vidas <strong>niajn</strong> fratojn.
-   - Ni vidas niajn fratojn.</p></div><div lang="th"><p>  ni ทั้งสองคำ ให้ความหมายว่าเป็นคนคนเดียวกัน
-- Ni vidas <strong>niajn</strong> fratojn.
-   - เราเห็นพี่น้องของเรา</p></div></div>
+<div class="row p"><div lang="eo"><p>  La du ni estas la samaj personoj.</p></div><div lang="th"><p>  ni ทั้งสองคำ ให้ความหมายว่าเป็นคนคนเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni vidas <strong>niajn</strong> fratojn.<ul><li>Ni vidas niajn fratojn.</li></ul></li></ul></div><div lang="th"><ul><li>Ni vidas <strong>niajn</strong> fratojn.<ul><li>เราเห็นพี่น้องของเรา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ni kaj nia montras la samajn personojn.</p></div><div lang="th"><p>  Ni และ nia แสดงถึงคนกลุ่มเดียวกัน</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Vi lavas <strong>vin</strong>.<ul><li>Vi lavas vin.</li></ul></li></ul></div><div lang="th"><ul><li>Vi lavas <strong>vin</strong>.<ul><li>คุณอาบน้ำ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La du vi estas la sama(j) persono(j).
-- Vi vidas <strong>viajn</strong> fratojn.
-   - Vi vidas viajn fratojn.</p></div><div lang="th"><p>  vi ทั้งสองคำ หมายถึงคนคนเดียวกัน
-- Vi vidas <strong>viajn</strong> fratojn.
-   - คุณเห็นพี่น้องของคุณ</p></div></div>
+<div class="row p"><div lang="eo"><p>  La du vi estas la sama(j) persono(j).</p></div><div lang="th"><p>  vi ทั้งสองคำ หมายถึงคนคนเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Vi vidas <strong>viajn</strong> fratojn.<ul><li>Vi vidas viajn fratojn.</li></ul></li></ul></div><div lang="th"><ul><li>Vi vidas <strong>viajn</strong> fratojn.<ul><li>คุณเห็นพี่น้องของคุณ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Vi kaj via montras la sama(j)n persono(j)n.</p></div><div lang="th"><p>  Vi และ via แสดงถึงบุคคลคนเดียวกัน</p></div></div>
 <div class="row p"><div lang="eo"><p>Sed se la subjekto estas triapersona (nek la parolanto, nek la alparolato), oni devas uzi si por la alia rolo. Se oni uzas ekz. li kaj subjekte, kaj en alia rolo, tiam temas nepre pri du malsamaj viroj. La samo validas por ŝi, ĝi kaj ili:</p></div><div lang="th"><p>แต่ในกรณีที่ประธานเป็นบุรุษที่ 3 (ทั้งผู้พูดและผู้ฟัง) ต้องใช้ si สำหรับกรรม หากคุณใช้ li ทั้งประธานและกรรม นั้นจะให้ความว่าไม่ใช่ผู้ชายคนเดียวกัน เช่นเดียวกับ ŝi, ĝi และ ili:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi lavas ŝin.<ul><li>Ŝi lavas ŝin.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi lavas ŝin.<ul><li>เธออาบน้ำให้เธออีกคนหนึ่ง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Unu virino lavas alian virinon.
-- Ŝi lavas <strong>sin</strong>.
-   - Ŝi lavas sin.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งอาบน้ำให้ผู้หญิงอีกคน
-- Ŝi lavas <strong>sin</strong>.
-   - เธออาบน้ำ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unu virino lavas la propran korpon. Ŝi kaj sin montras la saman personon.
-- Ŝi vidas ŝian patrinon.
-   - Ŝi vidas ŝian patrinon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งกำลังล้างร่างกายของตัวเอง Ŝi และ sin แสดงถึงบุคคลคนเดียวกัน
-- Ŝi vidas ŝian patrinon.
-   - เธอเห็นแม่ของเธอ (อีกคนหนึ่ง)</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unu virino vidas la patrinon de alia virino.
-- Ŝi vidas <strong>sian</strong> patrinon.
-   - Ŝi vidas sian patrinon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งเห็นแม่ของผู้หญิงอีกคนหนึ่ง
-- Ŝi vidas <strong>sian</strong> patrinon.
-   - เธอเห็นแม่ของเธอ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unu virino vidas la propran patrinon.
-- La virino serĉas ŝian filon.
-   - La virino serĉas ŝian filon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งเห็นแม่ของเธอเอง
-- La virino serĉas ŝian filon.
-   - ผู้หญิงกำลังค้นหาลูกชายของเธอ (อีกคนหนึ่ง)</p></div></div>
-<div class="row p"><div lang="eo"><p>  La virino serĉas la filon de alia virino.
-- La virino serĉas <strong>sian</strong> filon.
-   - La virino serĉas sian filon.</p></div><div lang="th"><p>  ผู้หญิงคนนั้นกำลังค้นหาลูกชายของผู้หญิงคนอื่น
-- La virino serĉas <strong>sian</strong> filon.
-   - ผู้หญิงกำลังค้นหาลูกชายของเธอ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Unu virino lavas alian virinon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งอาบน้ำให้ผู้หญิงอีกคน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi lavas <strong>sin</strong>.<ul><li>Ŝi lavas sin.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi lavas <strong>sin</strong>.<ul><li>เธออาบน้ำ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unu virino lavas la propran korpon. Ŝi kaj sin montras la saman personon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งกำลังล้างร่างกายของตัวเอง Ŝi และ sin แสดงถึงบุคคลคนเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi vidas ŝian patrinon.<ul><li>Ŝi vidas ŝian patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi vidas ŝian patrinon.<ul><li>เธอเห็นแม่ของเธอ (อีกคนหนึ่ง)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unu virino vidas la patrinon de alia virino.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งเห็นแม่ของผู้หญิงอีกคนหนึ่ง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi vidas <strong>sian</strong> patrinon.<ul><li>Ŝi vidas sian patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi vidas <strong>sian</strong> patrinon.<ul><li>เธอเห็นแม่ของเธอ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unu virino vidas la propran patrinon.</p></div><div lang="th"><p>  ผู้หญิงคนหนึ่งเห็นแม่ของเธอเอง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La virino serĉas ŝian filon.<ul><li>La virino serĉas ŝian filon.</li></ul></li></ul></div><div lang="th"><ul><li>La virino serĉas ŝian filon.<ul><li>ผู้หญิงกำลังค้นหาลูกชายของเธอ (อีกคนหนึ่ง)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La virino serĉas la filon de alia virino.</p></div><div lang="th"><p>  ผู้หญิงคนนั้นกำลังค้นหาลูกชายของผู้หญิงคนอื่น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La virino serĉas <strong>sian</strong> filon.<ul><li>La virino serĉas sian filon.</li></ul></li></ul></div><div lang="th"><ul><li>La virino serĉas <strong>sian</strong> filon.<ul><li>ผู้หญิงกำลังค้นหาลูกชายของเธอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La virino serĉas la propran filon.</p></div><div lang="th"><p>  ผู้หญิงกำลังค้นหาลูกชายของเธอเอง</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li lavas lin.<ul><li>Li lavas lin.</li></ul></li></ul></div><div lang="th"><ul><li>Li lavas lin.<ul><li>เขาทำความสะอาดให้เขา (อีกคนหนึ่ง)</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Unu viro lavas alian viron.
-- Li lavas <strong>sin</strong>.
-   - Li lavas sin.</p></div><div lang="th"><p>  ชายคนหนึ่งกำลังทำความสะอาดให้ตัวชายอีกคนหนึ่ง
-- Li lavas <strong>sin</strong>.
-   - เขาทำความสะอาดให้ตัวเอง</p></div></div>
+<div class="row p"><div lang="eo"><p>  Unu viro lavas alian viron.</p></div><div lang="th"><p>  ชายคนหนึ่งกำลังทำความสะอาดให้ตัวชายอีกคนหนึ่ง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li lavas <strong>sin</strong>.<ul><li>Li lavas sin.</li></ul></li></ul></div><div lang="th"><ul><li>Li lavas <strong>sin</strong>.<ul><li>เขาทำความสะอาดให้ตัวเอง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Unu viro lavas la propran korpon. Li kaj sin montras la saman personon.</p></div><div lang="th"><p>  ชายคนหนึ่งทำความสะอาดร่างกายของตัวเอง Li และ sin แสดงถึงบุคคลคนเดียวกัน</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĝi lavas ĝin.<ul><li>Ĝi lavas ĝin.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi lavas ĝin.<ul><li>มันทำความสะอาดให้มัน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Unu besto lavas alian beston (aŭ aĵon).
-- Ĝi lavas <strong>sin</strong>.
-   - Ĝi lavas sin.</p></div><div lang="th"><p>  สัตว์ตัวหนึ่งกำลังทำความสะอาดให้สัตว์อีกตัว (หรือสิ่งของ)
-- Ĝi lavas <strong>sin</strong>.
-   - มันทำความสะอาดตัวเอง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unu besto lavas la propran korpon. Ĝi kaj sin montras la saman beston.
-- La hundo ludas per <strong>sia</strong> pilko.
-   - La hundo ludas per sia pilko.</p></div><div lang="th"><p>  สัตว์ตัวหนึ่งทำความสะอาดร่างกายของตัวเอง Ĝi และ sin แสดงถังสัตว์ชนิดเดียวกัน
-- La hundo ludas per <strong>sia</strong> pilko.
-   - สุนัขเล่นกับลูกบอลของมัน</p></div></div>
+<div class="row p"><div lang="eo"><p>  Unu besto lavas alian beston (aŭ aĵon).</p></div><div lang="th"><p>  สัตว์ตัวหนึ่งกำลังทำความสะอาดให้สัตว์อีกตัว (หรือสิ่งของ)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĝi lavas <strong>sin</strong>.<ul><li>Ĝi lavas sin.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi lavas <strong>sin</strong>.<ul><li>มันทำความสะอาดตัวเอง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unu besto lavas la propran korpon. Ĝi kaj sin montras la saman beston.</p></div><div lang="th"><p>  สัตว์ตัวหนึ่งทำความสะอาดร่างกายของตัวเอง Ĝi และ sin แสดงถังสัตว์ชนิดเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La hundo ludas per <strong>sia</strong> pilko.<ul><li>La hundo ludas per sia pilko.</li></ul></li></ul></div><div lang="th"><ul><li>La hundo ludas per <strong>sia</strong> pilko.<ul><li>สุนัขเล่นกับลูกบอลของมัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La hundo ludas per la propra pilko.</p></div><div lang="th"><p>  สุนัขเล่นกับลูกบอลของมันเอง</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili lavas ilin.<ul><li>Ili lavas ilin.</li></ul></li></ul></div><div lang="th"><ul><li>Ili lavas ilin.<ul><li>พวกเขาทำความสะอาดให้พวกเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Unu grupo de personoj aŭ bestoj lavas alian grupon.
-- Ili lavas <strong>sin</strong>.
-   - Ili lavas sin.</p></div><div lang="th"><p>  คนหรือสัตว์กลุ่มหนึ่งทำความสะอาดให้อีกกลุ่มหนึ่ง
-- Ili lavas <strong>sin</strong>.
-   - พวกเขา/มันทำความสะอาดให้ตัวเอง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Unu grupo lavas la proprajn korpojn. Ili kaj sin montras la saman grupon.
-- La naĝintoj ne trovas <strong>siajn</strong> vestaĵojn.
-   - La naĝintoj ne trovas siajn vestaĵojn.</p></div><div lang="th"><p>  กลุ่มหนึ่งทำความสะอาดร่างกายของตนเอง Ili และ sin แสดงถึงกลุ่มเดียวกัน
-- La naĝintoj ne trovas <strong>siajn</strong> vestaĵojn.
-   - นักว่ายน้ำหาเสื้อผ้าของเขาไม่เจอ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Unu grupo de personoj aŭ bestoj lavas alian grupon.</p></div><div lang="th"><p>  คนหรือสัตว์กลุ่มหนึ่งทำความสะอาดให้อีกกลุ่มหนึ่ง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili lavas <strong>sin</strong>.<ul><li>Ili lavas sin.</li></ul></li></ul></div><div lang="th"><ul><li>Ili lavas <strong>sin</strong>.<ul><li>พวกเขา/มันทำความสะอาดให้ตัวเอง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Unu grupo lavas la proprajn korpojn. Ili kaj sin montras la saman grupon.</p></div><div lang="th"><p>  กลุ่มหนึ่งทำความสะอาดร่างกายของตนเอง Ili และ sin แสดงถึงกลุ่มเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La naĝintoj ne trovas <strong>siajn</strong> vestaĵojn.<ul><li>La naĝintoj ne trovas siajn vestaĵojn.</li></ul></li></ul></div><div lang="th"><ul><li>La naĝintoj ne trovas <strong>siajn</strong> vestaĵojn.<ul><li>นักว่ายน้ำหาเสื้อผ้าของเขาไม่เจอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La naĝintoj ne trovas la proprajn vestaĵojn.</p></div><div lang="th"><p>  นักว่ายน้ำหาเสื้อผ้าของเขาเองไม่เจอ</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Oni ne forgesas facile <strong>sian</strong> unuan amon.<ul><li>Oni ne forgesas facile sian unuan amon.</li></ul></li></ul></div><div lang="th"><ul><li>Oni ne forgesas facile <strong>sian</strong> unuan amon.<ul><li>คนเราไม่อาจลืมรักแรกของตนได้อย่างง่ายดาย</li></ul></li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Si ne povas esti subjekto</h3></div><div lang="th"><h3>Si ไม่สามารถเป็นประธานได้</h3></div></div>
@@ -295,92 +254,50 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row h3"><div lang="eo"><h3>Subfrazo</h3></div><div lang="th"><h3>ประโยครอง</h3></div></div>
 <div class="row p"><div lang="eo"><p>La predikato de <a href="25_subfrazoj.html">subfrazo</a> havas propran subjekton. Se oni uzas si(a) en subfrazo, ĝi reprezentu ĉiam la subjekton de la subfrazo, neniam la subjekton de la ĉeffrazo:</p></div><div lang="th"><p>ภาคแสดงของ <a href="25_subfrazoj.html">อนุประโยค</a> จะมีประธาน หากการมีใช้ si(a) ในอนุประโยค โดยจะต้องแสดงถึงประธานของอนุประโยคเสมอ ไม่ใช่ประธานของประโยคหลัก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Elizabeto rigardis la viron, kiu kombis al <strong>si</strong> la harojn.<ul><li>Elizabeto rigardis la viron, kiu kombis al si la harojn.</li></ul></li></ul></div><div lang="th"><ul><li>Elizabeto rigardis la viron, kiu kombis al <strong>si</strong> la harojn.<ul><li>เอลิซาเบธมองดูชายที่กำลังหวีผมของเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La viro kombis la proprajn harojn (ne tiujn de Elizabeto). Si reprezentas la subjekton de kombis, nome kiu (kaj kiu reprezentas la viron).
-- Karlo kaj Petro diris, ke la infanoj jam vestis <strong>sin</strong>.
-   - Karlo kaj Petro diris, ke la infanoj jam vestis sin.</p></div><div lang="th"><p>  ชายคนนั้นหวีผมของตัวเอง (ไม่ใช่ของเอลิซาเบธ) Si แสดงประธานของกริยา kombis ซึ่งก็คือ kiu (และ kiu ซึ่งหมายถึงผู้ชาย)
-- Karlo kaj Petro diris, ke la infanoj jam vestis <strong>sin</strong>.
-   - คาร์ลและปีเตอร์บอกว่าเด็ก ๆ แต่งตัวเรียบร้อยแล้ว</p></div></div>
-<div class="row p"><div lang="eo"><p>  La infanoj vestis la proprajn korpojn (ne tiujn de Karlo kaj Petro).
-- Li vidis, ke la hundo ludas per <strong>sia</strong> pilko.
-   - Li vidis, ke la hundo ludas per sia pilko.</p></div><div lang="th"><p>  เด็ก ๆ แต่งตัวตัวเอง (ไม่ใช่ของคาร์ลและปีเตอร์)
-- Li vidis, ke la hundo ludas per <strong>sia</strong> pilko.
-   - เขาเห็นว่าสุนัขกำลังเล่นกับลูกบอลของมัน</p></div></div>
-<div class="row p"><div lang="eo"><p>  La pilko apartenas al la hundo (la subjekto de la subfrazo).
-- Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun <strong>sia</strong> edzino Rebeka.
-   - Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun sia edzino Rebeka.</p></div><div lang="th"><p>  ลูกบอลเป็นของสุนัข (ประธานของประโยค)
-- Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun <strong>sia</strong> edzino Rebeka.
-   - อาบีเมเลค กษัตริย์แห่งฟีลิสเตียมองผ่านหน้าต่างก็เห็นว่าอิสอัคกำลังสนุกสนานกับเรเบคาห์ภรรยาของเขา</p></div></div>
-<div class="row p"><div lang="eo"><p>  Rebeka estas la edzino de Isaak (la subjekto de amuziĝas), ne de Abimeleĥ (la subjekto de vidis). Se estus la edzino de Abimeleĥ, oni dirus lia edzino.
-- Mia avo diris, ke li tre amis <strong>sian</strong> patrinon.
-   - Mia avo diris, ke li tre amis sian patrinon.</p></div><div lang="th"><p>  เรเบคาห์เป็นภรรยาของไอแซค (ซึ่งเป็นประธานของกริยา amuziĝas) ไม่ใช่อาบีเมเลค (ซึ่งเป็นประธานของกริยา vidis) ถ้าเป็นภรรยาของอาบีเมเลค เราจะใช้คำว่า lia edzino แทน
-- Mia avo diris, ke li tre amis <strong>sian</strong> patrinon.
-   - ปู่ของฉันบอกว่าเขารักแม่ของเขามาก</p></div></div>
+<div class="row p"><div lang="eo"><p>  La viro kombis la proprajn harojn (ne tiujn de Elizabeto). Si reprezentas la subjekton de kombis, nome kiu (kaj kiu reprezentas la viron).</p></div><div lang="th"><p>  ชายคนนั้นหวีผมของตัวเอง (ไม่ใช่ของเอลิซาเบธ) Si แสดงประธานของกริยา kombis ซึ่งก็คือ kiu (และ kiu ซึ่งหมายถึงผู้ชาย)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Karlo kaj Petro diris, ke la infanoj jam vestis <strong>sin</strong>.<ul><li>Karlo kaj Petro diris, ke la infanoj jam vestis sin.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo kaj Petro diris, ke la infanoj jam vestis <strong>sin</strong>.<ul><li>คาร์ลและปีเตอร์บอกว่าเด็ก ๆ แต่งตัวเรียบร้อยแล้ว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La infanoj vestis la proprajn korpojn (ne tiujn de Karlo kaj Petro).</p></div><div lang="th"><p>  เด็ก ๆ แต่งตัวตัวเอง (ไม่ใช่ของคาร์ลและปีเตอร์)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li vidis, ke la hundo ludas per <strong>sia</strong> pilko.<ul><li>Li vidis, ke la hundo ludas per sia pilko.</li></ul></li></ul></div><div lang="th"><ul><li>Li vidis, ke la hundo ludas per <strong>sia</strong> pilko.<ul><li>เขาเห็นว่าสุนัขกำลังเล่นกับลูกบอลของมัน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La pilko apartenas al la hundo (la subjekto de la subfrazo).</p></div><div lang="th"><p>  ลูกบอลเป็นของสุนัข (ประธานของประโยค)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun <strong>sia</strong> edzino Rebeka.<ul><li>Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun sia edzino Rebeka.</li></ul></li></ul></div><div lang="th"><ul><li>Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun <strong>sia</strong> edzino Rebeka.<ul><li>อาบีเมเลค กษัตริย์แห่งฟีลิสเตียมองผ่านหน้าต่างก็เห็นว่าอิสอัคกำลังสนุกสนานกับเรเบคาห์ภรรยาของเขา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Rebeka estas la edzino de Isaak (la subjekto de amuziĝas), ne de Abimeleĥ (la subjekto de vidis). Se estus la edzino de Abimeleĥ, oni dirus lia edzino.</p></div><div lang="th"><p>  เรเบคาห์เป็นภรรยาของไอแซค (ซึ่งเป็นประธานของกริยา amuziĝas) ไม่ใช่อาบีเมเลค (ซึ่งเป็นประธานของกริยา vidis) ถ้าเป็นภรรยาของอาบีเมเลค เราจะใช้คำว่า lia edzino แทน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mia avo diris, ke li tre amis <strong>sian</strong> patrinon.<ul><li>Mia avo diris, ke li tre amis sian patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Mia avo diris, ke li tre amis <strong>sian</strong> patrinon.<ul><li>ปู่ของฉันบอกว่าเขารักแม่ของเขามาก</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Sian reprezentas la subjekton de amis, li, kiu povas esti identa al mia avo, sed kiu ankaŭ povas esti alia viro.</p></div><div lang="th"><p>  Sian เชื่อมโยงกับประธานของกริยา amis, li ซึ่งเชื่อมโยงกับ mia avo แต่สามารถหมายถึงผู้ชายอีกคนก็ได้</p></div></div>
 <div class="row p"><div lang="eo"><p>Si ne povas esti mem subjekto. Ankaŭ ne eblas uzi si kiel subjekton de subfrazo, nek kiel parton de la subjekto de subfrazo, kun la celo, ke si reprezentu la subjekton de la ĉeffrazo. Ne eblas: Karlo diris, ke <strong>si</strong> venos morgaŭ. Nek: Karlo diris, ke <strong>sia</strong> frato venos morgaŭ. Si en subfrazo ĉiam reprezentas la subjekton de la subfrazo mem. Oni devas diri: Karlo diris, ke <strong>li</strong> venos... / ke <strong>lia</strong> frato venos... Ankaŭ ne eblas: Ŝi sentis, ke pluvas sur <strong>sin</strong>. Oni devas diri: Ŝi sentis, ke pluvas sur <strong>ŝin</strong>.</p></div><div lang="th"><p>Si ไม่สามารถเป็นประธานได้ นอกจากนี้ ยังไม่สามารถใช้ si เป็นประธานของอนุประโยค หรือเป็นส่วนหนึ่งของประธานของอนุประโยค โดยมีเป้าหมายให้ si เป็นเชื่อมโยงกับประธานของประโยคหลัก ไม่สามารถใช้: Karlo diris, ke <strong>si</strong> venos morgaŭ. หรือ: Karlo diris, ke <strong>sia</strong> frato venos morgaŭ. Si ในอนุประโยคจะเชื่อมโยงกับประธานในอนุประโยคเสมอ ดังนั้นควรใช้: Karlo diris, ke <strong>li</strong> venos... / ke <strong>lia</strong> frato venos... แต่ไม่สามารถใช้: Ŝi sentis, ke pluvas sur <strong>sin</strong>. ควรใช้: Ŝi sentis, ke pluvas sur <strong>ŝin</strong>.</p></div></div>
 <div class="row p"><div lang="eo"><p><a href="23_participoj.html">Participo kun A-finaĵo</a> estas kvazaŭ subfrazo:</p></div><div lang="th"><p><a href="23_participoj.html">Participo ลงท้ายด้วย A</a> ที่มีเหมือนอนุประโยค:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li ekvidis la anĝelon de la Eternulo, starantan sur la vojo kun elingigita glavo en <strong>sia</strong> mano.<ul><li>Li ekvidis la anĝelon de la Eternulo, starantan sur la vojo kun elingigita glavo en sia mano.</li></ul></li></ul></div><div lang="th"><ul><li>Li ekvidis la anĝelon de la Eternulo, starantan sur la vojo kun elingigita glavo en <strong>sia</strong> mano.<ul><li>เขาเห็นทูตสวรรค์ขององค์พระผู้เป็นเจ้ายืนอยู่บนถนนและถือดาบอยู่ในมือ</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La anĝelo estis staranta kun glavo en sia mano.
-- Karlo promenis kun virino vestita per <strong>sia</strong> plej bela vesto.
-   - Karlo promenis kun virino vestita per sia plej bela vesto.</p></div><div lang="th"><p>  ทูตสวรรค์กำลังยืนถือดาบอยู่ในมือ
-- Karlo promenis kun virino vestita per <strong>sia</strong> plej bela vesto.
-   - คาร์ลกำลังเดินไปพร้อมกับผู้หญิงที่แต่งกายด้วยเสื้อผ้าที่ดีที่สุดของเธอ</p></div></div>
+<div class="row p"><div lang="eo"><p>  La anĝelo estis staranta kun glavo en sia mano.</p></div><div lang="th"><p>  ทูตสวรรค์กำลังยืนถือดาบอยู่ในมือ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Karlo promenis kun virino vestita per <strong>sia</strong> plej bela vesto.<ul><li>Karlo promenis kun virino vestita per sia plej bela vesto.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo promenis kun virino vestita per <strong>sia</strong> plej bela vesto.<ul><li>คาร์ลกำลังเดินไปพร้อมกับผู้หญิงที่แต่งกายด้วยเสื้อผ้าที่ดีที่สุดของเธอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ŝi estis vestita per sia plej bela vesto.</p></div><div lang="th"><p>  เธอแต่งตัวด้วยเสื้อผ้าที่ดีที่สุดของเธอ</p></div></div>
 <div class="row p"><div lang="eo"><p>Ankaŭ <a href="16_komparado.html">komparaj esprimoj enkondukitaj de kiel aŭ ol</a> estas kvazaŭ subfrazoj. Si ene de tia kompara esprimo reprezentu la subjekton de la subkomprenata verbo:</p></div><div lang="th"><p>นอกจากนี้<a href="16_komparado.html">ประโยคเปรียบเทียบที่ใช้ kiel หรือ ol</a> ที่มีลักษณะเป็นอนุประโยค ดังนั้น Si จะเชื่อมโยงกับประธานในประโยค:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi amas lin kiel <strong>sin</strong> mem.<ul><li>Ŝi amas lin kiel sin mem.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi amas lin kiel <strong>sin</strong> mem.<ul><li>เธอรักเขาเหมือน(ที่รัก)ตัวเธอเอง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ŝi amas lin, kiel ŝi amas sin mem.
-- Ŝi estas tiel saĝa kiel ŝia fratino.
-   - Ŝi estas tiel saĝa kiel ŝia fratino.</p></div><div lang="th"><p>  เธอรักเขาเหมือนที่เธอรักตัวเอง
-- Ŝi estas tiel saĝa kiel ŝia fratino.
-   - เธอฉลาดพอ ๆ กับน้องสาวของพวกหล่อน</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ankaŭ ŝia fratino estas saĝa.
-- Li punis ilin same kiel <strong>siajn</strong> fratojn.
-   - Li punis ilin same kiel siajn fratojn.</p></div><div lang="th"><p>  น้องสาวของเธอก็ฉลาดเช่นกัน
-- Li punis ilin same kiel <strong>siajn</strong> fratojn.
-   - เขาลงโทษพวกเขาเช่นเดียวกับพี่น้องของเขา</p></div></div>
-<div class="row p"><div lang="eo"><p>  Li punis ankaŭ siajn fratojn.
-- Ŝi amas lin pli ol <strong>sin</strong> mem.
-   - Ŝi amas lin pli ol sin mem.</p></div><div lang="th"><p>  เขายังลงโทษพี่น้องของเขาด้วย
-- Ŝi amas lin pli ol <strong>sin</strong> mem.
-   - เธอรักเขามากกว่าตัวเธอเอง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ŝi amas lin pli ol ŝi amas sin mem.
-- Li estas pli aĝa ol lia frato.
-   - Li estas pli aĝa ol lia frato.</p></div><div lang="th"><p>  เธอรักเขามากกว่าที่เธอรักตัวเอง
-- Li estas pli aĝa ol lia frato.
-   - เขาอายุมากกว่าพี่ชายของเขา</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ŝi amas lin, kiel ŝi amas sin mem.</p></div><div lang="th"><p>  เธอรักเขาเหมือนที่เธอรักตัวเอง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi estas tiel saĝa kiel ŝia fratino.<ul><li>Ŝi estas tiel saĝa kiel ŝia fratino.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi estas tiel saĝa kiel ŝia fratino.<ul><li>เธอฉลาดพอ ๆ กับน้องสาวของพวกหล่อน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ankaŭ ŝia fratino estas saĝa.</p></div><div lang="th"><p>  น้องสาวของเธอก็ฉลาดเช่นกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li punis ilin same kiel <strong>siajn</strong> fratojn.<ul><li>Li punis ilin same kiel siajn fratojn.</li></ul></li></ul></div><div lang="th"><ul><li>Li punis ilin same kiel <strong>siajn</strong> fratojn.<ul><li>เขาลงโทษพวกเขาเช่นเดียวกับพี่น้องของเขา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Li punis ankaŭ siajn fratojn.</p></div><div lang="th"><p>  เขายังลงโทษพี่น้องของเขาด้วย</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi amas lin pli ol <strong>sin</strong> mem.<ul><li>Ŝi amas lin pli ol sin mem.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi amas lin pli ol <strong>sin</strong> mem.<ul><li>เธอรักเขามากกว่าตัวเธอเอง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ŝi amas lin pli ol ŝi amas sin mem.</p></div><div lang="th"><p>  เธอรักเขามากกว่าที่เธอรักตัวเอง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li estas pli aĝa ol lia frato.<ul><li>Li estas pli aĝa ol lia frato.</li></ul></li></ul></div><div lang="th"><ul><li>Li estas pli aĝa ol lia frato.<ul><li>เขาอายุมากกว่าพี่ชายของเขา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Lia frato estas aĝa (sed malpli).</p></div><div lang="th"><p>  พี่ชายของเขาแก่ (แต่น้อยกว่า)</p></div></div>
 <div class="row p"><div lang="eo"><p>Kompleksa postmetita epiteto aŭ suplemento de substantivo povas esti rigardata kiel subfrazo kun subkomprenata verbo. Tiam si povas reprezenti la subjekton de la subkomprenata verbo. Tiu subjekto estas ĉiam identa al la antaŭa substantivo. Pri tiaj frazoj la uzado estas tamen malunueca:</p></div><div lang="th"><p>คำขยายโดยตรงที่ซับซ้อนซึ่งวางไว้หลังคำนาม หรือส่วนขยายที่ไม่ผ่านทางกริยาของคำนาม อาจถูกมองว่าเป็นอนุประโยคที่มีกริยาถูกละไว้ (ไม่ได้เขียนออกมา) ในกรณีนั้น si สามารถแทนประธานของกริยาที่ถูกละไว้นั้นได้ และประธานนั้นจะต้องเป็นสิ่งเดียวกันกับคำนามที่อยู่ข้างหน้าเสมอ อย่างไรก็ตาม การใช้ในประโยคแบบนี้ยังไม่เป็นไปในทิศทางเดียวกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili vizitis muzeon faman pro <strong>siaj</strong> belaj pentraĵoj. = ...muzeon, kiu estas fama pro <strong>siaj</strong> belaj pentraĵoj.<ul><li>Ili vizitis muzeon faman pro siaj belaj pentraĵoj. = ...muzeon, kiu estas fama pro siaj belaj pentraĵoj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili vizitis muzeon faman pro <strong>siaj</strong> belaj pentraĵoj. = ...muzeon, kiu estas fama pro <strong>siaj</strong> belaj pentraĵoj.<ul><li>พวกเขาไปเยี่ยมชมพิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดสวยงาม = ...พิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดที่สวยงาม</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La pentraĵoj apartenas al la muzeo.
-- Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.
-   - Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.</p></div><div lang="th"><p>  ภาพวาดเป็นของพิพิธภัณฑ์
-- Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.
-   - ปิกัสโซเยี่ยมชมพิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดของเขา = ...พิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดของเขา</p></div></div>
-<div class="row p"><div lang="eo"><p>  La pentraĵoj estas de Picasso.
-- Ŝi vidis soldaton kun <strong>sia</strong> pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.
-   - Ŝi vidis soldaton kun sia pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.</p></div><div lang="th"><p>  ภาพวาดเป็นของปิกัสโซ
-- Ŝi vidis soldaton kun <strong>sia</strong> pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.
-   - เธอเห็นทหารคนหนึ่งถือปืนอยู่ในมือ = ...ทหารที่ยืนถือปืนอยู่ในมือ</p></div></div>
+<div class="row p"><div lang="eo"><p>  La pentraĵoj apartenas al la muzeo.</p></div><div lang="th"><p>  ภาพวาดเป็นของพิพิธภัณฑ์</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.<ul><li>Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.</li></ul></li></ul></div><div lang="th"><ul><li>Picasso vizitis muzeon faman pro liaj pentraĵoj. = ...muzeon, kiu estas fama pro liaj pentraĵoj.<ul><li>ปิกัสโซเยี่ยมชมพิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดของเขา = ...พิพิธภัณฑ์ที่มีชื่อเสียงด้านภาพวาดของเขา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La pentraĵoj estas de Picasso.</p></div><div lang="th"><p>  ภาพวาดเป็นของปิกัสโซ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi vidis soldaton kun <strong>sia</strong> pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.<ul><li>Ŝi vidis soldaton kun sia pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi vidis soldaton kun <strong>sia</strong> pafilo en la mano. = ...soldaton, kiu staris kun sia pafilo en la mano.<ul><li>เธอเห็นทหารคนหนึ่งถือปืนอยู่ในมือ = ...ทหารที่ยืนถือปืนอยู่ในมือ</li></ul></li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Infinitivo</h3></div><div lang="th"><h3>กริยาสภาวมาลา</h3></div></div>
 <div class="row p"><div lang="eo"><p>Se oni uzas si kune kun <a href="22_verboj.html#infinitivo">infinitiva verbo</a>, si reprezentas la <strong>sencan subjekton de la infinitivo</strong>. Plej ofte tiu senca subjekto estas la sama kiel la subjekto de la predikato, sed ne ĉiam:</p></div><div lang="th"><p>ถ้าใช้ si ร่วมกับ<a href="22_verboj.html#infinitivo">กริยาสภาวมาลา</a> (กริยาไม่ผันรูป) แล้ว si จะแสดงถึงความเชื่อมโยงกับ<strong>ประธานตามความหมายของกริยาสภาวมาลา</strong> ส่วนใหญ่แล้วประธานก็คือประธานของภาคแสดงตามปกติ แต่ก็ไม่เสมอไป:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉiu homo devas zorgi pri <strong>si</strong> mem.<ul><li>Ĉiu homo devas zorgi pri si mem.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉiu homo devas zorgi pri <strong>si</strong> mem.<ul><li>มนุษย์ทุกคนต้องดูแลตัวเอง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Si reprezentas la subjekton de zorgi. Ĝi estas identa al la subjekto de devas.
-- La sinjoro ordonis al la servisto vesti <strong>sin</strong>.
-   - La sinjoro ordonis al la servisto vesti sin.</p></div><div lang="th"><p>  Si เชื่อมโยงกับประธานของกริยา zorgi และก็เชื่อมโยงกับประธานของกริยา devas อีกที
-- La sinjoro ordonis al la servisto vesti <strong>sin</strong>.
-   - นายสั่งให้คนรับใช้แต่งตัว</p></div></div>
-<div class="row p"><div lang="eo"><p>  La senca subjekto de vesti estas la servisto. Sin reprezentas la serviston.
-- La sinjoro ordonis al la servisto vesti lin.
-   - La sinjoro ordonis al la servisto vesti lin.</p></div><div lang="th"><p>  ประธานตามความหมายของ vesti คือ la servisto ดังนั้น Sin หมายถึงคนรับใช้
-- La sinjoro ordonis al la servisto vesti lin.
-   - นายสั่งให้คนรับใช้แต่งตัวเขา</p></div></div>
+<div class="row p"><div lang="eo"><p>  Si reprezentas la subjekton de zorgi. Ĝi estas identa al la subjekto de devas.</p></div><div lang="th"><p>  Si เชื่อมโยงกับประธานของกริยา zorgi และก็เชื่อมโยงกับประธานของกริยา devas อีกที</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La sinjoro ordonis al la servisto vesti <strong>sin</strong>.<ul><li>La sinjoro ordonis al la servisto vesti sin.</li></ul></li></ul></div><div lang="th"><ul><li>La sinjoro ordonis al la servisto vesti <strong>sin</strong>.<ul><li>นายสั่งให้คนรับใช้แต่งตัว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La senca subjekto de vesti estas la servisto. Sin reprezentas la serviston.</p></div><div lang="th"><p>  ประธานตามความหมายของ vesti คือ la servisto ดังนั้น Sin หมายถึงคนรับใช้</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La sinjoro ordonis al la servisto vesti lin.<ul><li>La sinjoro ordonis al la servisto vesti lin.</li></ul></li></ul></div><div lang="th"><ul><li>La sinjoro ordonis al la servisto vesti lin.<ul><li>นายสั่งให้คนรับใช้แต่งตัวเขา</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La servisto ne vestu sin mem, sed alian viron, plej verŝajne la sinjoron.</p></div><div lang="th"><p>  คนรับใช้ไม่ได้แต่งตัวตัวเอง แต่ให้แต่งตัวเป็นคนอื่น ซึ่งน่าจะเป็นนายของเขา</p></div></div>
 <div class="row p"><div lang="eo"><p>Se la senca subjekto de infinitivo ne ĉeestas en la frazo, kaj se ĝi tute ne estas grava, oni normale lasas al si reprezenti la subjekton de la predikato:</p></div><div lang="th"><p>หากไม่มีประธานที่มีที่อยู่ในรูปกริยาสภาวมาลาในประโยค และหากไม่สำคัญเลย โดยปกติจะใช้ si เป็นตัวแทนของประธานของภาคแสดง:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La reĝo sendis voki <strong>sian</strong> kuraciston.<ul><li>La reĝo sendis voki sian kuraciston.</li></ul></li></ul></div><div lang="th"><ul><li>La reĝo sendis voki <strong>sian</strong> kuraciston.<ul><li>พระราชาทรงส่งคนไปเรียกแพทย์ของพระองค์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La senca subjekto de voki ne ĉeestas en la frazo, kaj estas malgrava. Sia tial povas reprezenti la reĝon. Oni traktas sendis voki kiel unu verbon kun nur unu subjekto, la reĝo.
-- La reĝo sendis la serviston voki lian kuraciston.
-   - La reĝo sendis la serviston voki lian kuraciston.</p></div><div lang="th"><p>  ประธานของกริยา voki ไม่ปรากฏในประโยคและไม่สำคัญนัก ดังนั้น Sia จึงสามารถเป็นตัวแทนที่เชื่อมโยงกับ reĝo ได้ เราจะถือว่ากริยา sendis voki ถือเป็นกริยาที่มีประธานเดียว ซึ่งก็คือ reĝo
-- La reĝo sendis la serviston voki lian kuraciston.
-   - กษัตริย์จึงส่งคนรับใช้ไปพบแพทย์</p></div></div>
+<div class="row p"><div lang="eo"><p>  La senca subjekto de voki ne ĉeestas en la frazo, kaj estas malgrava. Sia tial povas reprezenti la reĝon. Oni traktas sendis voki kiel unu verbon kun nur unu subjekto, la reĝo.</p></div><div lang="th"><p>  ประธานของกริยา voki ไม่ปรากฏในประโยคและไม่สำคัญนัก ดังนั้น Sia จึงสามารถเป็นตัวแทนที่เชื่อมโยงกับ reĝo ได้ เราจะถือว่ากริยา sendis voki ถือเป็นกริยาที่มีประธานเดียว ซึ่งก็คือ reĝo</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La reĝo sendis la serviston voki lian kuraciston.<ul><li>La reĝo sendis la serviston voki lian kuraciston.</li></ul></li></ul></div><div lang="th"><ul><li>La reĝo sendis la serviston voki lian kuraciston.<ul><li>กษัตริย์จึงส่งคนรับใช้ไปพบแพทย์</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ĉi tie la subjekto de voki (la servisto) ĉeestas. Se oni dirus sian kuraciston, la servisto devus voki sian propran kuraciston, ne tiun de la reĝo.</p></div><div lang="th"><p>  ประธานของกริยา voki คือ servisto หากใช้ว่า sian kuraciston คนรับใช้จะต้องเรียกแพทย์ของตนเอง ไม่ใช่ของกษัตริย์</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Aga substantivo</h3></div><div lang="th"><h3>คำนามการกระทำ</h3></div></div>
 <div class="row p"><div lang="eo"><p>Se substantivo estas klare aga, kaj se ĝia senca subjekto ĉeestas, si normale reprezentu tiun subjekton. La reguloj estas tamen nefiksitaj:</p></div><div lang="th"><p>ถ้าคำนามเป็นคำนามการกระทำอย่างชัดเจน และหากมีประธานด้วย ดังนั้น si ควรเป็นตัวแทนของประธานนั้นตามปกติ อย่างไรก็ตาม กฎเกณฑ์นี้ไม่ตายตัว:</p></div></div>
@@ -388,11 +305,8 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row p"><div lang="eo"><p>  Karlo plendis pri ĉiuj siaj problemoj. La problemoj estas de Karlo (la senca subjekto de plendado), ne de Petro (la subjekto de aŭskultis).</p></div><div lang="th"><p>  คาร์ลบ่นเกี่ยวกับปัญหาทั้งหมดของเขา ปัญหาคือคาร์ล (เป็นประธานของของ plendado) ไม่ใช่ของเปโตร (ประธานของรกริยา aŭskultis)</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam sia staras antaŭ aga substantivo kiel difinilo de ĝi, ĝi ĉiam reprezentas la subjekton de la predikato:</p></div><div lang="th"><p>เมื่อ sia อยู่หน้าคำนามการกระทำ คำนั้นจะแสดงถึงประธานของภาคแสดงเสมอ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Karlo rakontis al Eva pri <strong>sia</strong> vojaĝo al Azio.<ul><li>Karlo rakontis al Eva pri sia vojaĝo al Azio.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo rakontis al Eva pri <strong>sia</strong> vojaĝo al Azio.<ul><li>คาร์ลเล่าให้เอวาฟังเกี่ยวกับการเดินทางไปเอเชียของเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Karlo vojaĝis al Azio.
-- Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.
-   - Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.</p></div><div lang="th"><p>  คาร์ลเดินทางไปเอเชีย
-- Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.
-   - คาร์ลอสถามเอวาเกี่ยวกับการเดินทางไปยุโรปของเธอ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Karlo vojaĝis al Azio.</p></div><div lang="th"><p>  คาร์ลเดินทางไปเอเชีย</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.<ul><li>Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo demandis al Eva pri ŝia vojaĝo al Eŭropo.<ul><li>คาร์ลอสถามเอวาเกี่ยวกับการเดินทางไปยุโรปของเธอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Eva vojaĝis al Eŭropo.</p></div><div lang="th"><p>  เอวาเดินทางไปยุโรป</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Si(a) en fiksitaj esprimoj</h3></div><div lang="th"><h3>Si(a) ในการใช้คำที่แน่นอน</h3></div></div>
 <div class="row p"><div lang="eo"><p>En kelkaj fiksitaj esprimoj si(a) ne obeas al la ordinaraj reguloj:</p></div><div lang="th"><p>ในรูปแบบคำที่แน่นอนของ si(a) จะไม่เป็นไปตามกฎทั่วไป:</p></div></div>
@@ -400,7 +314,8 @@ La vian = vian aŭton.<ul><li>รถของฉันเสีย มาลอ�
 <div class="row item"><div lang="eo"><ul><li><strong>Substantivo + en si</strong> = "...tia, kia ĝi estas". Kiam temas pri tiu ĉi speciala signifo, oni uzas si eĉ se la koncerna afero ne estas subjekto: Se oni rigardas <strong>la aferon en si</strong>, oni vidas... = Se oni rigardas la aferon tia, kia ĝi estas...</li></ul></div><div lang="th"><ul><li><strong>คำนาม + en si</strong> = "...ในตัวมันเอง, ...เป็นอย่างที่มันเป็น" ในกรณีที่พูดถึงความหมายพิเศษนี้ si เราก็จะใช้โดยไม่ได้คำนึงถึงประธานเช่นกัน: Se oni rigardas <strong>en si</strong>, oni vidas... = Se oni rigardas la aferon tia, kia ĝi estas...</li></ul></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="10_apostrofo.html">← <span lang="eo">10 Apostrofo</span><span lang="th">10 การใช้เครื่องหมาย (&#x27;)</span></a><a rel="next" href="12_rolmontriloj.html"><span lang="eo">12 Rolmontriloj</span><span lang="th">12 ส่วนแสดงหน้าที่ของคำ</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

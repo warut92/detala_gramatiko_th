@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>21 Apozicio · 21 ส่วนขยายหลังคำนาม – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -61,28 +74,13 @@
 <div class="row p"><div lang="eo"><p>Apozicio estas postmetita klariga revortigo de frazparto. Ĝi montras la saman aferon per aliaj vortoj. Apozicio iel priskribas la antaŭan frazparton, sed estas tamen propra frazparto. En la parolo oni normale distingas apozicion per paŭzetoj antaŭe kaj poste. En la skribo oni kutime metas komojn.</p></div><div lang="th"><p>ส่วนขยายหลังคำนามคือการกล่าวซ้ำด้วยคำอื่นเพื่ออธิบายส่วนของประโยค โดยวางไว้ข้างหลัง แสดงสิ่งเดียวกันด้วยคำอื่น ส่วนขยายหลังคำนามเป็นการขยายส่วนของประโยคที่อยู่ข้างหน้าในทางใดทางหนึ่ง แต่ก็ยังเป็นส่วนของประโยคในตัวเอง เวลาพูด ตามปกติจะแยกส่วนขยายหลังคำนามด้วยการหยุดเว้นจังหวะเล็กน้อยทั้งก่อนและหลัง เวลาเขียนมักใส่เครื่องหมายจุลภาค</p></div></div>
 <div class="row p"><div lang="eo"><p>Apozicio ludas la saman frazrolon, kiel la antaŭa frazparto. Se la antaŭa frazparto havas la akuzativan finaĵon N, ankaŭ la apozicio havu tiun finaĵon:</p></div><div lang="th"><p>ส่วนขยายหลังคำนามมีหน้าที่ในประโยคเดียวกับส่วนของประโยคที่อยู่ข้างหน้า ถ้าส่วนของประโยคข้างหน้ามีตัวลงท้ายกรรมการก N ส่วนขยายหลังคำนามก็ต้องมีตัวลงท้ายนั้นด้วย:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Karlo, <strong>nia prezidanto</strong>, prezentis Petron, <strong>la novan sekretarion</strong>.<ul><li>Karlo, nia prezidanto, prezentis Petron, la novan sekretarion.</li></ul></li></ul></div><div lang="th"><ul><li>Karlo, <strong>nia prezidanto</strong>, prezentis Petron, <strong>la novan sekretarion</strong>.<ul><li>คาร์โล ประธานของเรา แนะนำเปโตร เลขานุการคนใหม่</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Kaj Karlo kaj nia prezidanto estas subjektoj, ili eĉ estas la sama persono. Kaj Petro kaj la nova sekretario estas objektoj, ĉar ili estas la sama.
-- Tie mi renkontis Vilĉjon, <strong>mian edzon</strong>.
-   - Tie mi renkontis Vilĉjon, mian edzon.
-- La diablo lin prenu, <strong>la sentaŭgulon</strong>!
-   - La diablo lin prenu, la sentaŭgulon!
-- La koko, <strong>trumpetisto de l' mateno</strong>, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.
-   - La koko, trumpetisto de l' mateno, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.
-- Li prelegis pri Hitlero, <strong>la fondinto de la naziismo</strong>.
-   - Li prelegis pri Hitlero, la fondinto de la naziismo.</p></div><div lang="th"><p>  ทั้ง Karlo และ nia prezidanto เป็นประธาน และยังเป็นคนคนเดียวกันด้วย ทั้ง Petro และ la nova sekretario เป็นกรรม เพราะเป็นคนเดียวกัน
-- Tie mi renkontis Vilĉjon, <strong>mian edzon</strong>.
-   - ที่นั่นฉันได้พบวิลโจ สามีของฉัน
-- La diablo lin prenu, <strong>la sentaŭgulon</strong>!
-   - ปีศาจจงเอาตัวมันไปเถอะ ไอ้คนไม่ได้เรื่องนั่น!
-- La koko, <strong>trumpetisto de l' mateno</strong>, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.
-   - ไก่ตัวผู้ นักเป่าแตรแห่งยามเช้า ปลุกเทพแห่งกลางวันให้ตื่นจากนิทราด้วยเสียงอันดัง แข็งแรง และแจ่มใส
-- Li prelegis pri Hitlero, <strong>la fondinto de la naziismo</strong>.
-   - เขาบรรยายเรื่องฮิตเลอร์ ผู้ก่อตั้งลัทธินาซี</p></div></div>
-<div class="row p"><div lang="eo"><p>  Oni povus diri: ...pri Hitlero, <strong>pri</strong> la fondinto...
-- Ni esprimas nian koran dankon al sinjoro Schleyer, <strong>la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia</strong>.
-   - Ni esprimas nian koran dankon al sinjoro Schleyer, la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia.</p></div><div lang="th"><p>  อาจพูดว่า: ...pri Hitlero, <strong>pri</strong> la fondinto...
-- Ni esprimas nian koran dankon al sinjoro Schleyer, <strong>la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia</strong>.
-   - เราขอแสดงความขอบคุณจากใจจริงต่อท่านชไลเออร์ ผู้บุกเบิกคนแรกและกระตือรือร้นที่สุดของแนวคิดเรื่องภาษาสากลที่เป็นกลาง</p></div></div>
+<div class="row p"><div lang="eo"><p>  Kaj Karlo kaj nia prezidanto estas subjektoj, ili eĉ estas la sama persono. Kaj Petro kaj la nova sekretario estas objektoj, ĉar ili estas la sama.</p></div><div lang="th"><p>  ทั้ง Karlo และ nia prezidanto เป็นประธาน และยังเป็นคนคนเดียวกันด้วย ทั้ง Petro และ la nova sekretario เป็นกรรม เพราะเป็นคนเดียวกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tie mi renkontis Vilĉjon, <strong>mian edzon</strong>.<ul><li>Tie mi renkontis Vilĉjon, mian edzon.</li></ul></li></ul></div><div lang="th"><ul><li>Tie mi renkontis Vilĉjon, <strong>mian edzon</strong>.<ul><li>ที่นั่นฉันได้พบวิลโจ สามีของฉัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La diablo lin prenu, <strong>la sentaŭgulon</strong>!<ul><li>La diablo lin prenu, la sentaŭgulon!</li></ul></li></ul></div><div lang="th"><ul><li>La diablo lin prenu, <strong>la sentaŭgulon</strong>!<ul><li>ปีศาจจงเอาตัวมันไปเถอะ ไอ้คนไม่ได้เรื่องนั่น!</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La koko, <strong>trumpetisto de l' mateno</strong>, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.<ul><li>La koko, trumpetisto de l' mateno, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.</li></ul></li></ul></div><div lang="th"><ul><li>La koko, <strong>trumpetisto de l' mateno</strong>, per sia laŭta, forta, hela voĉo el dormo vekas dion de la tago.<ul><li>ไก่ตัวผู้ นักเป่าแตรแห่งยามเช้า ปลุกเทพแห่งกลางวันให้ตื่นจากนิทราด้วยเสียงอันดัง แข็งแรง และแจ่มใส</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li prelegis pri Hitlero, <strong>la fondinto de la naziismo</strong>.<ul><li>Li prelegis pri Hitlero, la fondinto de la naziismo.</li></ul></li></ul></div><div lang="th"><ul><li>Li prelegis pri Hitlero, <strong>la fondinto de la naziismo</strong>.<ul><li>เขาบรรยายเรื่องฮิตเลอร์ ผู้ก่อตั้งลัทธินาซี</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Oni povus diri: ...pri Hitlero, <strong>pri</strong> la fondinto...</p></div><div lang="th"><p>  อาจพูดว่า: ...pri Hitlero, <strong>pri</strong> la fondinto...</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni esprimas nian koran dankon al sinjoro Schleyer, <strong>la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia</strong>.<ul><li>Ni esprimas nian koran dankon al sinjoro Schleyer, la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia.</li></ul></li></ul></div><div lang="th"><ul><li>Ni esprimas nian koran dankon al sinjoro Schleyer, <strong>la unua kaj plej energia pioniro de la ideo de neŭtrala lingvo internacia</strong>.<ul><li>เราขอแสดงความขอบคุณจากใจจริงต่อท่านชไลเออร์ ผู้บุกเบิกคนแรกและกระตือรือร้นที่สุดของแนวคิดเรื่องภาษาสากลที่เป็นกลาง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Oni povus diri ...al sinjoro Schleyer, <strong>al</strong> la unua kaj plej energia pioniro...</p></div><div lang="th"><p>  อาจพูดว่า ...al sinjoro Schleyer, <strong>al</strong> la unua kaj plej energia pioniro...</p></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje oni enkondukas apozicion per nome, tio estas aŭ simila esprimo:</p></div><div lang="th"><p>บางครั้งจะนำส่วนขยายหลังคำนามด้วย nome, tio estas หรือสำนวนที่คล้ายกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi renkontis mian malamikon, <strong>nome la mortiginton de mia patro</strong>.<ul><li>Mi renkontis mian malamikon, nome la mortiginton de mia patro.</li></ul></li></ul></div><div lang="th"><ul><li>Mi renkontis mian malamikon, <strong>nome la mortiginton de mia patro</strong>.<ul><li>ฉันพบศัตรูของฉัน คือฆาตกรที่ฆ่าพ่อของฉัน</li></ul></li></ul></div></div>
@@ -90,11 +88,8 @@
 <div class="row p"><div lang="eo"><p>  Mallongigo de: Tio estas: mi ricevis cent dolarojn.</p></div><div lang="th"><p>  ย่อมาจาก: Tio estas: mi ricevis cent dolarojn. (นั่นคือ ฉันได้รับเงินหนึ่งร้อยดอลลาร์)</p></div></div>
 <div class="row p"><div lang="eo"><p>Ne konfuzu apoziciojn kun <a href="12-01_nominativo.html#nominacio">nominacioj</a>. Nominacio povas aspekti simile al apozicio, sed nominacio neniam havu N-finaĵon aŭ alian rolmontrilon. Komparu la jenajn frazojn:</p></div><div lang="th"><p>อย่าสับสนส่วนขยายหลังคำนามกับ<a href="12-01_nominativo.html#nominacio">คำเรียกชื่อ</a> คำเรียกชื่ออาจดูคล้ายส่วนขยายหลังคำนาม แต่คำเรียกชื่อจะไม่มีตัวลงท้าย -N หรือตัวบอกหน้าที่อื่นเลย เปรียบเทียบประโยคต่อไปนี้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Iuj asertis, ke ili vidis eĉ profesoron, <strong>Paŭlon Jenkins</strong>.<ul><li>Iuj asertis, ke ili vidis eĉ profesoron, Paŭlon Jenkins.</li></ul></li></ul></div><div lang="th"><ul><li>Iuj asertis, ke ili vidis eĉ profesoron, <strong>Paŭlon Jenkins</strong>.<ul><li>บางคนยืนยันว่าพวกเขาเห็นแม้แต่ศาสตราจารย์คนหนึ่ง คือเปาโล เจนกินส์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La surprizaĵo estas, ke ili entute vidis profesoron. Poste oni aldonas, ke ĝuste Paŭlon Jenkins ili vidis. Paŭlon Jenkins estas apozicio.
-- Iuj asertis, ke ili vidis eĉ profesoron <strong>Paŭlo Jenkins</strong>.
-   - Iuj asertis, ke ili vidis eĉ profesoron Paŭlo Jenkins.</p></div><div lang="th"><p>  สิ่งที่น่าประหลาดใจคือพวกเขาเห็นศาสตราจารย์เลย แล้วจึงเติมว่าคนที่พวกเขาเห็นคือเปาโล เจนกินส์ Paŭlon Jenkins เป็นส่วนขยายหลังคำนาม
-- Iuj asertis, ke ili vidis eĉ profesoron <strong>Paŭlo Jenkins</strong>.
-   - บางคนยืนยันว่าพวกเขาเห็นแม้แต่ศาสตราจารย์เปาโล เจนกินส์</p></div></div>
+<div class="row p"><div lang="eo"><p>  La surprizaĵo estas, ke ili entute vidis profesoron. Poste oni aldonas, ke ĝuste Paŭlon Jenkins ili vidis. Paŭlon Jenkins estas apozicio.</p></div><div lang="th"><p>  สิ่งที่น่าประหลาดใจคือพวกเขาเห็นศาสตราจารย์เลย แล้วจึงเติมว่าคนที่พวกเขาเห็นคือเปาโล เจนกินส์ Paŭlon Jenkins เป็นส่วนขยายหลังคำนาม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Iuj asertis, ke ili vidis eĉ profesoron <strong>Paŭlo Jenkins</strong>.<ul><li>Iuj asertis, ke ili vidis eĉ profesoron Paŭlo Jenkins.</li></ul></li></ul></div><div lang="th"><ul><li>Iuj asertis, ke ili vidis eĉ profesoron <strong>Paŭlo Jenkins</strong>.<ul><li>บางคนยืนยันว่าพวกเขาเห็นแม้แต่ศาสตราจารย์เปาโล เจนกินส์</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La surprizaĵo estas, ke ili vidis ĝuste Paŭlon Jenkins (kiu estas profesoro). Paŭlo Jenkins estas nominacio de profesoron. Profesoron Paŭlo Jenkins = tiun profesoron, kiu nomiĝas Paŭlo Jenkins.</p></div><div lang="th"><p>  สิ่งที่น่าประหลาดใจคือพวกเขาเห็นเปาโล เจนกินส์ (ซึ่งเป็นศาสตราจารย์) Paŭlo Jenkins เป็นคำเรียกชื่อของ profesoron Profesoron Paŭlo Jenkins = tiun profesoron, kiu nomiĝas Paŭlo Jenkins (ศาสตราจารย์คนที่ชื่อเปาโล เจนกินส์)</p></div></div>
 <div class="row p"><div lang="eo"><p>Ankaŭ ne konfuzu apoziciojn kun la frazrolo <a href="12-01_nominativo.html#vokativo">vokativo</a>, kiu ne havu rolmontrilon: Sidigu vin, <strong>sinjoro</strong>! Vin kaj sinjoro estas la sama persono, sed vin estas objekto, kaj sinjoro estas vokativo.</p></div><div lang="th"><p>อย่าสับสนส่วนขยายหลังคำนามกับหน้าที่ในประโยคที่เป็น<a href="12-01_nominativo.html#vokativo">คำเรียกขาน</a> ซึ่งไม่มีตัวบอกหน้าที่: Sidigu vin, <strong>sinjoro</strong>! (เชิญนั่งครับ คุณผู้ชาย!) Vin และ sinjoro เป็นคนเดียวกัน แต่ vin เป็นกรรม และ sinjoro เป็นคำเรียกขาน</p></div></div>
 <div class="row h2"><div lang="eo"><h2>Apozicia ĉiu(j), ambaŭ aŭ ĉio</h2></div><div lang="th"><h2>ĉiu(j), ambaŭ หรือ ĉio ที่ใช้เป็นส่วนขยายหลังคำนาม</h2></div></div>
@@ -106,45 +101,28 @@
 <div class="row item"><div lang="eo"><ul><li>Vin <strong>ĉiujn</strong> mi kore salutas. = Mi salutas vin. Mi salutas ĉiujn (el vi).<ul><li>Vin ĉiujn mi kore salutas. = Mi salutas vin. Mi salutas ĉiujn (el vi).</li></ul></li></ul></div><div lang="th"><ul><li>Vin <strong>ĉiujn</strong> mi kore salutas. = Mi salutas vin. Mi salutas ĉiujn (el vi).<ul><li>ฉันขอทักทายพวกคุณทุกคนด้วยใจจริง = ฉันทักทายพวกคุณ ฉันทักทายทุกคน (ในพวกคุณ)</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili <strong>ambaŭ</strong> estis bonaj homoj. = Ili estis bonaj homoj. Ambaŭ (el ili) estis bonaj homoj.<ul><li>Ili ambaŭ estis bonaj homoj. = Ili estis bonaj homoj. Ambaŭ (el ili) estis bonaj homoj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili <strong>ambaŭ</strong> estis bonaj homoj. = Ili estis bonaj homoj. Ambaŭ (el ili) estis bonaj homoj.<ul><li>พวกเขาทั้งสองเป็นคนดี = พวกเขาเป็นคนดี ทั้งสอง (ในพวกเขา) เป็นคนดี</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tio estas <strong>ĉio</strong> tre bona. = Tio estas tre bona. Ĉio (el tio) estas tre bona.<ul><li>Tio estas ĉio tre bona. = Tio estas tre bona. Ĉio (el tio) estas tre bona.</li></ul></li></ul></div><div lang="th"><ul><li>Tio estas <strong>ĉio</strong> tre bona. = Tio estas tre bona. Ĉio (el tio) estas tre bona.<ul><li>นั่นดีมากทั้งหมด = นั่นดีมาก ทุกอย่าง (ในนั้น) ดีมาก</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="kunskriboj"></a>Kunskriboj</h2></div><div lang="th"><h2>คำเขียนเชื่อม</h2></div></div>
+<a id="kunskriboj"></a><div class="row h2"><div lang="eo"><h2>Kunskriboj</h2></div><div lang="th"><h2>คำเขียนเชื่อม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Speciala formo de apozicio estas kunskribo. En kunskribo pluraj (plej ofte du) samspecaj vortoj kunlaboras por esprimi ion specialan. La apartaj vortoj en kunskribo preskaŭ fariĝas unu kunmetita vorto. Oni elparolas ilin senpaŭze, kaj oni kutimas ilin skribi kune, sed kun dividostreko. Tamen ne temas pri veraj kunmetaĵoj. Gramatike oni traktas ilin (normale) kiel apartajn vortojn:</p></div><div lang="th"><p>คำเขียนเชื่อมเป็นส่วนขยายหลังคำนามรูปแบบพิเศษ ในคำเขียนเชื่อม คำชนิดเดียวกันหลายคำ (ส่วนใหญ่สองคำ) ทำงานร่วมกันเพื่อแสดงสิ่งพิเศษบางอย่าง คำแต่ละคำในคำเขียนเชื่อมแทบจะกลายเป็นคำประสมคำเดียว ออกเสียงโดยไม่หยุด และมักเขียนติดกันแต่มียัติภังค์คั่น อย่างไรก็ตามไม่ใช่คำประสมจริง ในทางไวยากรณ์ (ตามปกติ) ถือว่าเป็นคำแยกกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Pluraj <strong>ŝtatoj-membroj</strong> informis pri sia preteco ampleksigi la instruadon de Esperanto. = ...ŝtatoj, kiuj estas membroj [de UNESKO]...<ul><li>Pluraj ŝtatoj-membroj informis pri sia preteco ampleksigi la instruadon de Esperanto. = ...ŝtatoj, kiuj estas membroj [de UNESKO]...</li></ul></li></ul></div><div lang="th"><ul><li>Pluraj <strong>ŝtatoj-membroj</strong> informis pri sia preteco ampleksigi la instruadon de Esperanto. = ...ŝtatoj, kiuj estas membroj [de UNESKO]...<ul><li>รัฐสมาชิกหลายรัฐแจ้งว่าพร้อมจะขยายการสอนภาษาเอสเปรันโต = ...รัฐที่เป็นสมาชิก [ของยูเนสโก]...</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Kaj ŝtatoj, kaj membroj havas J-finaĵon, ĉar ili estas du apartaj vortoj.
-- La Franca flago estas <strong>blua-blanka-ruĝa</strong>.
-   - La Franca flago estas blua-blanka-ruĝa.</p></div><div lang="th"><p>  ทั้ง ŝtatoj และ membroj มีตัวลงท้าย -J เพราะเป็นคำสองคำแยกกัน
-- La Franca flago estas <strong>blua-blanka-ruĝa</strong>.
-   - ธงชาติฝรั่งเศสเป็นสีน้ำเงิน-ขาว-แดง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Oni povus ankaŭ diri blua, blanka kaj ruĝa, sed la kunskriba formo montras, ke temas pri unueca difinita kolorkombino.
-- La fotoj ne estis koloraj, sed <strong>nigraj-blankaj</strong>.
-   - La fotoj ne estis koloraj, sed nigraj-blankaj.</p></div><div lang="th"><p>  อาจพูดว่า blua, blanka kaj ruĝa ก็ได้ แต่รูปคำเขียนเชื่อมแสดงว่าเป็นชุดสีที่กำหนดไว้เป็นหนึ่งเดียว
-- La fotoj ne estis koloraj, sed <strong>nigraj-blankaj</strong>.
-   - ภาพถ่ายไม่ใช่ภาพสี แต่เป็นภาพขาวดำ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Oni povus ankaŭ diri nigraj kaj blankaj, sed nigraj-blankaj pli emfazas la kontraston al koloraj. Temas pri certa speco de foto.
-- Kio estos, tio estos, mi provos <strong>trafe-maltrafe</strong>. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.
-   - Kio estos, tio estos, mi provos trafe-maltrafe. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.
-- <strong>Vole-ne-vole</strong> li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.
-   - Vole-ne-vole li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.
-- <strong>Pli-malpli</strong> unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...
-   - Pli-malpli unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...</p></div><div lang="th"><p>  อาจพูดว่า nigraj kaj blankaj ก็ได้ แต่ nigraj-blankaj เน้นความแตกต่างกับ koloraj มากกว่า หมายถึงภาพถ่ายชนิดหนึ่ง
-- Kio estos, tio estos, mi provos <strong>trafe-maltrafe</strong>. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.
-   - อะไรจะเกิดก็ต้องเกิด ฉันจะลองดู ถูกบ้างผิดบ้าง = ...ฉันจะลองดู จะถูกหรือผิดก็แล้วแต่โชค
-- <strong>Vole-ne-vole</strong> li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.
-   - จะเต็มใจหรือไม่ก็ตาม เขาต้องยินยอม = ไม่ว่าจะเต็มใจหรือไม่เต็มใจ เขาต้องยินยอม
-- <strong>Pli-malpli</strong> unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...
-   - ประมาณหนึ่งชั่วโมงต่อมา มาร์ตาก็เข้าไปในห้องเล็ก ๆ ของเธอใต้หลังคา = ประมาณหนึ่งชั่วโมงต่อมา...</p></div></div>
+<div class="row p"><div lang="eo"><p>  Kaj ŝtatoj, kaj membroj havas J-finaĵon, ĉar ili estas du apartaj vortoj.</p></div><div lang="th"><p>  ทั้ง ŝtatoj และ membroj มีตัวลงท้าย -J เพราะเป็นคำสองคำแยกกัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La Franca flago estas <strong>blua-blanka-ruĝa</strong>.<ul><li>La Franca flago estas blua-blanka-ruĝa.</li></ul></li></ul></div><div lang="th"><ul><li>La Franca flago estas <strong>blua-blanka-ruĝa</strong>.<ul><li>ธงชาติฝรั่งเศสเป็นสีน้ำเงิน-ขาว-แดง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Oni povus ankaŭ diri blua, blanka kaj ruĝa, sed la kunskriba formo montras, ke temas pri unueca difinita kolorkombino.</p></div><div lang="th"><p>  อาจพูดว่า blua, blanka kaj ruĝa ก็ได้ แต่รูปคำเขียนเชื่อมแสดงว่าเป็นชุดสีที่กำหนดไว้เป็นหนึ่งเดียว</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La fotoj ne estis koloraj, sed <strong>nigraj-blankaj</strong>.<ul><li>La fotoj ne estis koloraj, sed nigraj-blankaj.</li></ul></li></ul></div><div lang="th"><ul><li>La fotoj ne estis koloraj, sed <strong>nigraj-blankaj</strong>.<ul><li>ภาพถ่ายไม่ใช่ภาพสี แต่เป็นภาพขาวดำ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Oni povus ankaŭ diri nigraj kaj blankaj, sed nigraj-blankaj pli emfazas la kontraston al koloraj. Temas pri certa speco de foto.</p></div><div lang="th"><p>  อาจพูดว่า nigraj kaj blankaj ก็ได้ แต่ nigraj-blankaj เน้นความแตกต่างกับ koloraj มากกว่า หมายถึงภาพถ่ายชนิดหนึ่ง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kio estos, tio estos, mi provos <strong>trafe-maltrafe</strong>. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.<ul><li>Kio estos, tio estos, mi provos trafe-maltrafe. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.</li></ul></li></ul></div><div lang="th"><ul><li>Kio estos, tio estos, mi provos <strong>trafe-maltrafe</strong>. = ...mi provos, ĉu trafe, ĉu maltrafe, laŭ ŝanco.<ul><li>อะไรจะเกิดก็ต้องเกิด ฉันจะลองดู ถูกบ้างผิดบ้าง = ...ฉันจะลองดู จะถูกหรือผิดก็แล้วแต่โชค</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Vole-ne-vole</strong> li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.<ul><li>Vole-ne-vole li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Vole-ne-vole</strong> li devis konsenti. = Ĉu vole, ĉu ne-vole, li devis konsenti.<ul><li>จะเต็มใจหรือไม่ก็ตาม เขาต้องยินยอม = ไม่ว่าจะเต็มใจหรือไม่เต็มใจ เขาต้องยินยอม</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Pli-malpli</strong> unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...<ul><li>Pli-malpli unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...</li></ul></li></ul></div><div lang="th"><ul><li><strong>Pli-malpli</strong> unu horon poste Marta eniris en sian ĉambreton en la mansardo. = Proksimume unu horon poste...<ul><li>ประมาณหนึ่งชั่วโมงต่อมา มาร์ตาก็เข้าไปในห้องเล็ก ๆ ของเธอใต้หลังคา = ประมาณหนึ่งชั่วโมงต่อมา...</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Iafoje oni povus same bone diri pli aŭ malpli, sed tio ne havas vere la signifon proksimume.</p></div><div lang="th"><p>  บางครั้งอาจพูดว่า pli aŭ malpli ได้ดีพอ ๆ กัน แต่จริง ๆ แล้วไม่ได้มีความหมายว่า proksimume (ประมาณ)</p></div></div>
 <div class="row h2"><div lang="eo"><h2>Komentaj apozicioj</h2></div><div lang="th"><h2>ส่วนขยายหลังคำนามเชิงอธิบายเพิ่มเติม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje oni uzas apoziciajn frazpartojn, kiuj ne montras la saman aferon, sed kiuj aldonas ian informon pri la afero. Plej ofte temas pri loko, kie la afero troviĝas, aŭ de kie ĝi devenas. Tiaj komentaj apozicioj neniam havas N-finaĵon. Oni povus rigardi tiajn apoziciojn kiel mallongigitajn subfrazojn:</p></div><div lang="th"><p>บางครั้งก็ใช้ส่วนของประโยคแบบส่วนขยายหลังคำนามที่ไม่ได้แสดงสิ่งเดียวกัน แต่เพิ่มข้อมูลบางอย่างเกี่ยวกับสิ่งนั้น ส่วนใหญ่เป็นเรื่องสถานที่ที่สิ่งนั้นอยู่ หรือที่มาของสิ่งนั้น ส่วนขยายหลังคำนามเชิงอธิบายเพิ่มเติมแบบนี้จะไม่มีตัวลงท้าย -N เลย อาจมองส่วนขยายหลังคำนามแบบนี้เป็นอนุประโยคที่ย่อลงก็ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Prelegis interalie profesoro Kiselman, <strong>Svedujo</strong>. = ...Kiselman, kiu venas el Svedujo.<ul><li>Prelegis interalie profesoro Kiselman, Svedujo. = ...Kiselman, kiu venas el Svedujo.</li></ul></li></ul></div><div lang="th"><ul><li>Prelegis interalie profesoro Kiselman, <strong>Svedujo</strong>. = ...Kiselman, kiu venas el Svedujo.<ul><li>ผู้บรรยายมีศาสตราจารย์คิเซลมาน สวีเดน และคนอื่น ๆ = ...คิเซลมาน ผู้มาจากสวีเดน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Oni ankaŭ povas diri: ...Kiselman el Svedujo.
-- Ni vizitis Tokion, <strong>Japanujo</strong>. = ...Tokion, kiu troviĝas en Japanujo.
-   - Ni vizitis Tokion, Japanujo. = ...Tokion, kiu troviĝas en Japanujo.</p></div><div lang="th"><p>  อาจพูดว่า: ...Kiselman el Svedujo.
-- Ni vizitis Tokion, <strong>Japanujo</strong>. = ...Tokion, kiu troviĝas en Japanujo.
-   - เราไปเยือนโตเกียว ญี่ปุ่น = ...โตเกียว ซึ่งอยู่ในญี่ปุ่น</p></div></div>
+<div class="row p"><div lang="eo"><p>  Oni ankaŭ povas diri: ...Kiselman el Svedujo.</p></div><div lang="th"><p>  อาจพูดว่า: ...Kiselman el Svedujo.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni vizitis Tokion, <strong>Japanujo</strong>. = ...Tokion, kiu troviĝas en Japanujo.<ul><li>Ni vizitis Tokion, Japanujo. = ...Tokion, kiu troviĝas en Japanujo.</li></ul></li></ul></div><div lang="th"><ul><li>Ni vizitis Tokion, <strong>Japanujo</strong>. = ...Tokion, kiu troviĝas en Japanujo.<ul><li>เราไปเยือนโตเกียว ญี่ปุ่น = ...โตเกียว ซึ่งอยู่ในญี่ปุ่น</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Aŭ: ...Tokion en Japanujo.</p></div><div lang="th"><p>  หรือ: ...Tokion en Japanujo.</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="20_kvantaj_vortoj.html">← <span lang="eo">20 Kvantaj vortoj</span><span lang="th">20 คำศัพท์บอกปริมาณ</span></a><a rel="next" href="22_verboj.html"><span lang="eo">22 Verboj</span><span lang="th">22 คำกริยา</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

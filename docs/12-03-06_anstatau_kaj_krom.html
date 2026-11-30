@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12.3.6 Anstataŭ kaj krom · 12.3.6 Anstataŭ และ krom – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,85 +65,46 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>12.3.6 Anstataŭ kaj krom</h1></div><div lang="th"><h1>12.3.6 Anstataŭ และ krom</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/anstatau_kaj_krom" target="_blank" rel="noopener">https://lernu.net/gramatiko/anstatau_kaj_krom</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/anstatau_kaj_krom" target="_blank" rel="noopener">https://lernu.net/gramatiko/anstatau_kaj_krom</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="anstatau"></a>Anstataŭ</h2></div><div lang="th"><h2>Anstataŭ</h2></div></div>
+<a id="anstatau"></a><div class="row h2"><div lang="eo"><h2>Anstataŭ</h2></div><div lang="th"><h2>Anstataŭ</h2></div></div>
 <div class="row p"><div lang="eo"><p>La prepozicio anstataŭ montras ion, kies rolon plenumas io alia, aŭ ion, en kies loko estas io alia:</p></div><div lang="th"><p>คำบุพบท anstataŭ ใช้แสดงสิ่งที่ถูกอีกสิ่งหนึ่งทำหน้าที่แทน หรือสิ่งที่ถูกอีกสิ่งหนึ่งมาอยู่แทนที่:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Anstataŭ kafo</strong> li donis al mi teon kun sukero, sed sen kremo.<ul><li>Anstataŭ kafo li donis al mi teon kun sukero, sed sen kremo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Anstataŭ kafo</strong> li donis al mi teon kun sukero, sed sen kremo.<ul><li>เขาให้ชาใส่น้ำตาลฉันแทนที่จะให้กาแฟ แต่ว่าไม่ใส่ครีม</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Li ne donis kafon, sed ja teon. La rolon de kafo (kiel trinkaĵo) plenumis teo.
-- Kiam mortis Jobab, ekreĝis <strong>anstataŭ li</strong> Ĥuŝam el la lando de la Temananoj.
-   - Kiam mortis Jobab, ekreĝis anstataŭ li Ĥuŝam el la lando de la Temananoj.
-- <strong>Anstataŭ matene</strong>, mi nun hejtados la fornon tagmeze.
-   - Anstataŭ matene, mi nun hejtados la fornon tagmeze.</p></div><div lang="th"><p>  เขาไม่ได้ให้กาแฟ แต่ให้ชาแทน บทบาทของกาแฟ (ในฐานะเครื่องดื่ม) ถูกแทนที่ด้วยชา
-- Kiam mortis Jobab, ekreĝis <strong>anstataŭ li</strong> Ĥuŝam el la lando de la Temananoj.
-   - เมื่อโยบับสิ้นพระชนม์แล้วหุชามชาวแผ่นดิน ของคนเทมานขึ้นครอบครองแทน
-- <strong>Anstataŭ matene</strong>, mi nun hejtados la fornon tagmeze.
-   - ตอนนี้ฉันจะอุ่นเตาอบตอนเที่ยงแทนที่จะทำในตอนเช้า</p></div></div>
-<div class="row p"><div lang="eo"><p>  Mi ne plu hejtados matene, sed tagmeze.
-- <strong>Anstataŭ ĉia respondo</strong> la maljunulino nee skuis la kapon.
-   - Anstataŭ ĉia respondo la maljunulino nee skuis la kapon.</p></div><div lang="th"><p>  ฉันจะไม่อุ่นเตาอบในตอนเช้าอีกต่อไป แต่เป็นตอนเที่ยงแทน
-- <strong>Anstataŭ ĉia respondo</strong> la maljunulino nee skuis la kapon.
-   - แทนที่จะตอบ หญิงชรากลับส่ายหัวปฏิเสธ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ŝi ne donis veran respondon, sed kapskuo servis kiel respondo.
-- Ĉu mi ne helpu vin, <strong>anstataŭ tio, ke vi sola faru la tutan laboron</strong>?
-   - Ĉu mi ne helpu vin, anstataŭ tio, ke vi sola faru la tutan laboron?</p></div><div lang="th"><p>  เธอไม่ได้ตอบคำถาม แต่ใช้การส่ายหัวของเธอเป็นคำตอบ
-- Ĉu mi ne helpu vin, <strong>anstataŭ tio, ke vi sola faru la tutan laboron</strong>?
-   - ฉันไม่ต้องช่วยงานคุณหรือ ถ้าอย่างนั้นคุณจะต้องทำงานทั้งหมดเองนะ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Nun la intenco estas, ke vi sola faru la tutan laboron. Ĉu ne anstataŭ tio mi helpu vin?
-- <strong>Anstataŭ ke ĉiu lernas diversajn lingvojn</strong>, ĉiuj ellernadu unu saman lingvon.
-   - Anstataŭ ke ĉiu lernas diversajn lingvojn, ĉiuj ellernadu unu saman lingvon.
-- La aliaj anasoj preferis naĝadi en la kanaloj, <strong>anstataŭ viziti ŝin</strong>.
-   - La aliaj anasoj preferis naĝadi en la kanaloj, anstataŭ viziti ŝin.</p></div><div lang="th"><p>  ตอนนี้ความตั้งใจคือคุณจะต้องทำงานทั้งหมดคงเดียว แทนที่จะเป็นอย่างนั้นให้ฉันช่วยคุณไหม
-- <strong>Anstataŭ ke ĉiu lernas diversajn lingvojn</strong>, ĉiuj ellernadu unu saman lingvon.
-   - แทนที่จะให้ทุกคนเรียนภาษาต่างกัน ทุกคนควรเรียนหนึ่งภาษาที่เหมือนกัน
-- La aliaj anasoj preferis naĝadi en la kanaloj, <strong>anstataŭ viziti ŝin</strong>.
-   - เป็ดตัวอื่น ๆ ชอบว่ายน้ำในคลองแทนที่จะไปเยี่ยมเธอบ้าง</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="krom"></a>Krom</h2></div><div lang="th"><h2>Krom</h2></div></div>
+<div class="row p"><div lang="eo"><p>  Li ne donis kafon, sed ja teon. La rolon de kafo (kiel trinkaĵo) plenumis teo.</p></div><div lang="th"><p>  เขาไม่ได้ให้กาแฟ แต่ให้ชาแทน บทบาทของกาแฟ (ในฐานะเครื่องดื่ม) ถูกแทนที่ด้วยชา</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiam mortis Jobab, ekreĝis <strong>anstataŭ li</strong> Ĥuŝam el la lando de la Temananoj.<ul><li>Kiam mortis Jobab, ekreĝis anstataŭ li Ĥuŝam el la lando de la Temananoj.</li></ul></li></ul></div><div lang="th"><ul><li>Kiam mortis Jobab, ekreĝis <strong>anstataŭ li</strong> Ĥuŝam el la lando de la Temananoj.<ul><li>เมื่อโยบับสิ้นพระชนม์แล้วหุชามชาวแผ่นดิน ของคนเทมานขึ้นครอบครองแทน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Anstataŭ matene</strong>, mi nun hejtados la fornon tagmeze.<ul><li>Anstataŭ matene, mi nun hejtados la fornon tagmeze.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Anstataŭ matene</strong>, mi nun hejtados la fornon tagmeze.<ul><li>ตอนนี้ฉันจะอุ่นเตาอบตอนเที่ยงแทนที่จะทำในตอนเช้า</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Mi ne plu hejtados matene, sed tagmeze.</p></div><div lang="th"><p>  ฉันจะไม่อุ่นเตาอบในตอนเช้าอีกต่อไป แต่เป็นตอนเที่ยงแทน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Anstataŭ ĉia respondo</strong> la maljunulino nee skuis la kapon.<ul><li>Anstataŭ ĉia respondo la maljunulino nee skuis la kapon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Anstataŭ ĉia respondo</strong> la maljunulino nee skuis la kapon.<ul><li>แทนที่จะตอบ หญิงชรากลับส่ายหัวปฏิเสธ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ŝi ne donis veran respondon, sed kapskuo servis kiel respondo.</p></div><div lang="th"><p>  เธอไม่ได้ตอบคำถาม แต่ใช้การส่ายหัวของเธอเป็นคำตอบ</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉu mi ne helpu vin, <strong>anstataŭ tio, ke vi sola faru la tutan laboron</strong>?<ul><li>Ĉu mi ne helpu vin, anstataŭ tio, ke vi sola faru la tutan laboron?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu mi ne helpu vin, <strong>anstataŭ tio, ke vi sola faru la tutan laboron</strong>?<ul><li>ฉันไม่ต้องช่วยงานคุณหรือ ถ้าอย่างนั้นคุณจะต้องทำงานทั้งหมดเองนะ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Nun la intenco estas, ke vi sola faru la tutan laboron. Ĉu ne anstataŭ tio mi helpu vin?</p></div><div lang="th"><p>  ตอนนี้ความตั้งใจคือคุณจะต้องทำงานทั้งหมดคงเดียว แทนที่จะเป็นอย่างนั้นให้ฉันช่วยคุณไหม</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Anstataŭ ke ĉiu lernas diversajn lingvojn</strong>, ĉiuj ellernadu unu saman lingvon.<ul><li>Anstataŭ ke ĉiu lernas diversajn lingvojn, ĉiuj ellernadu unu saman lingvon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Anstataŭ ke ĉiu lernas diversajn lingvojn</strong>, ĉiuj ellernadu unu saman lingvon.<ul><li>แทนที่จะให้ทุกคนเรียนภาษาต่างกัน ทุกคนควรเรียนหนึ่งภาษาที่เหมือนกัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La aliaj anasoj preferis naĝadi en la kanaloj, <strong>anstataŭ viziti ŝin</strong>.<ul><li>La aliaj anasoj preferis naĝadi en la kanaloj, anstataŭ viziti ŝin.</li></ul></li></ul></div><div lang="th"><ul><li>La aliaj anasoj preferis naĝadi en la kanaloj, <strong>anstataŭ viziti ŝin</strong>.<ul><li>เป็ดตัวอื่น ๆ ชอบว่ายน้ำในคลองแทนที่จะไปเยี่ยมเธอบ้าง</li></ul></li></ul></div></div>
+<a id="krom"></a><div class="row h2"><div lang="eo"><h2>Krom</h2></div><div lang="th"><h2>Krom</h2></div></div>
 <div class="row p"><div lang="eo"><p>La prepozicio krom montras aferon, kiun oni konsideras aparte. Tiu baza signifo donas praktike du signifojn: <strong>escepta</strong> krom kaj <strong>aldona</strong> krom.</p></div><div lang="th"><p>คำบุพบท krom แสดงถึงสิ่งที่แยกออกมาที่พิจารณาเป็นพิเศษ โดยความหมายพื้นฐานนี้แยกออกมาได้สองความหมาย: krom <strong>ยกเว้น</strong> และ krom <strong>เพิ่มเติม</strong></p></div></div>
 <div class="row h3"><div lang="eo"><h3>Escepta krom</h3></div><div lang="th"><h3>Krom ยกเว้น</h3></div></div>
 <div class="row p"><div lang="eo"><p>Escepta krom montras ion, por kio la cetero de la frazo ne validas. Se la frazo estas pozitiva, la senco de escepta krom estas negativa. Tia pozitiva frazo normale enhavas ĉiu(j), ĉio aŭ tuta:</p></div><div lang="th"><p>Krom ในความหมายยกเว้นสิ่งที่ไม่เข้าเงื่อนไขของส่วนที่เหลือในประโยก หากประโยคเป็นเชิงบวก ความหมายของ krom ยกเว้นจะเป็นเชิงลบ ประโยคเชิงบวกดังกล่าวโดยปกติจะมีคำว่า ĉiu(j), ĉio หรือ tuta:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tie estis ĉiuj miaj fratoj <strong>krom Petro</strong>.<ul><li>Tie estis ĉiuj miaj fratoj krom Petro.</li></ul></li></ul></div><div lang="th"><ul><li>Tie estis ĉiuj miaj fratoj <strong>krom Petro</strong>.<ul><li>พี่ชายของฉันทุกคนอยู่ที่นั่น ยกเว้นปีเตอร์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Petro <strong>ne</strong> estis tie.
-- Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, <strong>krom la frunto</strong>.
-   - Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, krom la frunto.</p></div><div lang="th"><p>  ปีเตอร์<strong>ไม่ได้</strong>อยู่ที่นั้น
-- Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, <strong>krom la frunto</strong>.
-   - ทุกอย่างเกี่ยวกับเธอยังเด็กและอย่างน้อยก็ดูสงบสุข ยกเว้นหน้าผากของเธอ</p></div></div>
-<div class="row p"><div lang="eo"><p>  La frunto <strong>ne</strong> estis tia.
-- La tuta teksto estas korekta, <strong>krom unu frazo</strong>.
-   - La tuta teksto estas korekta, krom unu frazo.</p></div><div lang="th"><p>  หน้าผาก<strong>ไม่ได้</strong>ดูสงบสุข
-- La tuta teksto estas korekta, <strong>krom unu frazo</strong>.
-   - ข้อความทั้งหมดถูกต้อง ยกเว้นหนึ่งประโยค</p></div></div>
+<div class="row p"><div lang="eo"><p>  Petro <strong>ne</strong> estis tie.</p></div><div lang="th"><p>  ปีเตอร์<strong>ไม่ได้</strong>อยู่ที่นั้น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, <strong>krom la frunto</strong>.<ul><li>Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, krom la frunto.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉio en ŝi estis juna kaj almenaŭ ŝajne serena, <strong>krom la frunto</strong>.<ul><li>ทุกอย่างเกี่ยวกับเธอยังเด็กและอย่างน้อยก็ดูสงบสุข ยกเว้นหน้าผากของเธอ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La frunto <strong>ne</strong> estis tia.</p></div><div lang="th"><p>  หน้าผาก<strong>ไม่ได้</strong>ดูสงบสุข</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La tuta teksto estas korekta, <strong>krom unu frazo</strong>.<ul><li>La tuta teksto estas korekta, krom unu frazo.</li></ul></li></ul></div><div lang="th"><ul><li>La tuta teksto estas korekta, <strong>krom unu frazo</strong>.<ul><li>ข้อความทั้งหมดถูกต้อง ยกเว้นหนึ่งประโยค</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Unu frazo <strong>ne</strong> estas korekta.</p></div><div lang="th"><p>  มีหนึ่งประโยคที่<strong>ไม่</strong>ถูกต้อง</p></div></div>
 <div class="row p"><div lang="eo"><p>Se la frazo estas negativa (kun ne, NENI-vorto aŭ sen), la senco de escepta krom estas pozitiva:</p></div><div lang="th"><p>หากประโยคเป็นเชิงลบ (ที่มี ne, กลุ่มคำตาราง NENI- หรือ sen) ความหมายของ krom จะเป็นในเชิงบวก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>En la salono estis neniu <strong>krom li kaj lia fianĉino</strong>.<ul><li>En la salono estis neniu krom li kaj lia fianĉino.</li></ul></li></ul></div><div lang="th"><ul><li>En la salono estis neniu <strong>krom li kaj lia fianĉino</strong>.<ul><li>ไม่มีใครในห้องนั่งเล่นเลย นอกจากเขาและคู่หมั่นของเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Li kaj lia fianĉino <strong>ja</strong> estis tie.
-- Ne ekzistas Dio <strong>krom Mi</strong>.
-   - Ne ekzistas Dio krom Mi.</p></div><div lang="th"><p>  เขาและคู่หมั่นอยู่ที่นั้น<strong>จริง ๆ</strong>
-- Ne ekzistas Dio <strong>krom Mi</strong>.
-   - ไม่มีพระเจ้าอื่นใดนอกจากฉัน</p></div></div>
-<div class="row p"><div lang="eo"><p>  Mi estas la sola Dio, kiu ekzistas.
-- En la lastaj monatoj mi, <strong>krom miaj profesiaj bezonoj</strong>, preskaŭ neniam eliras el la domo.
-   - En la lastaj monatoj mi, krom miaj profesiaj bezonoj, preskaŭ neniam eliras el la domo.</p></div><div lang="th"><p>  ฉันคือพระเจ้าองค์เดียวที่มีอยู่
-- En la lastaj monatoj mi, <strong>krom miaj profesiaj bezonoj</strong>, preskaŭ neniam eliras el la domo.
-   - ในช่วงไม่กี่เดือนที่ผ่านมา นอกจากความจำเป็นด้านอาชีพของฉันแล้ว ฉันแทบไม่เคยออกจากบ้านเลย</p></div></div>
-<div class="row p"><div lang="eo"><p>  Okaze de profesiaj bezonoj mi <strong>ja</strong> eliras. (Oni povas por klareco diri krom <strong>pro</strong> miaj profesiaj bezonoj, sed vidu ĉi-poste pri <a href="#aliaj-rolmontriloj">anstataŭ kaj krom + aliaj rolmontriloj</a>.)
-- Marta kuŝis sur la malmola litaĵo sen ia alia sento <strong>krom morta laciĝo</strong>.
-   - Marta kuŝis sur la malmola litaĵo sen ia alia sento krom morta laciĝo.</p></div><div lang="th"><p>  ในกรณีของความจำเป็นด้านอาชีพ ฉันจำเป็น<strong>ต้อง</strong>ออกไปข้างนอก (หรือพูดว่า krom <strong>pro</strong> miaj profesiaj bezonoj เพื่อความชัดเจนมากยิ่งขึ้น สามารถศึกษาเกี่ยวกับ <a href="#aliaj-rolmontriloj">anstataŭ และ krom + ตัวบอกบทบาทอื่น ๆ</a> ได้ที่นี่)
-- Marta kuŝis sur la malmola litaĵo sen ia alia sento <strong>krom morta laciĝo</strong>.
-   - มาร์ทานอนบนเตียงแข็งโดยไม่มีความรู้สึกอื่นใดนอกจากความเหนื่อยล้าเจียนตาย</p></div></div>
-<div class="row p"><div lang="eo"><p>  Mortan laciĝon ŝi <strong>ja</strong> sentis.
-- Mi nenion pli postulus, <strong>krom ke oni montru al mi sindonecon kaj estimon</strong>.
-   - Mi nenion pli postulus, krom ke oni montru al mi sindonecon kaj estimon.
-- Ne ekzistas alia bono por la homo, <strong>krom manĝi kaj trinki</strong>.
-   - Ne ekzistas alia bono por la homo, krom manĝi kaj trinki.</p></div><div lang="th"><p>  เธอเหนื่อยเจียนตาย<strong>จริง ๆ</strong>
-- Mi nenion pli postulus, <strong>krom ke oni montru al mi sindonecon kaj estimon</strong>.
-   - ฉันไม่เรียกร้องอะไรไปมากกว่านี้แล้ว นอกจากขอให้มีคนแสดงความทุ่มเทและความเคารพให้ฉัน
-- Ne ekzistas alia bono por la homo, <strong>krom manĝi kaj trinki</strong>.
-   - สำหรับมนุษย์นั้นไม่มีอะไรดีไปกว่ากิน และดื่ม</p></div></div>
+<div class="row p"><div lang="eo"><p>  Li kaj lia fianĉino <strong>ja</strong> estis tie.</p></div><div lang="th"><p>  เขาและคู่หมั่นอยู่ที่นั้น<strong>จริง ๆ</strong></p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ne ekzistas Dio <strong>krom Mi</strong>.<ul><li>Ne ekzistas Dio krom Mi.</li></ul></li></ul></div><div lang="th"><ul><li>Ne ekzistas Dio <strong>krom Mi</strong>.<ul><li>ไม่มีพระเจ้าอื่นใดนอกจากฉัน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Mi estas la sola Dio, kiu ekzistas.</p></div><div lang="th"><p>  ฉันคือพระเจ้าองค์เดียวที่มีอยู่</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>En la lastaj monatoj mi, <strong>krom miaj profesiaj bezonoj</strong>, preskaŭ neniam eliras el la domo.<ul><li>En la lastaj monatoj mi, krom miaj profesiaj bezonoj, preskaŭ neniam eliras el la domo.</li></ul></li></ul></div><div lang="th"><ul><li>En la lastaj monatoj mi, <strong>krom miaj profesiaj bezonoj</strong>, preskaŭ neniam eliras el la domo.<ul><li>ในช่วงไม่กี่เดือนที่ผ่านมา นอกจากความจำเป็นด้านอาชีพของฉันแล้ว ฉันแทบไม่เคยออกจากบ้านเลย</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Okaze de profesiaj bezonoj mi <strong>ja</strong> eliras. (Oni povas por klareco diri krom <strong>pro</strong> miaj profesiaj bezonoj, sed vidu ĉi-poste pri <a href="#aliaj-rolmontriloj">anstataŭ kaj krom + aliaj rolmontriloj</a>.)</p></div><div lang="th"><p>  ในกรณีของความจำเป็นด้านอาชีพ ฉันจำเป็น<strong>ต้อง</strong>ออกไปข้างนอก (หรือพูดว่า krom <strong>pro</strong> miaj profesiaj bezonoj เพื่อความชัดเจนมากยิ่งขึ้น สามารถศึกษาเกี่ยวกับ <a href="#aliaj-rolmontriloj">anstataŭ และ krom + ตัวบอกบทบาทอื่น ๆ</a> ได้ที่นี่)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Marta kuŝis sur la malmola litaĵo sen ia alia sento <strong>krom morta laciĝo</strong>.<ul><li>Marta kuŝis sur la malmola litaĵo sen ia alia sento krom morta laciĝo.</li></ul></li></ul></div><div lang="th"><ul><li>Marta kuŝis sur la malmola litaĵo sen ia alia sento <strong>krom morta laciĝo</strong>.<ul><li>มาร์ทานอนบนเตียงแข็งโดยไม่มีความรู้สึกอื่นใดนอกจากความเหนื่อยล้าเจียนตาย</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Mortan laciĝon ŝi <strong>ja</strong> sentis.</p></div><div lang="th"><p>  เธอเหนื่อยเจียนตาย<strong>จริง ๆ</strong></p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi nenion pli postulus, <strong>krom ke oni montru al mi sindonecon kaj estimon</strong>.<ul><li>Mi nenion pli postulus, krom ke oni montru al mi sindonecon kaj estimon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi nenion pli postulus, <strong>krom ke oni montru al mi sindonecon kaj estimon</strong>.<ul><li>ฉันไม่เรียกร้องอะไรไปมากกว่านี้แล้ว นอกจากขอให้มีคนแสดงความทุ่มเทและความเคารพให้ฉัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ne ekzistas alia bono por la homo, <strong>krom manĝi kaj trinki</strong>.<ul><li>Ne ekzistas alia bono por la homo, krom manĝi kaj trinki.</li></ul></li></ul></div><div lang="th"><ul><li>Ne ekzistas alia bono por la homo, <strong>krom manĝi kaj trinki</strong>.<ul><li>สำหรับมนุษย์นั้นไม่มีอะไรดีไปกว่ากิน และดื่ม</li></ul></li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Aldona krom</h3></div><div lang="th"><h3>Krom เพิ่มเติม</h3></div></div>
 <div class="row p"><div lang="eo"><p>Aldona krom montras ion, kio ja validas. Al tio oni (poste) aldonas ion alian, kio ankaŭ validas. Normale ankaŭ (eventuale ankoraŭ aŭ eĉ) ĉeestas en la frazo por fortigi la aldonan sencon:</p></div><div lang="th"><p>Krom เพิ่มเติม แสดงถึงสิ่งที่มีอยู่แล้ว จากนั้นก็มีการเพิ่มอีกสิ่งหนึ่งเข้าไป โดยปกติในประโยคจะมีคำ ankaŭ (หรือ ankoraŭ หรือ eĉ) เพื่อเน้นความหมายของการเพิ่มเติมเข้ามา:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Krom Petro</strong> tie estis ankaŭ ĉiuj aliaj miaj fratoj. =
@@ -142,36 +116,21 @@ Aldone al Petro ankaŭ ili estis tie.<ul><li>นอกจากปีเตอ�
 <div class="row item"><div lang="eo"><ul><li><strong>Krom tio, ke li venis malfrue</strong>, li eĉ kondutis tre malbone.<ul><li>Krom tio, ke li venis malfrue, li eĉ kondutis tre malbone.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Krom tio, ke li venis malfrue</strong>, li eĉ kondutis tre malbone.<ul><li>นอกจากที่ว่าเขามาสายแล้ว เขายังประพฤติตัวแย่มากอีกด้วย</li></ul></li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Risko de miskompreno</h3></div><div lang="th"><h3>ความเสี่ยงต่อการเข้าใจผิด</h3></div></div>
 <div class="row p"><div lang="eo"><p>Normale la kunteksto klare montras, ĉu temas pri escepta aŭ aldona krom. Se ĉeestas ankaŭ, ankoraŭ aŭ eĉ, tiam krom estas <strong>nepre aldona</strong>. Se mankas tia vorto, kaj la frazo estas negativa, krom estas <strong>nepre escepta</strong>. Por absoluta klareco oni povas por la escepta signifo uzi anstataŭe kun escepto de, escepte de, escept(int)e + N-finaĵon, aŭ ekskluzive de. Por aldona signifo oni povas uzi aldone al, inkluzive de.</p></div><div lang="th"><p>โดยปกติบริบทจะแสดงอย่างชัดเจนว่าเป็น krom มีความหมายในทางยกเว้นหรือเพิ่มเติม หากมี ankaŭ, ankoraŭ หรือ eĉ แสดงว่า krom เป็นแบบ<strong>เพิ่มเติม</strong> หากไม่มีคำดังและประโยคเป็นเชิงลบ krom จะเป็นแบบ<strong>ยกเว้น</strong> เพื่อความชัดเจนมากยิ่งขึ้นเราสามารถใช้วลี kun escepto de, escepte de, escept(int)e + ตัวลงท้าย N หรือ ekskluzive de ในประโยคแทนได้ หากต้องการความหมายเพิ่มเติม สามารถใช้ aldone al, inkluzive de ได้เช่นเดียวกัน</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="aliaj-rolmontriloj"></a>Anstataŭ kaj krom + aliaj rolmontriloj</h3></div><div lang="th"><h3>Anstataŭ และ krom + ตัวบอกบทบาทอื่น ๆ</h3></div></div>
+<a id="aliaj-rolmontriloj"></a><div class="row h3"><div lang="eo"><h3>Anstataŭ kaj krom + aliaj rolmontriloj</h3></div><div lang="th"><h3>Anstataŭ และ krom + ตัวบอกบทบาทอื่น ๆ</h3></div></div>
 <div class="row p"><div lang="eo"><p>Anstataŭ kaj krom estas iom apartaj prepozicioj, ĉar ili fakte tute ne montras frazrolon! Ili nur montras, ke io alia plenumas la rolon de la afero, aŭ ke la afero estas konsiderata aparte. Kutime la kunteksto montras, ĉu la transprenita rolo estas tiu de subjekto, objekto aŭ ia adjekto. Je bezono oni povas tamen aldoni alian rolmontrilon (prepozicion aŭ N-finaĵon), kiu montras la efektivan frazrolon:</p></div><div lang="th"><p>Anstataŭ และ krom เป็นคำบุพบทที่แยกจากกัน เนื่องจากไม่ได้แสดงบทบาทของประโยค โดยเพียงแสดงว่ามีอย่างอื่นที่เติมเต็ม หรือสิ่งนั้นถูกแยกออกจากกัน โดยปกติบริบทจะแสดงให้เห็นว่าบทบาทนั้นเป็นของประธาน กรรม หรือส่วนขยายภาคแสดง หากจำเป็นสามารถเพิ่มตัวบอกบทบาทได้ (คำบุพบทหรือตัวลงท้าย N) ซึ่งจะแสดงบทบาทของประโยคให้เห็นได้ชัดเจนยิ่งขึ้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li faris tion pro ŝi <strong>anstataŭ pro mi</strong>.<ul><li>Li faris tion pro ŝi anstataŭ pro mi.</li></ul></li></ul></div><div lang="th"><ul><li>Li faris tion pro ŝi <strong>anstataŭ pro mi</strong>.<ul><li>เขาทำเพื่อเธอแทนฉัน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Se oni dirus anstataŭ mi, ŝajnus, ke li anstataŭas min kiel aganton, ke li faris tion anstataŭ tio, ke mi farus tion. Pro montras, ke mi ludas rolon de "kaŭzo", kaj ke ŝi anstataŭas min en tiu rolo.
-- Petro batis Paŭlon <strong>anstataŭ Vilhelmon</strong>.
-   - Petro batis Paŭlon anstataŭ Vilhelmon.</p></div><div lang="th"><p>  หากพูดว่า anstataŭ mi จะให้ความหมายว่าเขาจะเข้ามาแทนที่ฉันในฐานะผู้กระทำ โดยที่เขาเป็นผู้ที่มาทำแทนฉัน Pro แสดงให้เห็นว่า mi มีบทบาทว่าเป็น "สาเหตุ" และเธอได้เข้ามาแทนที่ฉันในบทบาทนั้น
-- Petro batis Paŭlon <strong>anstataŭ Vilhelmon</strong>.
-   - ปีเตอร์ตีพอลแทนวิลเลียม</p></div></div>
-<div class="row p"><div lang="eo"><p>  Petro batis ne Vilhelmon, sed Paŭlon. Komparu kun: Petro batis Paŭlon <strong>anstataŭ Vilhelmo</strong>. = Ne Vilhelmo, sed Petro batis Paŭlon.
-- Ili veturis al Londono <strong>anstataŭ al Bath</strong>.
-   - Ili veturis al Londono anstataŭ al Bath.
-- Kiu alportas oferojn al dioj, <strong>krom al la Eternulo sole</strong>, tiu estu ekstermita.
-   - Kiu alportas oferojn al dioj, krom al la Eternulo sole, tiu estu ekstermita.</p></div><div lang="th"><p>  ปีเตอร์ไม่ได้ตีวิลเลียมแต่เป็นพอล เปรียบเทียบกับ: Petro batis Paŭlon <strong>anstataŭ Vilhelmo</strong>. = ไม่ใช่วิลเลียม แต่เป็นปีเตอร์ที่ตีพอล
-- Ili veturis al Londono <strong>anstataŭ al Bath</strong>.
-   - พวกเขาเดินทางไปลอนดอนแทนที่จะไปเมืองบาธ
-- Kiu alportas oferojn al dioj, <strong>krom al la Eternulo sole</strong>, tiu estu ekstermita.
-   - ผู้ใดถวายบูชาแด่พระต่าง ๆ เว้นแต่พระเจ้าองค์เดียว ผู้นั้นต้องถูกปรับโทษถึงตายทีเดียว</p></div></div>
-<div class="row p"><div lang="eo"><p>  Sen al ŝajnus, ke nur la Eternulo povas alporti oferojn al dioj sen esti ekstermita. Al necesas por komprenigi, ke la Eternulo estas la ricevanto de la oferoj.
-- Neniu rajtas uzi la novan aŭton, <strong>krom en la okazo</strong>, se mi tion diros.
-   - Neniu rajtas uzi la novan aŭton, krom en la okazo, se mi tion diros.</p></div><div lang="th"><p>  หากไม่มี al ดูเหมือนว่ามีเพียงพระเจ้าเท่านั้นที่สามารถถวายเครื่องบูชาแด่พระเจ้าโดยไม่ถูกปรับโทษ ดั้งนั้น al จึงจำเป็นเพื่อให้ชัดเจนว่าพระเจ้าทรงเป็นผู้รับเครื่องบูชา
-- Neniu rajtas uzi la novan aŭton, <strong>krom en la okazo</strong>, se mi tion diros.
-   - ห้ามไม่ให้ใครใช้รถคันใหม่เว้นแต่ฉันจะพูดเช่นนั้น(อนุญาต)</p></div></div>
-<div class="row p"><div lang="eo"><p>  En montras, ke okazo estas tempa adjekto.
-- <strong>Krom Vilhelmon</strong> Petro batis ankaŭ Paŭlon.
-   - Krom Vilhelmon Petro batis ankaŭ Paŭlon.</p></div><div lang="th"><p>  En แสดงให้เห็นว่า okazo เป็นส่วนขยายภาคแสดงเกี่ยวกับเวลา
-- <strong>Krom Vilhelmon</strong> Petro batis ankaŭ Paŭlon.
-   - นอกจากวิลเลียมแล้วปีเตอร์ตีพอลอีกด้วย</p></div></div>
+<div class="row p"><div lang="eo"><p>  Se oni dirus anstataŭ mi, ŝajnus, ke li anstataŭas min kiel aganton, ke li faris tion anstataŭ tio, ke mi farus tion. Pro montras, ke mi ludas rolon de "kaŭzo", kaj ke ŝi anstataŭas min en tiu rolo.</p></div><div lang="th"><p>  หากพูดว่า anstataŭ mi จะให้ความหมายว่าเขาจะเข้ามาแทนที่ฉันในฐานะผู้กระทำ โดยที่เขาเป็นผู้ที่มาทำแทนฉัน Pro แสดงให้เห็นว่า mi มีบทบาทว่าเป็น "สาเหตุ" และเธอได้เข้ามาแทนที่ฉันในบทบาทนั้น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Petro batis Paŭlon <strong>anstataŭ Vilhelmon</strong>.<ul><li>Petro batis Paŭlon anstataŭ Vilhelmon.</li></ul></li></ul></div><div lang="th"><ul><li>Petro batis Paŭlon <strong>anstataŭ Vilhelmon</strong>.<ul><li>ปีเตอร์ตีพอลแทนวิลเลียม</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Petro batis ne Vilhelmon, sed Paŭlon. Komparu kun: Petro batis Paŭlon <strong>anstataŭ Vilhelmo</strong>. = Ne Vilhelmo, sed Petro batis Paŭlon.</p></div><div lang="th"><p>  ปีเตอร์ไม่ได้ตีวิลเลียมแต่เป็นพอล เปรียบเทียบกับ: Petro batis Paŭlon <strong>anstataŭ Vilhelmo</strong>. = ไม่ใช่วิลเลียม แต่เป็นปีเตอร์ที่ตีพอล</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili veturis al Londono <strong>anstataŭ al Bath</strong>.<ul><li>Ili veturis al Londono anstataŭ al Bath.</li></ul></li></ul></div><div lang="th"><ul><li>Ili veturis al Londono <strong>anstataŭ al Bath</strong>.<ul><li>พวกเขาเดินทางไปลอนดอนแทนที่จะไปเมืองบาธ</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiu alportas oferojn al dioj, <strong>krom al la Eternulo sole</strong>, tiu estu ekstermita.<ul><li>Kiu alportas oferojn al dioj, krom al la Eternulo sole, tiu estu ekstermita.</li></ul></li></ul></div><div lang="th"><ul><li>Kiu alportas oferojn al dioj, <strong>krom al la Eternulo sole</strong>, tiu estu ekstermita.<ul><li>ผู้ใดถวายบูชาแด่พระต่าง ๆ เว้นแต่พระเจ้าองค์เดียว ผู้นั้นต้องถูกปรับโทษถึงตายทีเดียว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Sen al ŝajnus, ke nur la Eternulo povas alporti oferojn al dioj sen esti ekstermita. Al necesas por komprenigi, ke la Eternulo estas la ricevanto de la oferoj.</p></div><div lang="th"><p>  หากไม่มี al ดูเหมือนว่ามีเพียงพระเจ้าเท่านั้นที่สามารถถวายเครื่องบูชาแด่พระเจ้าโดยไม่ถูกปรับโทษ ดั้งนั้น al จึงจำเป็นเพื่อให้ชัดเจนว่าพระเจ้าทรงเป็นผู้รับเครื่องบูชา</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Neniu rajtas uzi la novan aŭton, <strong>krom en la okazo</strong>, se mi tion diros.<ul><li>Neniu rajtas uzi la novan aŭton, krom en la okazo, se mi tion diros.</li></ul></li></ul></div><div lang="th"><ul><li>Neniu rajtas uzi la novan aŭton, <strong>krom en la okazo</strong>, se mi tion diros.<ul><li>ห้ามไม่ให้ใครใช้รถคันใหม่เว้นแต่ฉันจะพูดเช่นนั้น(อนุญาต)</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  En montras, ke okazo estas tempa adjekto.</p></div><div lang="th"><p>  En แสดงให้เห็นว่า okazo เป็นส่วนขยายภาคแสดงเกี่ยวกับเวลา</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Krom Vilhelmon</strong> Petro batis ankaŭ Paŭlon.<ul><li>Krom Vilhelmon Petro batis ankaŭ Paŭlon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Krom Vilhelmon</strong> Petro batis ankaŭ Paŭlon.<ul><li>นอกจากวิลเลียมแล้วปีเตอร์ตีพอลอีกด้วย</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  N-finaĵo post krom estas fakte ĉiam superflua, kvankam ne erara en ĉi tiaj frazoj. Konfuzo ne povas estiĝi. Ĉi tie la loko de ankaŭ malebligas miskomprenon. Komparu: <strong>Krom Vilhelmo</strong> ankaŭ Petro batis Paŭlon. = Krom ke Vilhelmo batis Paŭlon, ankaŭ Petro faris tion.</p></div><div lang="th"><p>  ตัวลงท้าย N หลังจาก krom เป็นสิ่งที่ชวนสับสน ถึงแม้ว่าจะไม่ผิดไวยากรณ์ก็ตาม หากต้องการไม่ให้เกิดความสับสน ให้ใช้ ankaŭ เพื่อให้เกิดความเข้าใจได้ง่ายขึ้น เปรียบเทียบ: <strong>Krom Vilhelmo</strong> ankaŭ Petro batis Paŭlon. = นอกจากที่วิลเลียมตีพอลแล้ว ปีเตอร์ก็ทำเช่นนั้นด้วย(ปีเตอร์ก็ตีพอลด้วย)</p></div></div>
 <div class="row p"><div lang="eo"><p>Oni povas klarigi tion ĉi ankaŭ per subkomprenata infinitivo: ...anstataŭ fari tion pro mi. ...anstataŭ peti de vi... ...anstataŭ bati Vilhelmon. ...anstataŭ veturi al Bath. Krom bati Vilhelmon...</p></div><div lang="th"><p>นอกจากนี้ยังสามารถใช้รูปแบบที่มีกริยาสภาวมาลาแทนได้: ...anstataŭ fari tion pro mi. ...anstataŭ peti de vi... ...anstataŭ bati Vilhelmon. ...anstataŭ veturi al Bath. Krom bati Vilhelmon...</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="memstara-anstatau-krom"></a>Memstara uzo</h2></div><div lang="th"><h2>การใช้แบบอิสระ</h2></div></div>
+<a id="memstara-anstatau-krom"></a><div class="row h2"><div lang="eo"><h2>Memstara uzo</h2></div><div lang="th"><h2>การใช้แบบอิสระ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Se oni volas uzi anstataŭ aŭ krom memstare, sen mencio de tio, pri kies rolo temas, tiam oni devas aldoni la adverban finaĵon: anstataŭe = "anstataŭ tio"; krome = "krom tio":</p></div><div lang="th"><p>หากคุณต้องการใช้ anstataŭ หรือ krom แบบด้วยตัวเองหรือแบบอิสระ โดยไม่ระบุบทบาท ทำได้โดยการใส่ตัวลงท้ายกริยาวิเศษณ์เข้าไป: anstataŭe = "แทนที่จะ"; krome = "นอกจากนี้":</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li ne donis al mi kafon. <strong>Anstataŭe</strong> li donis teon. = Anstataŭ kafo...<ul><li>Li ne donis al mi kafon. Anstataŭe li donis teon. = Anstataŭ kafo...</li></ul></li></ul></div><div lang="th"><ul><li>Li ne donis al mi kafon. <strong>Anstataŭe</strong> li donis teon. = Anstataŭ kafo...<ul><li>เขาไม่ให้กาแฟฉัน (แต่)เขาให้ชาแทน = แทนกาแฟ...</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Krome</strong> vi devas pagi por matenmanĝo. = Krom tio, kion vi jam pagis...<ul><li>Krome vi devas pagi por matenmanĝo. = Krom tio, kion vi jam pagis...</li></ul></li></ul></div><div lang="th"><ul><li><strong>Krome</strong> vi devas pagi por matenmanĝo. = Krom tio, kion vi jam pagis...<ul><li>นอกจากนี้คุณยังต้องจ่ายค่าอาหารเช้าด้วย = นอกเหนือจากสิ่งที่คุณได้จ่ายเงินไปแล้ว...</li></ul></li></ul></div></div>
@@ -179,7 +138,8 @@ Aldone al Petro ankaŭ ili estis tie.<ul><li>นอกจากปีเตอ�
 <div class="row p"><div lang="eo"><p>Krome kaj kroma havas ĉiam aldonan signifon, neniam esceptan.</p></div><div lang="th"><p>Krome และ kroma มีความหมายเพิ่มเติมเสมอ ไม่มีข้อยกเว้น</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="12-03-05_da.html">← <span lang="eo">12.3.5 Da</span><span lang="th">12.3.5 Da</span></a><a rel="next" href="12-03-07_po.html"><span lang="eo">12.3.7 Po</span><span lang="th">12.3.7 Po</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

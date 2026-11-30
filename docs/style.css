@@ -52,6 +52,17 @@ main { margin-left: 270px; padding: 0 32px 48px; }
 .row.h3 > div { padding-top: 28px; }
 .row.h4 > div { padding-top: 20px; }
 
+/* ปุ่มเลือกภาษา */
+#langs { display: flex; margin-left: auto; }
+#langs button { font: 14px/1.6 var(--th); color: inherit; background: none; border: 1px solid var(--line);
+  padding: 3px 12px; margin-left: -1px; cursor: pointer; white-space: nowrap; }
+#langs button:first-child { border-radius: 6px 0 0 6px; }
+#langs button:last-child { border-radius: 0 6px 6px 0; }
+#langs button:hover { background: var(--soft); }
+#langs button[aria-pressed=true] { background: var(--acc); border-color: var(--acc); color: var(--bg); }
+#langs button:focus-visible { position: relative; z-index: 1; }
+[hidden] { display: none !important; }
+
 /* เนื้อหา */
 h1, h2, h3, h4 { line-height: 1.4; }
 h1 { font-size: 1.85rem; }
@@ -94,6 +105,22 @@ footer { margin-top: 32px; color: var(--mute); font: 14px/1.7 var(--th); }
   .row > div, .row.item > div { padding: 2px 0; }
   .row > div + div, .row.item > div + div, .row:is(.h1, .h2, .h3, .h4) > div + div {
     padding: 2px 0 2px 12px; border-left: 3px solid var(--line); }
+}
+/* ดูทีละภาษา (อยู่ท้ายไฟล์เพื่อให้มีผลทุกขนาดจอ) */
+[data-lang=eo] :is(main, #toc, #menu) [lang=th],
+[data-lang=th] :is(main, #toc, #menu) [lang=eo],
+[data-lang=both] #menu [lang=eo] { display: none; }
+:is([data-lang=eo], [data-lang=th]) .cols { display: none; }
+:is([data-lang=eo], [data-lang=th]) .row { grid-template-columns: minmax(0, 1fr); border-bottom: 0; }
+:is([data-lang=eo], [data-lang=th]) .row > div[lang] { padding-inline: 0; border-left: 0; }
+:is([data-lang=eo], [data-lang=th]) :is(.row, .pager, footer) { max-width: 800px; }
+:is([data-lang=eo], [data-lang=th]) .row:hover { background: none; }
+:is([data-lang=eo], [data-lang=th]) { scroll-padding-top: calc(var(--top) + 12px); }
+[data-lang=th] #toc span[lang=th] { color: inherit; font-size: 14px; }
+@media (max-width: 640px) {
+  .top { gap: 10px; padding-inline: 16px; }
+  .brand { display: none; }
+  #langs button { padding-inline: 9px; }
 }
 @media print {
   .top, #toc, .pager { display: none; }

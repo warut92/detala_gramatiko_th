@@ -28,11 +28,10 @@ Se adjektivo priskribas plurajn substantivojn, ĝi havu J-finaĵon, ĉar la sign
    - La tablo kaj la seĝo estas eluzitaj.
 
   Unu tablo kaj unu seĝo estas du aferoj. Ambaŭ estas eluzitaj.
+- En la ĉambro estis **verdaj** seĝo kaj tablo.
+   - En la ĉambro estis verdaj seĝo kaj tablo.
 
-  - En la ĉambro estis **verdaj** seĝo kaj tablo.
-     - En la ĉambro estis verdaj seĝo kaj tablo.
-
-    Tie estis (unu) verda seĝo kaj (unu) verda tablo.
+  Tie estis (unu) verda seĝo kaj (unu) verda tablo.
 
 Iafoje adjektivo rilatas al substantivo kun J-finaĵo, sed priskribas laŭsence nur unu el la pluraj aferoj. Tiam la adjektivo ne havu J-finaĵon:
 

@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1 Enkonduko · 1 บทนำ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html" aria-current="page"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,13 +65,13 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>1 Enkonduko</h1></div><div lang="th"><h1>1 บทนำ</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/" target="_blank" rel="noopener">https://lernu.net/gramatiko/</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/" target="_blank" rel="noopener">https://lernu.net/gramatiko/</a></p></div></div>
-<div class="row p"><div lang="eo"><p><a id="yw2"></a><a id="yw1"></a><a id="yw0"></a>La detala lernu!-gramatiko estas mallongigita versio de la <a href="http://bertilow.com/pmeg/" target="_blank" rel="noopener">Plena Manlibro de Esperanta Gramatiko (PMEG)</a>. Ambaŭ tiuj gramatikoj estas verkitaj de Bertilo Wennergren, membro de la Akademio de Esperanto kaj eksa lernu!-teamano. Diference al PMEG, la detala lernu!-gramatiko uzas tradiciajn gramatikajn esprimojn (kiel "akuzativo", "substantivo", "predikativo"). Ni rekomendas al vi unue konatiĝi kun la <a href="02_terminoj.html">gramatikaj terminoj</a> kaj poste ĝui la klarajn priskribojn en tiu ĉi gramatiko.</p></div><div lang="th"><p>Detala lernu!-gramatiko เป็นการอธิบายไวยากรณ์ภาษาเอสเปรันโตฉบับย่อที่มาจาก <a href="http://bertilow.com/pmeg/" target="_blank" rel="noopener">Plena Manlibro de Esperanta Gramatiko (PMEG)</a> ซึ่งทั้งสองเป็นผลงานของ Bertilo Wennergren สมาชิก Akademio de Esperanto และเคยเป็นทีมงานของ lernu! ความแตกต่างของ PMEG กับ Detala lernu!-gramatiko คือ Detala lernu!-gramatiko จะใช้ศัพท์ทางไวยากรณ์แบบดั้งเดิม (เช่น "akuzativo" "substantivo" "predikativo") ดังนั้นขอให้ท่านศึกษา<a href="02_terminoj.html">ศัพท์ทางไวยากรณ์</a>เป็นอันดับแรก เพื่อที่จะสามารถเข้าใจหลักไวยากรณ์ภาษาเอสเปรันโตได้ง่ายยิ่งขึ้น</p></div></div>
+<a id="yw2"></a><a id="yw1"></a><a id="yw0"></a><div class="row p"><div lang="eo"><p>La detala lernu!-gramatiko estas mallongigita versio de la <a href="http://bertilow.com/pmeg/" target="_blank" rel="noopener">Plena Manlibro de Esperanta Gramatiko (PMEG)</a>. Ambaŭ tiuj gramatikoj estas verkitaj de Bertilo Wennergren, membro de la Akademio de Esperanto kaj eksa lernu!-teamano. Diference al PMEG, la detala lernu!-gramatiko uzas tradiciajn gramatikajn esprimojn (kiel "akuzativo", "substantivo", "predikativo"). Ni rekomendas al vi unue konatiĝi kun la <a href="02_terminoj.html">gramatikaj terminoj</a> kaj poste ĝui la klarajn priskribojn en tiu ĉi gramatiko.</p></div><div lang="th"><p>Detala lernu!-gramatiko เป็นการอธิบายไวยากรณ์ภาษาเอสเปรันโตฉบับย่อที่มาจาก <a href="http://bertilow.com/pmeg/" target="_blank" rel="noopener">Plena Manlibro de Esperanta Gramatiko (PMEG)</a> ซึ่งทั้งสองเป็นผลงานของ Bertilo Wennergren สมาชิก Akademio de Esperanto และเคยเป็นทีมงานของ lernu! ความแตกต่างของ PMEG กับ Detala lernu!-gramatiko คือ Detala lernu!-gramatiko จะใช้ศัพท์ทางไวยากรณ์แบบดั้งเดิม (เช่น "akuzativo" "substantivo" "predikativo") ดังนั้นขอให้ท่านศึกษา<a href="02_terminoj.html">ศัพท์ทางไวยากรณ์</a>เป็นอันดับแรก เพื่อที่จะสามารถเข้าใจหลักไวยากรณ์ภาษาเอสเปรันโตได้ง่ายยิ่งขึ้น</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="01_index.html">1 Enkonduko</a></li></ul></div><div lang="th"><ul><li><a href="01_index.html">1 บทนำ</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="02_terminoj.html">2 Gramatikaj terminoj</a></li></ul></div><div lang="th"><ul><li><a href="02_terminoj.html">2 ศัพท์ทางไวยากรณ์</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="03_skribo.html">3 Skribo kaj elparolo</a></li></ul></div><div lang="th"><ul><li><a href="03_skribo.html">3 ตัวอักษรและการออกเสียง</a></li></ul></div></div>
@@ -99,10 +112,11 @@
 <div class="row item"><div lang="eo"><ul><li><a href="28_vortfarado.html">28 Vortfarado</a></li></ul></div><div lang="th"><ul><li><a href="28_vortfarado.html">28 การสร้างคำ</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="29_sufiksoj.html">29 Sufiksoj</a></li></ul></div><div lang="th"><ul><li><a href="29_sufiksoj.html">29 ปัจจัย</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="30_prefiksoj.html">30 Prefiksoj</a></li></ul></div><div lang="th"><ul><li><a href="30_prefiksoj.html">30 อุปสรรค</a></li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a href="31_afiksecaj_elementoj.html">31 Afiksecaj elementoj</a></li></ul></div><div lang="th"><ul><li><a href="31_afiksecaj_elementoj.html">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</a></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><a href="31_afiksecaj_elementoj.html">31 Afiksecaj elementoj</a></li></ul></div><div lang="th"><ul><li><a href="31_afiksecaj_elementoj.html">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</a></li></ul></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="index.html">← <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a><a rel="next" href="02_terminoj.html"><span lang="eo">2 Gramatikaj terminoj</span><span lang="th">2 ศัพท์ทางไวยากรณ์</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

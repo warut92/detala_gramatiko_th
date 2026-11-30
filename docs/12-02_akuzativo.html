@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12.2 Akuzativo · 12.2 กรรมการก – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -81,7 +94,7 @@
 <div class="row item"><div lang="eo"><ul><li><a href="#tempopunkto">tempopunkton</a></li></ul></div><div lang="th"><ul><li><a href="#tempopunkto">จุดในกาลเวลา</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="#direkto">direkton</a></li></ul></div><div lang="th"><ul><li><a href="#direkto">ทิศทาง</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="#aliaj-signifoj">aliajn signifojn</a></li></ul></div><div lang="th"><ul><li><a href="#aliaj-signifoj">ความหมายอื่น ๆ</a></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="objekto"></a>Objekto</h2></div><div lang="th"><h2>กรรม</h2></div></div>
+<a id="objekto"></a><div class="row h2"><div lang="eo"><h2>Objekto</h2></div><div lang="th"><h2>กรรม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Objekto estas tio, kio estas <strong>rekte trafata de ago</strong>. La rekta objekto estas montrata per la akuzativa N-finaĵo. Tio ebligas uzi diversajn vortordojn.</p></div><div lang="th"><p>กรรมคือสิ่งที่<strong>คำกริยากระทำโดยตรง</strong> กรรมตรงจะแสดงด้วยตัวลงท้าย -N ซึ่งทำให้สามารถเรียงลำดับคำที่แตกต่างกันได้</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉiuj el la sekvaj frazoj montras baze la saman signifon: kato mordas hundon; kato hundon mordas; mordas kato hundon; mordas hundon kato; hundon kato mordas; hundon mordas kato (ĉiufoje la kato estas tiu, kiu mordas, dum la hundo suferas de la mordado). Pro la N-finaĵo, ĉiu el la ses samsignifaj variantoj estas klare komprenebla. La vortordo dependas nur de stilo kaj gusto.</p></div><div lang="th"><p>ประโยคต่อไปนี้ทั้งหมดแสดงความหมายเดียวกันโดยพื้นฐาน: kato mordas hundon; kato hundon mordas; mordas kato hundon; mordas hundon kato; hundon mordas kato; hundon mordas kato (ความหมายของทุกประโยค คือ แมวกัดสุนัข) เนื่องจากตัวลงท้าย -N แต่ละรูปแบบที่มีความหมายเหมือนกันทั้งหกแบบจึงสามารถเข้าใจได้อย่างชัดเจน ลำดับของคำขึ้นอยู่กับสไตล์และรสนิยมเท่านั้น</p></div></div>
 <div class="row p"><div lang="eo"><p>Mi amas vin; mi vin amas; vin mi amas; vin amas mi; amas mi vin; amas vin mi. Ĉiuj ses variantoj havas la saman bazan signifon: La agon amas faras "mi", kaj la amo iras al "vi".</p></div><div lang="th"><p>Mi amas vin; mi vin amas; vin mi amas; vin amas mi; amas mi vin; amas vin mi. ประโยคทั้งหกมีความหมายเหมือนกัน: การกระทำ amas กระทำโดย "ฉัน" และส่งความรักไปยัง "คุณ"</p></div></div>
@@ -89,25 +102,16 @@
 <div class="row p"><div lang="eo"><p>Esti kaj similaj verboj ne estas agoj, kiuj direktiĝas al io. Frazparto, kiu rilatas al esti, ne estas objekto, sed <a href="12-01_nominativo.html#predikativo">predikativo</a>, kiu neniam havas N-finaĵon: Tio estas <strong>tri seĝoj</strong>. Mi estas <strong>kuracisto</strong>. Ŝi fariĝis <strong>doktoro</strong>. Mia patro nomiĝas <strong>Karlo</strong>.</p></div><div lang="th"><p>Esti และคำกริยาที่คล้ายกันที่ไม่ใช่การแสดงการกระทำต่อบางอย่าง ส่วนของประโยคที่เชื่อมโยงกับ esti ไม่ใช่กรรม แต่เป็น <a href="12-01_nominativo.html#predikativo">ส่วนขยายผ่านทางกริยา</a> ซึ่งไม่ต้องเติมตัวลงท้าย N: Tio estas <strong>tri seĝoj</strong>. Mi estas <strong>kuracisto</strong>. Ŝi fariĝis <strong>doktoro</strong>. Mia patro nomiĝas <strong>Karlo</strong>.</p></div></div>
 <div class="row p"><div lang="eo"><p>La subjekto de verbo povas stari ankaŭ post la predikato. Ĉe iuj verboj tia vortordo estas tre ofte uzata. Ne uzu N-finaĵon ĉe tiaj subjektoj:</p></div><div lang="th"><p>ประธานของกริยาสามารถอยู่หลังภาคแสดงได้เช่นกัน คำกริยาบางคำมักใช้การเรียงลำดับคำลักษณะนี้บ่อยมาก และไม่สามารถใช้ตัวลงท้าย N ที่ลงท้ายที่ประธาน เช่น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Hieraŭ okazis grava afero.<ul><li>Hieraŭ okazis grava afero.</li></ul></li></ul></div><div lang="th"><ul><li>Hieraŭ okazis grava afero.<ul><li>เมื่อวานมีเรื่องสำคัญเกิดขึ้น</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La subjekto de la ago okazis estas grava afero. Ne diru: Hieraŭ okazis grava<strong>n</strong> afero<strong>n</strong>. Se oni aŭdas tian frazon, oni devas sin demandi, "<strong>kio</strong> okazis la gravan aferon". Sed "okazi" ne estas ago, kiu iras de aganto al io, kio estas trafata de tiu ago. La verbo "okazi" havas nur unu (ĉefan) rolanton: tio kio okazas. Tiu rolanto ĉiam aperas kiel subjekto, kaj do ne havu N-finaĵon.
-- Restis nur unu persono.
-   - Restis nur unu persono.</p></div><div lang="th"><p>  ประธานของกริยา okazis คือ grava afero ไม่สามารถใช้: Hieraŭ okazis grava<strong>n</strong> afero<strong>n</strong>. เมื่อได้ยินสำนวนนี้ ผู้ฟังจะต้องถามว่า "เกิดเรื่องสำคัญ<strong>อะไร</strong>" แต่คำว่า "okazi" (เกิดขึ้น) ไม่ใช่การกระทำที่ส่งจากผู้กระทำไปยังสิ่งที่ถูกกระทำ กริยา "เกิดขึ้น" มีผู้เกี่ยวข้องหลักเพียงอย่างเดียว คือ สิ่งที่เกิดขึ้นเองนั้นแหละและสิ่งนี้จะปรากฏเป็นประธานเสมอ ดังนั้น จึงไม่ควรเติมตัวลงท้าย N
-- Restis nur unu persono.
-   - เหลือเพียงคนเดียวเท่านั้น</p></div></div>
-<div class="row p"><div lang="eo"><p>  La persono estas tiu, kiu faris la agon "resti". Ne diru: Restis nur unu persono<strong>n</strong>.
-- Aperis nova eldono de la libro.
-   - Aperis nova eldono de la libro.</p></div><div lang="th"><p>  Persono (คน) คือผู้ที่กระทำต่อกริยา "resti (มีอยู่)" ไม่ใช้ว่า: Restis nur unu persono<strong>n</strong>.
-- Aperis nova eldono de la libro.
-   - หนังสือฉบับใหม่ออกแล้ว</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ne diru: Aperis nova<strong>n</strong> eldono<strong>n</strong> de la libro.
-- Mankas al ni mono.
-   - Mankas al ni mono.</p></div><div lang="th"><p>  ไม่ใช้ว่า: Aperis nova<strong>n</strong> eldono<strong>n</strong> de la libro.
-- Mankas al ni mono.
-   - เราหมดเงินแล้ว</p></div></div>
+<div class="row p"><div lang="eo"><p>  La subjekto de la ago okazis estas grava afero. Ne diru: Hieraŭ okazis grava<strong>n</strong> afero<strong>n</strong>. Se oni aŭdas tian frazon, oni devas sin demandi, "<strong>kio</strong> okazis la gravan aferon". Sed "okazi" ne estas ago, kiu iras de aganto al io, kio estas trafata de tiu ago. La verbo "okazi" havas nur unu (ĉefan) rolanton: tio kio okazas. Tiu rolanto ĉiam aperas kiel subjekto, kaj do ne havu N-finaĵon.</p></div><div lang="th"><p>  ประธานของกริยา okazis คือ grava afero ไม่สามารถใช้: Hieraŭ okazis grava<strong>n</strong> afero<strong>n</strong>. เมื่อได้ยินสำนวนนี้ ผู้ฟังจะต้องถามว่า "เกิดเรื่องสำคัญ<strong>อะไร</strong>" แต่คำว่า "okazi" (เกิดขึ้น) ไม่ใช่การกระทำที่ส่งจากผู้กระทำไปยังสิ่งที่ถูกกระทำ กริยา "เกิดขึ้น" มีผู้เกี่ยวข้องหลักเพียงอย่างเดียว คือ สิ่งที่เกิดขึ้นเองนั้นแหละและสิ่งนี้จะปรากฏเป็นประธานเสมอ ดังนั้น จึงไม่ควรเติมตัวลงท้าย N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Restis nur unu persono.<ul><li>Restis nur unu persono.</li></ul></li></ul></div><div lang="th"><ul><li>Restis nur unu persono.<ul><li>เหลือเพียงคนเดียวเท่านั้น</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La persono estas tiu, kiu faris la agon "resti". Ne diru: Restis nur unu persono<strong>n</strong>.</p></div><div lang="th"><p>  Persono (คน) คือผู้ที่กระทำต่อกริยา "resti (มีอยู่)" ไม่ใช้ว่า: Restis nur unu persono<strong>n</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Aperis nova eldono de la libro.<ul><li>Aperis nova eldono de la libro.</li></ul></li></ul></div><div lang="th"><ul><li>Aperis nova eldono de la libro.<ul><li>หนังสือฉบับใหม่ออกแล้ว</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ne diru: Aperis nova<strong>n</strong> eldono<strong>n</strong> de la libro.</p></div><div lang="th"><p>  ไม่ใช้ว่า: Aperis nova<strong>n</strong> eldono<strong>n</strong> de la libro.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mankas al ni mono.<ul><li>Mankas al ni mono.</li></ul></li></ul></div><div lang="th"><ul><li>Mankas al ni mono.<ul><li>เราหมดเงินแล้ว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ne diru: Mankas al ni mono<strong>n</strong>.</p></div><div lang="th"><p>  อย่าพูด: Mankas al ni mono<strong>n</strong>.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="mezuro"></a>Mezuro</h2></div><div lang="th"><h2>การวัด</h2></div></div>
+<a id="mezuro"></a><div class="row h2"><div lang="eo"><h2>Mezuro</h2></div><div lang="th"><h2>การวัด</h2></div></div>
 <div class="row p"><div lang="eo"><p>Mezuraj adjektoj kaj suplementoj ofte havas N-finaĵon.</p></div><div lang="th"><p>ส่วนขยายภาคแสดงและส่วนขยายที่ไม่ผ่านทางกริยาที่เกี่ยวกับการวัดมักใช้ตัวลงท้าย N</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="tempa-mezuro"></a>Tempa mezuro</h3></div><div lang="th"><h3>การวัดเวลา</h3></div></div>
+<a id="tempa-mezuro"></a><div class="row h3"><div lang="eo"><h3>Tempa mezuro</h3></div><div lang="th"><h3>การวัดเวลา</h3></div></div>
 <div class="row p"><div lang="eo"><p>N-finaĵo ĉe tempa esprimo povas montri mezuron de tempolongo, tempodaŭro aŭ ofteco. Tiaj esprimoj respondas al la demandoj: kiel longe?, (dum) kiom da tempo?, kiel ofte? k.s.</p></div><div lang="th"><p>ตัวลงท้าย -N ในสำนวนที่เกี่ยวกับเวลาสามารถระบุระยะเวลา ระยะเวลา หรือความถี่ได้ สำนวนดังกล่าวสอดคล้องกับคำถาม: kiel longe?, (dum) kiom da tempo?, kiel ofte? หรืออื่น ๆ</p></div></div>
 <div class="row p"><div lang="eo"><p>Plej ofte tempomezura N-frazparto estas adjekto de verbo:</p></div><div lang="th"><p>ส่วนใหญ่แล้วส่วนของประโยคที่ระบุระยะเวลาจะเป็นส่วนขยายกริยา:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi veturis <strong>du tagojn</strong> kaj <strong>unu nokton</strong>. = ...dum du tagoj kaj unu nokto.<ul><li>Mi veturis du tagojn kaj unu nokton. = ...dum du tagoj kaj unu nokto.</li></ul></li></ul></div><div lang="th"><ul><li>Mi veturis <strong>du tagojn</strong> kaj <strong>unu nokton</strong>. = ...dum du tagoj kaj unu nokto.<ul><li>ฉันขับรถมาสองวันหนึ่งคืน = ...เป็นเวลาสองวันกับหนึ่งคืน</li></ul></li></ul></div></div>
@@ -120,39 +124,21 @@
 <div class="row item"><div lang="eo"><ul><li>La parolado estis <strong>du horojn</strong> longa.<ul><li>La parolado estis du horojn longa.</li></ul></li></ul></div><div lang="th"><ul><li>La parolado estis <strong>du horojn</strong> longa.<ul><li>การพูดครั้งนั้นนานถึงสองชั่วโมง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tiu ĉi vojo estas <strong>milojn da kilometroj</strong> longa.<ul><li>Tiu ĉi vojo estas milojn da kilometroj longa.</li></ul></li></ul></div><div lang="th"><ul><li>Tiu ĉi vojo estas <strong>milojn da kilometroj</strong> longa.<ul><li>ถนนนี้ยาวหลายพันกิโลเมตร</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Unu momenton</strong> poste ŝi malaperis malantaŭ ili.<ul><li>Unu momenton poste ŝi malaperis malantaŭ ili.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Unu momenton</strong> poste ŝi malaperis malantaŭ ili.<ul><li>สักพักเธอก็หายไปข้างหลังพวกเขา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Unu momenton montras la kvanton de la tempo, kiu pasis post io.
-- Ŝi estas <strong>du jarojn</strong> kaj <strong>tri monatojn</strong> pli aĝa ol mi.
-   - Ŝi estas du jarojn kaj tri monatojn pli aĝa ol mi.</p></div><div lang="th"><p>  Unu momenton แสดงระยะเวลาที่ผ่านไปนับตั้งแต่บางสิ่งบางอย่างเกิดขึ้น
-- Ŝi estas <strong>du jarojn</strong> kaj <strong>tri monatojn</strong> pli aĝa ol mi.
-   - เธอแก่กว่าฉันสองปีสามเดือน</p></div></div>
+<div class="row p"><div lang="eo"><p>  Unu momenton montras la kvanton de la tempo, kiu pasis post io.</p></div><div lang="th"><p>  Unu momenton แสดงระยะเวลาที่ผ่านไปนับตั้งแต่บางสิ่งบางอย่างเกิดขึ้น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi estas <strong>du jarojn</strong> kaj <strong>tri monatojn</strong> pli aĝa ol mi.<ul><li>Ŝi estas du jarojn kaj tri monatojn pli aĝa ol mi.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi estas <strong>du jarojn</strong> kaj <strong>tri monatojn</strong> pli aĝa ol mi.<ul><li>เธอแก่กว่าฉันสองปีสามเดือน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Tempomezura N-frazparto povas ankaŭ kunlabori kun tempa post-adjekto aŭ tempa antaŭ-adjekto por kune montri tempon: <strong>Du tagojn</strong> post tio ŝi forveturis Norvegujon. Pasis du tagoj post "tio".</p></div><div lang="th"><p>ส่วนของประโยคเกี่ยวกับเวลาที่ลงท้ายด้วย N ยังสามารถใช้ร่วมกับส่วนขยายภาคแสดง post ที่เกี่ยวกับเวลา หรือ ส่วนขยายภาคแสดง antaŭ ที่เกี่ยวกับเวลาเพื่อแสดงเวลาร่วมด้วย: <strong>Du tagojn</strong> post tio ŝi forveturis Norvegujon. สองวันผ่านไปหลังจาก "สิ่งที่เกิดขึ้น"</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Diversaj mezuroj</h3></div><div lang="th"><h3>การวัดแบบต่าง ๆ</h3></div></div>
 <div class="row p"><div lang="eo"><p>Aliaj mezuroj funkcias tute same kiel tempaj mezuroj. Povas esti mezuro de spaca longeco, alteco, larĝeco, distanco, profundo, pezo, kosto k.t.p. Ili respondas al la demandoj kiom?, kiel multe?, kiel malproksime?, kiel longe?, kiel alte?, kiel profunde?, kiel peze? k.s.:</p></div><div lang="th"><p>การวัดแบบต่าง ๆ มีลักษณะการใช้งานเหมือนกับเวลาทุกประการ อาจเป็นการวัดเกี่ยวกับความยาว ความสูง ความกว้าง ระยะทาง ความลึก น้ำหนัก ราคา หรืออื่น ๆ โดยใช้ตอบคำถามจากจำพวกคำว่า kiom?, kiel multe?, kiel malproksime?, kiel longe?, kiel alte?, kiel profunde?, kiel peze? และอื่น ๆ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĝi kostas <strong>dek mil vonojn</strong>.<ul><li>Ĝi kostas dek mil vonojn.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi kostas <strong>dek mil vonojn</strong>.<ul><li>มันมีราคาหนึ่งหมื่นวอน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  (Vono estas Korea mono.)
-- Vi devas kuri <strong>pli ol dek kilometrojn</strong>.
-   - Vi devas kuri pli ol dek kilometrojn.
-- La vojo larĝis <strong>dudek metrojn</strong> aŭ iom pli.
-   - La vojo larĝis dudek metrojn aŭ iom pli.
-- La monto Everesto estas <strong>ok mil okcent kvardek ok metrojn</strong> alta.
-   - La monto Everesto estas ok mil okcent kvardek ok metrojn alta.
-- Ili staris nur <strong>kelkajn metrojn</strong> for de mi.
-   - Ili staris nur kelkajn metrojn for de mi.
-- La domo estis <strong>ducent metrojn</strong> distanca.
-   - La domo estis ducent metrojn distanca.</p></div><div lang="th"><p>  (วอน = เงินเกาหลี)
-- Vi devas kuri <strong>pli ol dek kilometrojn</strong>.
-   - คุณต้องวิ่งมากกว่าสิบกิโลเมตร
-- La vojo larĝis <strong>dudek metrojn</strong> aŭ iom pli.
-   - ถนนกว้างยี่สิบเมตรหรือมากกว่านั้นเล็กน้อย
-- La monto Everesto estas <strong>ok mil okcent kvardek ok metrojn</strong> alta.
-   - ยอดเขาเอเวอเรสต์มีความสูงแปดพันแปดร้อยสี่สิบแปดเมตร
-- Ili staris nur <strong>kelkajn metrojn</strong> for de mi.
-   - พวกเขายืนห่างจากฉันเพียงไม่กี่เมตร
-- La domo estis <strong>ducent metrojn</strong> distanca.
-   - บ้านอยู่ห่างออกไปสองร้อยเมตร</p></div></div>
+<div class="row p"><div lang="eo"><p>  (Vono estas Korea mono.)</p></div><div lang="th"><p>  (วอน = เงินเกาหลี)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Vi devas kuri <strong>pli ol dek kilometrojn</strong>.<ul><li>Vi devas kuri pli ol dek kilometrojn.</li></ul></li></ul></div><div lang="th"><ul><li>Vi devas kuri <strong>pli ol dek kilometrojn</strong>.<ul><li>คุณต้องวิ่งมากกว่าสิบกิโลเมตร</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La vojo larĝis <strong>dudek metrojn</strong> aŭ iom pli.<ul><li>La vojo larĝis dudek metrojn aŭ iom pli.</li></ul></li></ul></div><div lang="th"><ul><li>La vojo larĝis <strong>dudek metrojn</strong> aŭ iom pli.<ul><li>ถนนกว้างยี่สิบเมตรหรือมากกว่านั้นเล็กน้อย</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La monto Everesto estas <strong>ok mil okcent kvardek ok metrojn</strong> alta.<ul><li>La monto Everesto estas ok mil okcent kvardek ok metrojn alta.</li></ul></li></ul></div><div lang="th"><ul><li>La monto Everesto estas <strong>ok mil okcent kvardek ok metrojn</strong> alta.<ul><li>ยอดเขาเอเวอเรสต์มีความสูงแปดพันแปดร้อยสี่สิบแปดเมตร</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili staris nur <strong>kelkajn metrojn</strong> for de mi.<ul><li>Ili staris nur kelkajn metrojn for de mi.</li></ul></li></ul></div><div lang="th"><ul><li>Ili staris nur <strong>kelkajn metrojn</strong> for de mi.<ul><li>พวกเขายืนห่างจากฉันเพียงไม่กี่เมตร</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La domo estis <strong>ducent metrojn</strong> distanca.<ul><li>La domo estis ducent metrojn distanca.</li></ul></li></ul></div><div lang="th"><ul><li>La domo estis <strong>ducent metrojn</strong> distanca.<ul><li>บ้านอยู่ห่างออกไปสองร้อยเมตร</li></ul></li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Mezuro sen rolmontrilo</h3></div><div lang="th"><h3>การวัดโดยไม่มีตัวบอกบทบาท</h3></div></div>
 <div class="row p"><div lang="eo"><p>Mezuro povas ankaŭ aperi en frazrolo, kiu ne havu rolmontrilon: <strong>Dek jaroj</strong> estas tre longa tempo. Dek jaroj estas ĉi tie subjekto. Pasis <strong>du tagoj</strong>. Du tagoj rolas kiel subjekto.</p></div><div lang="th"><p>การแสดงการวัดต่าง ๆ ยังสามารถปรากฏในบทบาทของประโยคที่ไม่มีตัวบอกบทบาท: <strong>Dek jaro</strong> estas tre longa tempo. Dek jaroj เป็นประธานในประโยค Pasis <strong>du tagoj</strong>. Du tagoj ทำหน้าที่เป็นประธานเช่นกัน</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="tempopunkto"></a>Tempopunkto</h2></div><div lang="th"><h2>จุดต่างๆ ในกาลเวลา</h2></div></div>
+<a id="tempopunkto"></a><div class="row h2"><div lang="eo"><h2>Tempopunkto</h2></div><div lang="th"><h2>จุดต่างๆ ในกาลเวลา</h2></div></div>
 <div class="row p"><div lang="eo"><p>Frazparto kun N-finaĵo povas esti adjekto, kiu montras tempopunkton. Tia N-adjekto respondas la demandojn: kiam?, kiudate?, kiutage?, kiujare?, kiufoje? k.s. Oni povas diri, ke tia N-finaĵo estas anstataŭigo de tempa prepozicio, ordinare en:</p></div><div lang="th"><p>ส่วนของประโยคที่ลงท้ายด้วย N อาจเป็นส่วนขยายภาคแสดงที่แสดงจุดเวลาได้ ส่วนขยายภาคแสดงที่ลงท้ายด้วย N จะใช้กับคำคำถาม kiam?, kiudate?, kiutage?, kiujare?, kiufoje? หรือคำอื่น ๆ อาจกล่าวได้ว่าตัวลงท้าย -N ดังกล่าวเป็นการแทนที่คำบุพบทที่เกี่ยวกับเวลา ซึ่งโดยปกติแล้วเราจะใช้ en:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Unu tagon</strong> estis forta pluvo. = En unu tago...<ul><li>Unu tagon estis forta pluvo. = En unu tago...</li></ul></li></ul></div><div lang="th"><ul><li><strong>Unu tagon</strong> estis forta pluvo. = En unu tago...<ul><li>วันหนึ่งเกิดฝนตกหนัก = ในวันหนึ่ง ...</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ĉiun monaton</strong> li flugas al Pekino.<ul><li>Ĉiun monaton li flugas al Pekino.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ĉiun monaton</strong> li flugas al Pekino.<ul><li>เขาบินไปปักกิ่งทุกๆ เดือน</li></ul></li></ul></div></div>
@@ -163,7 +149,7 @@
 <div class="row item"><div lang="eo"><ul><li>Tio okazis <strong>je la deka</strong>. = Tio okazis je la deka horo de la tago.</li></ul></div><div lang="th"><ul><li>Tio okazis <strong>je la deka</strong>. = สิ่งนี้เกิดขึ้นในชั่วโมงที่สิบของวัน</li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Tempopunkto sen rolmontrilo</h3></div><div lang="th"><h3>จุดเวลาโดยไม่มีตัวบอกบทบาท</h3></div></div>
 <div class="row p"><div lang="eo"><p>Tempopunkto povas ankaŭ aperi en frazrolo, kiu ne havu rolmontrilon: Hodiaŭ estas <strong>sabato</strong>, kaj morgaŭ estos <strong>dimanĉo</strong>. Sabato kaj dimanĉo rolas kiel subjekto.</p></div><div lang="th"><p>จุดเวลายังสามารถปรากฏในบทบาทของประโยคที่ไม่มีตัวบอกบทบาท: Hodiaŭ estas <strong>sabato</strong>, kaj morgaŭ estos <strong>dimanĉo</strong>. โดย Sabato และ dimanĉo ทำหน้าที่เป็นประธาน</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="direkto"></a>Direkto</h2></div><div lang="th"><h2>ทิศทาง</h2></div></div>
+<a id="direkto"></a><div class="row h2"><div lang="eo"><h2>Direkto</h2></div><div lang="th"><h2>ทิศทาง</h2></div></div>
 <div class="row p"><div lang="eo"><p>N-adjektoj kaj N-suplementoj povas montri direkton. Tiam ili respondas la demandojn al kiu loko?, en kiu direkto? k.s.</p></div><div lang="th"><p>ส่วนขยายภาคแสดงที่ลงท้ายด้วย N และคำเติมเต็มที่ลงท้ายด้วย N สามารถแสดงทิศทางได้ ซึ่งจะใช้จากคำถาม al kiu loko?, en kiu direkto? หรือคำอื่น ๆ</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Sola N-finaĵo</h3></div><div lang="th"><h3>ตัวลงท้าย -N เมื่อใช้เดี่ยวๆ</h3></div></div>
 <div class="row item"><div lang="eo"><ul><li>Morgaŭ mi veturos <strong>Kinŝason</strong>. = ...al Kinŝaso.<ul><li>Morgaŭ mi veturos Kinŝason. = ...al Kinŝaso.</li></ul></li></ul></div><div lang="th"><ul><li>Morgaŭ mi veturos <strong>Kinŝason</strong>. = ...al Kinŝaso.<ul><li>พรุ่งนี้ฉันจะเดินทางไปเมืองกินชาซา = ...ไปยังเมืองกินชาซา</li></ul></li></ul></div></div>
@@ -178,61 +164,31 @@
 → sub la granda<strong>n</strong> lito<strong>n</strong></li><li>sub la grandan liton = al loko sub la granda lito, al sub la granda lito</li></ul></li></ul></div><div lang="th"><ul><li>sub la granda lito<ul><li>ใต้เตียงขนาดใหญ่ = อยู่ในที่ใต้เตียงใหญ่
 → sub la granda<strong>n</strong> lito<strong>n</strong></li><li>ใต้เตียงขนาดใหญ่ = ไปยังข้างใต้เตียงใหญ่</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>La hundo kuras <strong>en nia domo</strong>.<ul><li>La hundo kuras en nia domo.</li></ul></li></ul></div><div lang="th"><ul><li>La hundo kuras <strong>en nia domo</strong>.<ul><li>สุนัขวิ่งอยู่ในบ้านของเรา</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La hundo estas en la domo kaj kuras tie.
-- La hundo kuras <strong>en nian domon</strong>.
-   - La hundo kuras en nian domon.</p></div><div lang="th"><p>  สุนัขอยู่ในบ้านและวิ่งอยู่ในที่นั่น
-- La hundo kuras <strong>en nian domon</strong>.
-   - สุนัขวิ่งเข้ามาข้างในบ้านของพวกเรา</p></div></div>
-<div class="row p"><div lang="eo"><p>  La hundo estis ekster la domo sed kuras nun al la interno de la domo.
-- Mi metis ĝin <strong>sur vian tablon</strong>.
-   - Mi metis ĝin sur vian tablon.</p></div><div lang="th"><p>  สุนัขอยู่นอกบ้าน แต่ตอนนี้กำลังวิ่งอยู่ข้างในบ้าน
-- Mi metis ĝin <strong>sur vian tablon</strong>.
-   - ฉันวางมันลงบนโต๊ะของคุณ</p></div></div>
+<div class="row p"><div lang="eo"><p>  La hundo estas en la domo kaj kuras tie.</p></div><div lang="th"><p>  สุนัขอยู่ในบ้านและวิ่งอยู่ในที่นั่น</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La hundo kuras <strong>en nian domon</strong>.<ul><li>La hundo kuras en nian domon.</li></ul></li></ul></div><div lang="th"><ul><li>La hundo kuras <strong>en nian domon</strong>.<ul><li>สุนัขวิ่งเข้ามาข้างในบ้านของพวกเรา</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La hundo estis ekster la domo sed kuras nun al la interno de la domo.</p></div><div lang="th"><p>  สุนัขอยู่นอกบ้าน แต่ตอนนี้กำลังวิ่งอยู่ข้างในบ้าน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi metis ĝin <strong>sur vian tablon</strong>.<ul><li>Mi metis ĝin sur vian tablon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi metis ĝin <strong>sur vian tablon</strong>.<ul><li>ฉันวางมันลงบนโต๊ะของคุณ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ĝi estis en alia loko, kaj mi movis ĝin al la tablosurfaco.</p></div><div lang="th"><p>  ทีแรกมันอยู่อีกที่หนึ่ง และฉันก็ย้ายมันไปไว้บนโต๊ะ</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe aliaj lokaj prepozicioj ol en, sur kaj sub oni ofte ne uzas direktan N-finaĵon, sed lasas al la kunteksto montri, ke temas pri direkto. Sed oni ja povas uzi direktan N ankaŭ ĉe aliaj lokaj prepozicioj, se tio helpas al klareco:</p></div><div lang="th"><p>สำหรับคำบุพบทสถานที่อื่นนอกจาก en, sur และ sub มักจะไม่ใช้ตัวลงท้าย -N ที่แสดงทิศทาง แต่ปล่อยให้บริบทแสดงว่าเป็นเรื่องของทิศทาง อย่างไรก็ตาม หากช่วยให้ชัดเจนขึ้น ก็สามารถใช้ตัวลงท้าย -N แสดงทิศทางกับคำบุพบทสถานที่อื่น ๆ ได้เช่นกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La hirundo flugis <strong>trans la riveron</strong>, ĉar trans la rivero sin trovis aliaj hirundoj.<ul><li>La hirundo flugis trans la riveron, ĉar trans la rivero sin trovis aliaj hirundoj.</li></ul></li></ul></div><div lang="th"><ul><li>La hirundo flugis <strong>trans la riveron</strong>, ĉar trans la rivero sin trovis aliaj hirundoj.<ul><li>นกนางแอ่นบินข้ามแม่น้ำ เพราะมีนกนางแอ่นตัวอื่นข้ามแม่น้ำ</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>La sago iris <strong>tra lian koron</strong>. ≈ La sago plene penetris lian koron.<ul><li>La sago iris tra lian koron. ≈ La sago plene penetris lian koron.</li></ul></li></ul></div><div lang="th"><ul><li>La sago iris <strong>tra lian koron</strong>. ≈ La sago plene penetris lian koron.<ul><li>ลูกศรทะลุหัวใจของเขา ≈ ลูกธนูแทงทะลุหัวใจของเขาอย่างจัง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Se oni uzas direktan N-finaĵon post tra oni emfazas, ke la tra-movo plene trairas, kaj pluiras el la loko.
-- La vojo kondukis <strong>preter preĝejon</strong>.
-   - La vojo kondukis preter preĝejon.</p></div><div lang="th"><p>  หากใช้ตัวลงท้ายทิศทาง N หลังจาก tra จะมีการเน้นว่าการเคลื่อนที่ทะลุผ่านไปอย่างสมบูรณ์ และเคลื่อนที่ต่อจากสถานที่เดินนั้นอีก
-- La vojo kondukis <strong>preter preĝejon</strong>.
-   - ถนนทอดผ่านโบสถ์</p></div></div>
-<div class="row p"><div lang="eo"><p>  Se oni uzas direktan N-finaĵon post preter, oni akcentas, ke la preter-movo pluiras for de la afero.
-- Siajn brakojn ŝi metis <strong>ĉirkaŭ mian kolon</strong>.
-   - Siajn brakojn ŝi metis ĉirkaŭ mian kolon.</p></div><div lang="th"><p>  หากเราใช้ตัวลงท้าย N แสดงทิศทางหลังจาก preter นั้นจะเป็นย้ำว่าการเคลื่อนไหวได้เคลื่อนออกเลยไปแล้ว
-- Siajn brakojn ŝi metis <strong>ĉirkaŭ mian kolon</strong>.
-   - เธอโอบแขนรอบคอของฉัน</p></div></div>
-<div class="row p"><div lang="eo"><p>  Oni iafoje uzas ĉirkaŭ + N-finaĵon ankaŭ por montri moviĝon al loko, kiun oni atingas per ĉirkaŭmovo ĉirkaŭ io alia: Li kuris <strong>ĉirkaŭ la angulon de la domo</strong>.
-- Li kuris <strong>kontraŭ la muron</strong> kaj vundis sin.
-   - Li kuris kontraŭ la muron kaj vundis sin.</p></div><div lang="th"><p>  บางครั้งเราใช้ ĉirkaŭ + ตัวลงท้าย N พื่อแสดงการเคลื่อนไหวไปยังสถานที่ที่เข้าถึงได้โดยการเคลื่อนที่รอบสิ่งนั้น ๆ: Li kuris <strong>ĉirkaŭ la angulon de la domo</strong>.
-- Li kuris <strong>kontraŭ la muron</strong> kaj vundis sin.
-   - เขาวิ่งชนกำแพงและทำร้ายตัวเอง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Por montri, ke kontraŭmovo atingas sian celon, kaj kuntuŝiĝas kun ĝi, oni povas uzi kontraŭ plus N-finaĵon.
-- Gardu vin, ke vi ne venu plu <strong>antaŭ mian vizaĝon</strong>. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.
-   - Gardu vin, ke vi ne venu plu antaŭ mian vizaĝon. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.
-- Mi estis en la urbo kaj iris poste <strong>ekster ĝin</strong>. = ...al ekster ĝi.
-   - Mi estis en la urbo kaj iris poste ekster ĝin. = ...al ekster ĝi.
-- Li iris <strong>inter la patron kaj la patrinon</strong>.
-   - Li iris inter la patron kaj la patrinon.</p></div><div lang="th"><p>  เพื่อแสดงว่าการเคลื่อนที่ไปถึงเป้าหมายและชนเข้ากับมัน เราสามารถใช้ kontraŭ และคำเป้าหมายที่ลงท้ายด้วย N
-- Gardu vin, ke vi ne venu plu <strong>antaŭ mian vizaĝon</strong>. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.
-   - ระวังอย่ามาต่อหน้าเราอีก = ...ไปยังที่ที่อยู่หน้าหน้าฉัน. ...ไปยังด้านหน้าฉัน
-- Mi estis en la urbo kaj iris poste <strong>ekster ĝin</strong>. = ...al ekster ĝi.
-   - ฉันอยู่ในเมืองแล้วก็ออกไป = ...ไปยังข้างนอก
-- Li iris <strong>inter la patron kaj la patrinon</strong>.
-   - เขาไประหว่างพ่อกับแม่</p></div></div>
-<div class="row p"><div lang="eo"><p>  La celo de la irado estis loko inter la patro kaj la patrino.
-- Morgaŭ mi venos <strong>ĉe vin</strong>.
-   - Morgaŭ mi venos ĉe vin.</p></div><div lang="th"><p>  จุดประสงค์ของการเดินคือสถานที่ที่อยู่ระหว่างพ่อกับแม่
-- Morgaŭ mi venos <strong>ĉe vin</strong>.
-   - พรุ่งนี้ฉันจะมาหาคุณ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Se oni uzas direktan N-finaĵon post tra oni emfazas, ke la tra-movo plene trairas, kaj pluiras el la loko.</p></div><div lang="th"><p>  หากใช้ตัวลงท้ายทิศทาง N หลังจาก tra จะมีการเน้นว่าการเคลื่อนที่ทะลุผ่านไปอย่างสมบูรณ์ และเคลื่อนที่ต่อจากสถานที่เดินนั้นอีก</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La vojo kondukis <strong>preter preĝejon</strong>.<ul><li>La vojo kondukis preter preĝejon.</li></ul></li></ul></div><div lang="th"><ul><li>La vojo kondukis <strong>preter preĝejon</strong>.<ul><li>ถนนทอดผ่านโบสถ์</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Se oni uzas direktan N-finaĵon post preter, oni akcentas, ke la preter-movo pluiras for de la afero.</p></div><div lang="th"><p>  หากเราใช้ตัวลงท้าย N แสดงทิศทางหลังจาก preter นั้นจะเป็นย้ำว่าการเคลื่อนไหวได้เคลื่อนออกเลยไปแล้ว</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Siajn brakojn ŝi metis <strong>ĉirkaŭ mian kolon</strong>.<ul><li>Siajn brakojn ŝi metis ĉirkaŭ mian kolon.</li></ul></li></ul></div><div lang="th"><ul><li>Siajn brakojn ŝi metis <strong>ĉirkaŭ mian kolon</strong>.<ul><li>เธอโอบแขนรอบคอของฉัน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Oni iafoje uzas ĉirkaŭ + N-finaĵon ankaŭ por montri moviĝon al loko, kiun oni atingas per ĉirkaŭmovo ĉirkaŭ io alia: Li kuris <strong>ĉirkaŭ la angulon de la domo</strong>.</p></div><div lang="th"><p>  บางครั้งเราใช้ ĉirkaŭ + ตัวลงท้าย N พื่อแสดงการเคลื่อนไหวไปยังสถานที่ที่เข้าถึงได้โดยการเคลื่อนที่รอบสิ่งนั้น ๆ: Li kuris <strong>ĉirkaŭ la angulon de la domo</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li kuris <strong>kontraŭ la muron</strong> kaj vundis sin.<ul><li>Li kuris kontraŭ la muron kaj vundis sin.</li></ul></li></ul></div><div lang="th"><ul><li>Li kuris <strong>kontraŭ la muron</strong> kaj vundis sin.<ul><li>เขาวิ่งชนกำแพงและทำร้ายตัวเอง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Por montri, ke kontraŭmovo atingas sian celon, kaj kuntuŝiĝas kun ĝi, oni povas uzi kontraŭ plus N-finaĵon.</p></div><div lang="th"><p>  เพื่อแสดงว่าการเคลื่อนที่ไปถึงเป้าหมายและชนเข้ากับมัน เราสามารถใช้ kontraŭ และคำเป้าหมายที่ลงท้ายด้วย N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Gardu vin, ke vi ne venu plu <strong>antaŭ mian vizaĝon</strong>. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.<ul><li>Gardu vin, ke vi ne venu plu antaŭ mian vizaĝon. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.</li></ul></li></ul></div><div lang="th"><ul><li>Gardu vin, ke vi ne venu plu <strong>antaŭ mian vizaĝon</strong>. = ...al loko antaŭ mia vizaĝo. ...al antaŭ mia vizaĝo.<ul><li>ระวังอย่ามาต่อหน้าเราอีก = ...ไปยังที่ที่อยู่หน้าหน้าฉัน. ...ไปยังด้านหน้าฉัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi estis en la urbo kaj iris poste <strong>ekster ĝin</strong>. = ...al ekster ĝi.<ul><li>Mi estis en la urbo kaj iris poste ekster ĝin. = ...al ekster ĝi.</li></ul></li></ul></div><div lang="th"><ul><li>Mi estis en la urbo kaj iris poste <strong>ekster ĝin</strong>. = ...al ekster ĝi.<ul><li>ฉันอยู่ในเมืองแล้วก็ออกไป = ...ไปยังข้างนอก</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li iris <strong>inter la patron kaj la patrinon</strong>.<ul><li>Li iris inter la patron kaj la patrinon.</li></ul></li></ul></div><div lang="th"><ul><li>Li iris <strong>inter la patron kaj la patrinon</strong>.<ul><li>เขาไประหว่างพ่อกับแม่</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La celo de la irado estis loko inter la patro kaj la patrino.</p></div><div lang="th"><p>  จุดประสงค์ของการเดินคือสถานที่ที่อยู่ระหว่างพ่อกับแม่</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Morgaŭ mi venos <strong>ĉe vin</strong>.<ul><li>Morgaŭ mi venos ĉe vin.</li></ul></li></ul></div><div lang="th"><ul><li>Morgaŭ mi venos <strong>ĉe vin</strong>.<ul><li>พรุ่งนี้ฉันจะมาหาคุณ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Tradicie oni preferas: Morgaŭ mi venos <strong>al vi</strong>.</p></div><div lang="th"><p>  แบบดั้งเดิม นิยมใช้: Morgaŭ mi venos <strong>al vi</strong>.</p></div></div>
 <div class="row p"><div lang="eo"><p>En iaj okazoj oni kutimas ne uzi direktan N-finaĵon, ĉar la vera celo estas subkomprenata esprimo. Tiu esprimo havus N-finaĵon, se oni enmetus ĝin:</p></div><div lang="th"><p>ในบางกรณีเราจะไม่ใช้ตัวลงท้าย N แสดงทิศทาง เนื่องจากเป็นสำนวนที่ถูกละเอาไว้ ซึ่งเป็นส่วนขยายภาคแสดงที่ใช้ตัวลงท้าย N นั้นเอง:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Jakob enfosis ilin <strong>sub la kverko</strong>.<ul><li>Jakob enfosis ilin sub la kverko.</li></ul></li></ul></div><div lang="th"><ul><li>Jakob enfosis ilin <strong>sub la kverko</strong>.<ul><li>ยาโคบฝังพวกเขาไว้ใต้ต้นโอ๊ก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La vera celo estas la grundo: Jakob enfosis ilin <strong>en la grundon</strong> sub la kverko.
-- Oni metis <strong>antaŭ mi</strong> manĝilaron. = Oni metis <strong>sur la tablon</strong> antaŭ mi manĝilaron.
-   - Oni metis antaŭ mi manĝilaron. = Oni metis sur la tablon antaŭ mi manĝilaron.</p></div><div lang="th"><p>  ความหมายจริงคือใต้ดิน: Jakob enfosis ilin <strong>en la grundon</strong> sub la kverko.
-- Oni metis <strong>antaŭ mi</strong> manĝilaron. = Oni metis <strong>sur la tablon</strong> antaŭ mi manĝilaron.
-   - มีคนวางอุปกรณ์รับประทานอาหารตรงหน้าฉัน = มีคนวางอุปกรณ์รับประทานอาหารอยู่บนโต๊ะตรงหน้าฉัน</p></div></div>
+<div class="row p"><div lang="eo"><p>  La vera celo estas la grundo: Jakob enfosis ilin <strong>en la grundon</strong> sub la kverko.</p></div><div lang="th"><p>  ความหมายจริงคือใต้ดิน: Jakob enfosis ilin <strong>en la grundon</strong> sub la kverko.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Oni metis <strong>antaŭ mi</strong> manĝilaron. = Oni metis <strong>sur la tablon</strong> antaŭ mi manĝilaron.<ul><li>Oni metis antaŭ mi manĝilaron. = Oni metis sur la tablon antaŭ mi manĝilaron.</li></ul></li></ul></div><div lang="th"><ul><li>Oni metis <strong>antaŭ mi</strong> manĝilaron. = Oni metis <strong>sur la tablon</strong> antaŭ mi manĝilaron.<ul><li>มีคนวางอุปกรณ์รับประทานอาหารตรงหน้าฉัน = มีคนวางอุปกรณ์รับประทานอาหารอยู่บนโต๊ะตรงหน้าฉัน</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Tamen ne estus eraro diri sub la kverkon kaj antaŭ min, ĉar ankaŭ tiuj esprimoj povas esti rigardataj kiel celoj en tiuj frazoj.</p></div><div lang="th"><p>อย่างไรก็ตาม การพูดว่า sub la kverkon และ antaŭ min ก็ไม่ใช่สิ่งที่ผิด เพราะสำนวนเหล่านั้นสามารถมองให้มีความหมายอย่างนั้นได้</p></div></div>
 <div class="row p"><div lang="eo"><p>Lokaj prepozicioj estas ofte uzataj en figura senco. Io abstrakta, neloka, estas esprimata kvazaŭ loko. Ankaŭ tiam oni povas uzi direktan N-finaĵon por esprimi figuran direkton, ekz: Mi ŝanĝos ilian malĝojon <strong>en ĝojon</strong>.</p></div><div lang="th"><p>คำบุพบทสถานที่มักใช้ในความหมายของการเปรียบเปรย บางสิ่งที่เป็นนามธรรม ไม่ใช่สถานที่ ให้ความหมายราวกับว่าเป็นสถานที่ ดังนั้นในการให้ความหมายลักษณะนี้ยังสามารถใช้ตัวลงท้าย N แสดงทิศทางเพื่อแสดงทิศทางแบบเปรียบเปรยได้ เช่น: Mi ŝanĝos ilian malĝojon <strong>en ĝojon</strong>.</p></div></div>
 <div class="row p"><div lang="eo"><p>Kelkaj prepozicioj per si mem montras direkton: <a href="12-03-02_direktaj_prepozicioj.html">al, ĝis, el</a> kaj <a href="12-03-04_de.html">de</a>. Tiuj prepozicioj neniam montras pozicion. Post ili oni ne uzu N-finaĵon: al la urbo, ĝis la fino, el la lernejo, de la komenco.</p></div><div lang="th"><p>คำบุพบทบางคำแสดงทิศทางด้วยตัวของมันเอง เช่น: <a href="12-03-02_direktaj_prepozicioj.html">al, ĝis, el</a> และ <a href="12-03-04_de.html">de</a> ซึ่งคำบุพบทเหล่านี้ไม่แสดงตำแหน่งได้ ดังนั้นหลังจากคำบุพบทเหล่านี้ไม่สามารถใช้ตัวลงท้าย N ได้ ควรใช้: al la urbo, ĝis la fino, el la lernejo, de la komenco</p></div></div>
@@ -262,7 +218,7 @@ ien = ไปยังบางที่, ในบางที่</li></ul></div
 <div class="row item"><div lang="eo"><ul><li>nenie = en neniu loko →
 nenien = al neniu loko, en neniu direkto</li></ul></div><div lang="th"><ul><li>nenie = ไม่มีในสักที่ →
 nenien = ไม่มีไปยังสักที่, ไม่มีในสักทิศทาง</li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="aliaj-signifoj"></a>N por aliaj signifoj</h2></div><div lang="th"><h2>ตัวลงท้าย N ในความหมายอื่น</h2></div></div>
+<a id="aliaj-signifoj"></a><div class="row h2"><div lang="eo"><h2>N por aliaj signifoj</h2></div><div lang="th"><h2>ตัวลงท้าย N ในความหมายอื่น</h2></div></div>
 <div class="row p"><div lang="eo"><p>N-adjektoj kaj N-suplementoj montras plej ofte <a href="#mezuro">mezuron</a>, <a href="#tempopunkto">tempopunkton</a> aŭ <a href="#direkto">direkton</a>, sed iafoje tia N-frazparto montras alian rolon, por kiu oni normale uzas prepozicion:</p></div><div lang="th"><p>ส่วนขยายภาคแสดงที่ลงท้ายด้วย N และคำเติมเต็มที่ลงท้ายด้วย N มักจะแสดงถึง<a href="#mezuro">การวัดระยะ</a>, <a href="#tempopunkto">จุดเวลา</a> หรือ<a href="#direkto">ทิศทาง</a> แต่บางครั้งส่วนของประโยคที่ลงท้ายด้วย N ดังกล่าวจะแสดงอีกบทบาท ซึ่งโดยปกติจะใช้คำบุพบทแทน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi ridas <strong>je lia naiveco</strong>. = Mi ridas <strong>pro lia naiveco</strong>. =
 Mi ridas <strong>lian naivecon</strong>.<ul><li>Mi ridas je lia naiveco. = Mi ridas pro lia naiveco. = Mi ridas lian naivecon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi ridas <strong>je lia naiveco</strong>. = Mi ridas <strong>pro lia naiveco</strong>. =
@@ -271,54 +227,34 @@ Mi ridas <strong>lian naivecon</strong>.<ul><li>ฉันหัวเราะ�
 Neniam ŝi miros <strong>sian propran malaltiĝon</strong>.<ul><li>Neniam ŝi miros pri/pro sia propra malaltiĝo. → Neniam ŝi miros sian propran malaltiĝon.</li></ul></li></ul></div><div lang="th"><ul><li>Neniam ŝi miros <strong>pri/pro sia propra malaltiĝo</strong>. →
 Neniam ŝi miros <strong>sian propran malaltiĝon</strong>.<ul><li>เธอจะไม่มีวันแปลกใจเกี่ยวกับ/เนื่องจากความตกต่ำของเธอเอง → เธอจะไม่มีวันแปลกใจกับความเสื่อมถอยของเธอเอง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Teorie oni povas ĉiam anstataŭigi prepozicion per N, se la senco ne fariĝas malklara. Aparte ofte oni uzas N anstataŭ <a href="12-03-03_je.html">je</a>. La regulo pri klareco tamen preskaŭ ĉiam malebligas uzi N anstataŭ la demovaj prepozicioj <a href="12-03-04_de.html">de</a> kaj <a href="12-03-02_direktaj_prepozicioj.html">el</a>, ĉar N mem estas almova rolmontrilo. Iafoje oni tamen renkontas frazojn kiel: Ili eliris la buson. Tiam la N-finaĵo estas objekta: la buso estas objekto de la ago "eliri". Estas multe pli klare, kaj sekve rekomendinde, diri: Ili eliris el la buso.</p></div><div lang="th"><p>ตามทฤษฎี เราสามารถแทนที่คำบุพบทด้วยตัวลงท้าย N ได้ หากไม่ทำให้ความหมายไม่ชัดเจน โดยเฉพาะอย่างยิ่งมักใช้ตังลงท้าย N แทน <a href="12-03-03_je.html">je</a> แต่การทำให้เกิดความชัดเจนในประโยคทำให้ไม่สามารถใช้ตัวลงท้าย N แทนคำบุพบทการเคลื่อนที่ <a href="12-03-04_de.html">de</a> และ <a href="12-03-02_direktaj_prepozicioj.html">el</a> ได้ เนื่องจากตัวลงท้าย N เองเป็นตัวบอกบทบาทเคลื่อนที่ด้วยเช่นกัน อย่างไรก็ตาม บางครั้งคุณอาจเจอประโยคเช่น: Ili eliris la buson. ซึ่งตัวลงท้าย N นั้นทำหน้าที่เป็นกรรม: รถบัสเป็นกรรมของการกระทำ "eliri" (ออกจาก) แต่หากต้องการประโยคที่ชัดเจนกว่ามาก แนะนำให้ใช้: Ili eliris el la buso.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="propraj-nomoj"></a>Akuzativo kaj propraj nomoj</h2></div><div lang="th"><h2>กรรมการกและชื่อเฉพาะ</h2></div></div>
+<a id="propraj-nomoj"></a><div class="row h2"><div lang="eo"><h2>Akuzativo kaj propraj nomoj</h2></div><div lang="th"><h2>กรรมการกและชื่อเฉพาะ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe plene Esperantigitaj propraj nomoj oni uzas akuzativon tute laŭ la ĉi-antaŭe montritaj reguloj:</p></div><div lang="th"><p>ชื่อเฉพาะที่มีรูปแบบเป็นไปตามภาษาเอสเปรันโต เราสามารถใช้กรรมการกได้ตามรูปแบบดังต่อไปนี้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi vidis <strong>Karlon</strong>.<ul><li>Mi vidis Karlon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi vidis <strong>Karlon</strong>.<ul><li>ฉันเห็นคาร์ล</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Elizabeton</strong> mi renkontis hieraŭ en la urbo.<ul><li>Elizabeton mi renkontis hieraŭ en la urbo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Elizabeton</strong> mi renkontis hieraŭ en la urbo.<ul><li>ฉันพบกับเอลิซาเบธเมื่อวานนี้ในเมือง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Tokion</strong> ni tre ŝatas.<ul><li>Tokion ni tre ŝatas.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Tokion</strong> ni tre ŝatas.<ul><li>พวกเราชอบโตเกียวมาก</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ne-Esperantigitaj propraj nomoj povas aperi sen O-finaĵo. Ĉe tiaj nomoj oni ankaŭ povas forlasi N-finaĵon, eĉ se la frazrolo principe postulas tian finaĵon:</p></div><div lang="th"><p>ชื่อเฉพาะที่ไม่ได้เป็นไปตามรูปแบบของภาษาเอสเปอรันโตสามารถใช้ได้โดยไม่ต้องลงท้ายด้วย O ชื่อในรูปแบบนี้ คุณสามารถละเว้นการตัวลงท้ายด้วย N ได้ แม้ว่าตามหน้าที่ในประโยคจะต้องมีการลงท้ายก็ตาม:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni renkontis <strong>Zminska</strong>.<ul><li>Ni renkontis Zminska.</li></ul></li></ul></div><div lang="th"><ul><li>Ni renkontis <strong>Zminska</strong>.<ul><li>พวกเราได้พบกับ Zminska</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Pola nomo rolas kiel objekto, sed sen N-finaĵo.
-- Ŝi ludis <strong>la Prière d'une vierge</strong>.
-   - Ŝi ludis la Prière d'une vierge.</p></div><div lang="th"><p>  ชื่อในภาษาโปแลนด์ทำหน้าที่เป็นกรรม แต่ไม่มีตัวลงท้าย -N
-- Ŝi ludis <strong>la Prière d'une vierge</strong>.
-   - เธอเล่นเพลง Prière d'une vierge</p></div></div>
-<div class="row p"><div lang="eo"><p>  Franca nomo de muzikpeco rolas kiel objekto, sed ne havas N-finaĵon.
-- Li admiras <strong>Zamenhof</strong>.
-   - Li admiras Zamenhof.</p></div><div lang="th"><p>  ชื่อเพลงภาษาฝรั่งเศสทำหน้าที่เป็นกรรม แต่ไม่มีตัวลงท้าย -N
-- Li admiras <strong>Zamenhof</strong>.
-   - เขาชื่นชมซาเมนฮอฟ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Pola nomo rolas kiel objekto, sed sen N-finaĵo.</p></div><div lang="th"><p>  ชื่อในภาษาโปแลนด์ทำหน้าที่เป็นกรรม แต่ไม่มีตัวลงท้าย -N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi ludis <strong>la Prière d'une vierge</strong>.<ul><li>Ŝi ludis la Prière d'une vierge.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi ludis <strong>la Prière d'une vierge</strong>.<ul><li>เธอเล่นเพลง Prière d'une vierge</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Franca nomo de muzikpeco rolas kiel objekto, sed ne havas N-finaĵon.</p></div><div lang="th"><p>  ชื่อเพลงภาษาฝรั่งเศสทำหน้าที่เป็นกรรม แต่ไม่มีตัวลงท้าย -N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li admiras <strong>Zamenhof</strong>.<ul><li>Li admiras Zamenhof.</li></ul></li></ul></div><div lang="th"><ul><li>Li admiras <strong>Zamenhof</strong>.<ul><li>เขาชื่นชมซาเมนฮอฟ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La nomo Zamenhof rolas kiel objekto sen N-finaĵo.</p></div><div lang="th"><p>  ชื่อ Zamenhof ทำหน้าที่เป็นกรรมโดยไม่มีตัวลงท้าย -N</p></div></div>
 <div class="row p"><div lang="eo"><p>Se la nomo povas akcepti N-finaĵon (se ĝi finiĝas per vokalo), tiam oni ja kompreneble povas aldoni tian finaĵon. Oni ankaŭ povas almeti O-finaĵon al fremda nomo. Se oni uzas O-finaĵon, oni ankaŭ devas uzi N-finaĵon, se la frazrolo tion postulas. Oni ankaŭ povas antaŭmeti titolon aŭ similan esprimon, kiu povas ricevi N-finaĵon:</p></div><div lang="th"><p>หากชื่อต้องการใช้ตัวลงท้าย N (คือชื่อนั้นลงท้ายด้วยสระ) ก็สามารถเพิ่มการลงท้ายได้ คุณยังสามารถเพิ่มตัว O ที่ลงท้ายให้กับชื่อในภาษาต่างประเทศได้ หากคุณใช้ตัวลงท้าย O คุณจำเป็นต้องใช้ตัวลงท้าย N ด้วย หากเป็นไปตามบทบาทของประโยค และนอกจากนี้คำนำหน้าชื่อหรือคำในทำนองที่คล้ายกัน ซึ่งสามารถใช้ตัวลงท้าย N ได้เช่นกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi konas <strong>Anna</strong>?<ul><li>Ĉu vi konas Anna?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi konas <strong>Anna</strong>?<ul><li>คุณรู้จักอันนาไหม?</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La nomo Anna rolas objekte sen N-finaĵo.
-- Ĉu vi konas <strong>Annan</strong>?
-   - Ĉu vi konas Annan?</p></div><div lang="th"><p>  ชื่อ Anna มีบทบาทเป็นกรรม โดยไม่มีตัวลงท้าย -N
-- Ĉu vi konas <strong>Annan</strong>?
-   - คุณรู้จักอันนาไหม?</p></div></div>
-<div class="row p"><div lang="eo"><p>  La nomo Anna rolas objekte kun N-finaĵo.
-- Ĉu vi konas <strong>mian amikinon Anna</strong>?
-   - Ĉu vi konas mian amikinon Anna?</p></div><div lang="th"><p>  ชื่อ Anna มีบทบาทเป็นกรรม โดยมีตัวลงท้าย -N
-- Ĉu vi konas <strong>mian amikinon Anna</strong>?
-   - คุณรู้จักอันนาเพื่อนของฉันไหม</p></div></div>
-<div class="row p"><div lang="eo"><p>  Anna estas <a href="12-01_nominativo.html#nominacio">nominacio</a> de mian amikinon, kaj nepre ne havu N-finaĵon ĉi tie.
-- Li renkontis <strong>Vigdís Finnbogadóttir</strong>.
-   - Li renkontis Vigdís Finnbogadóttir.</p></div><div lang="th"><p>  Anna คือ<a href="12-01_nominativo.html#nominacio">คำเรียกชื่อ</a>ของ mian amikinon และไม่จำเป็นต้องมีตัวลงท้าย N
-- Li renkontis <strong>Vigdís Finnbogadóttir</strong>.
-   - เขาได้พบกับ Vigdís Finnbogadóttir</p></div></div>
-<div class="row p"><div lang="eo"><p>  La Islanda nomo <em>Vigdís Finnbogadóttir</em> rolas objekte sen Esperantaj finaĵoj.
-- Li renkontis <strong>Vigdíson Finnbogadóttir</strong>.
-   - Li renkontis Vigdíson Finnbogadóttir.</p></div><div lang="th"><p>  ชื่อภาษาไอซ์แลนด์ <em>Vigdís Finnbogadóttir</em> ทำหน้าที่เป็นกรรมโดยไม่ต้องมีตัวลงท้ายตามภาษาเอสเปรันโต
-- Li renkontis <strong>Vigdíson Finnbogadóttir</strong>.
-   - เขาได้พบกับ Vigdís Finnbogadóttir</p></div></div>
-<div class="row p"><div lang="eo"><p>  La antaŭnomo havas O-finaĵon kaj N-finaĵon. Ofte oni Esperantigas nur la antaŭnomon de persono, aŭ aldonas O-finaĵon al la ne-Esperantigita formo de la antaŭnomo, sed lasas eventualan postan nomon en origina formo sen Esperanta finaĵo. N-finaĵon oni tiam uzas nur ĉe la antaŭnomo. Tio tamen ne estas regulo, nur kutimo. (Oni ankaŭ povas skribi <em>Vigdís</em>-on kun dividostreko.)
-- Li renkontis <strong>prezidanton Vigdís Finnbogadóttir</strong>.
-   - Li renkontis prezidanton Vigdís Finnbogadóttir.</p></div><div lang="th"><p>  ชื่อจริงที่มีตัวลงท้าย O และ N บ่อยครั้งที่เราจะทำให้ชื่อจริงนั้นเป็นไปตามหลักภาษาเอสเปรันโต หรืออาจเพิ่มตัวลงท้าย O กับชื่อจริงที่ไม่เป็นไปตามหลักภาษาเอสเปรันโตนั้นแทน แต่นามสกุลหรือชื่อที่อยู่ข้างหลังจะยังคงอยู่ในรูปแบบดั้งเดิมโดยไม่มีการลงท้ายใด ๆ ตัวลงท้าย -N จะใช้เฉพาะกับชื่อจริงเท่านั้น อย่างไรก็ตามนี่ไม่ใช่กฎ แต่เป็นเพียงธรรมเนียมเท่านั้น (อีกรูปแบบหนึ่ง เราสามารถเขียน <em>Vigdís</em>-on โดยมีเครื่องหมายขีดคั่นได้)
-- Li renkontis <strong>prezidanton Vigdís Finnbogadóttir</strong>.
-   - เขาได้พบกับประธานาธิบดี Vigdís Finnbogadóttir</p></div></div>
+<div class="row p"><div lang="eo"><p>  La nomo Anna rolas objekte sen N-finaĵo.</p></div><div lang="th"><p>  ชื่อ Anna มีบทบาทเป็นกรรม โดยไม่มีตัวลงท้าย -N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉu vi konas <strong>Annan</strong>?<ul><li>Ĉu vi konas Annan?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi konas <strong>Annan</strong>?<ul><li>คุณรู้จักอันนาไหม?</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La nomo Anna rolas objekte kun N-finaĵo.</p></div><div lang="th"><p>  ชื่อ Anna มีบทบาทเป็นกรรม โดยมีตัวลงท้าย -N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉu vi konas <strong>mian amikinon Anna</strong>?<ul><li>Ĉu vi konas mian amikinon Anna?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi konas <strong>mian amikinon Anna</strong>?<ul><li>คุณรู้จักอันนาเพื่อนของฉันไหม</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Anna estas <a href="12-01_nominativo.html#nominacio">nominacio</a> de mian amikinon, kaj nepre ne havu N-finaĵon ĉi tie.</p></div><div lang="th"><p>  Anna คือ<a href="12-01_nominativo.html#nominacio">คำเรียกชื่อ</a>ของ mian amikinon และไม่จำเป็นต้องมีตัวลงท้าย N</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li renkontis <strong>Vigdís Finnbogadóttir</strong>.<ul><li>Li renkontis Vigdís Finnbogadóttir.</li></ul></li></ul></div><div lang="th"><ul><li>Li renkontis <strong>Vigdís Finnbogadóttir</strong>.<ul><li>เขาได้พบกับ Vigdís Finnbogadóttir</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La Islanda nomo <em>Vigdís Finnbogadóttir</em> rolas objekte sen Esperantaj finaĵoj.</p></div><div lang="th"><p>  ชื่อภาษาไอซ์แลนด์ <em>Vigdís Finnbogadóttir</em> ทำหน้าที่เป็นกรรมโดยไม่ต้องมีตัวลงท้ายตามภาษาเอสเปรันโต</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li renkontis <strong>Vigdíson Finnbogadóttir</strong>.<ul><li>Li renkontis Vigdíson Finnbogadóttir.</li></ul></li></ul></div><div lang="th"><ul><li>Li renkontis <strong>Vigdíson Finnbogadóttir</strong>.<ul><li>เขาได้พบกับ Vigdís Finnbogadóttir</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La antaŭnomo havas O-finaĵon kaj N-finaĵon. Ofte oni Esperantigas nur la antaŭnomon de persono, aŭ aldonas O-finaĵon al la ne-Esperantigita formo de la antaŭnomo, sed lasas eventualan postan nomon en origina formo sen Esperanta finaĵo. N-finaĵon oni tiam uzas nur ĉe la antaŭnomo. Tio tamen ne estas regulo, nur kutimo. (Oni ankaŭ povas skribi <em>Vigdís</em>-on kun dividostreko.)</p></div><div lang="th"><p>  ชื่อจริงที่มีตัวลงท้าย O และ N บ่อยครั้งที่เราจะทำให้ชื่อจริงนั้นเป็นไปตามหลักภาษาเอสเปรันโต หรืออาจเพิ่มตัวลงท้าย O กับชื่อจริงที่ไม่เป็นไปตามหลักภาษาเอสเปรันโตนั้นแทน แต่นามสกุลหรือชื่อที่อยู่ข้างหลังจะยังคงอยู่ในรูปแบบดั้งเดิมโดยไม่มีการลงท้ายใด ๆ ตัวลงท้าย -N จะใช้เฉพาะกับชื่อจริงเท่านั้น อย่างไรก็ตามนี่ไม่ใช่กฎ แต่เป็นเพียงธรรมเนียมเท่านั้น (อีกรูปแบบหนึ่ง เราสามารถเขียน <em>Vigdís</em>-on โดยมีเครื่องหมายขีดคั่นได้)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li renkontis <strong>prezidanton Vigdís Finnbogadóttir</strong>.<ul><li>Li renkontis prezidanton Vigdís Finnbogadóttir.</li></ul></li></ul></div><div lang="th"><ul><li>Li renkontis <strong>prezidanton Vigdís Finnbogadóttir</strong>.<ul><li>เขาได้พบกับประธานาธิบดี Vigdís Finnbogadóttir</li></ul></li></ul></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="12-01_nominativo.html">← <span lang="eo">12.1 Nominativo</span><span lang="th">12.1 กรรตุการก</span></a><a rel="next" href="12-03_prepozicioj.html"><span lang="eo">12.3 Prepozicioj</span><span lang="th">12.3 คำบุพบท</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

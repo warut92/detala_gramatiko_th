@@ -42,4 +42,4 @@
 - [28 การสร้างคำ](28_vortfarado.md)
 - [29 ปัจจัย](29_sufiksoj.md)
 - [30 อุปสรรค](30_prefiksoj.md)
-- [31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย](31_afiksecaj_elementoj.md)
+- [31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม](31_afiksecaj_elementoj.md)

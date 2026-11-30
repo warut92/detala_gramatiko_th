@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>18 Demandoj kaj respondoj · 18 การถามและการตอบ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,13 +65,13 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>18 Demandoj kaj respondoj</h1></div><div lang="th"><h1>18 การถามและการตอบ</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/demandoj_kaj_respondoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/demandoj_kaj_respondoj</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/demandoj_kaj_respondoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/demandoj_kaj_respondoj</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="ki-demandoj"></a>KI-demandoj</h2></div><div lang="th"><h2>คำถาม KI-</h2></div></div>
+<a id="ki-demandoj"></a><div class="row h2"><div lang="eo"><h2>KI-demandoj</h2></div><div lang="th"><h2>คำถาม KI-</h2></div></div>
 <div class="row p"><div lang="eo"><p>KI-demandoj estas farataj per <a href="13_tabelvortoj.html#tabelvortoj-ki">tabelvortoj je KI</a>. Demanda KI-vorto reprezentas informon, kiun oni serĉas.</p></div><div lang="th"><p>คำถาม KI- สร้างด้วย<a href="13_tabelvortoj.html#tabelvortoj-ki">คำตารางที่ขึ้นต้นด้วย KI</a> คำที่ขึ้นต้นด้วย KI- ที่ใช้ถามจะแทนข้อมูลที่ต้องการรู้</p></div></div>
 <div class="row p"><div lang="eo"><p>La KI-vorto normale staras komence de la demanda frazo:</p></div><div lang="th"><p>ตามปกติคำที่ขึ้นต้นด้วย KI- จะอยู่ต้นประโยคคำถาม:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kion</strong> vi volas? —
@@ -76,7 +89,7 @@ Mi deziras malmultekostan manĝon!<ul><li>คุณอยากได้อา�
 Morgaŭ!<ul><li>Kiam do? — Morgaŭ!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kiam</strong> do? —
 Morgaŭ!<ul><li>แล้วเมื่อไรล่ะ? — พรุ่งนี้!</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Oni uzas KI-vortojn ankaŭ en <a href="25_subfrazoj.html#demandaj-subfrazoj">demandaj subfrazoj</a>: Ŝi demandis, <strong>kion</strong> mi volas.</p></div><div lang="th"><p>คำที่ขึ้นต้นด้วย KI- ใช้ใน<a href="25_subfrazoj.html#demandaj-subfrazoj">อนุประโยคคำถาม</a>ได้ด้วย: Ŝi demandis, <strong>kion</strong> mi volas.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="chu-demandoj"></a>Ĉu-demandoj</h2></div><div lang="th"><h2>คำถาม Ĉu</h2></div></div>
+<a id="chu-demandoj"></a><div class="row h2"><div lang="eo"><h2>Ĉu-demandoj</h2></div><div lang="th"><h2>คำถาม Ĉu</h2></div></div>
 <div class="row p"><div lang="eo"><p>Ĉu-demandoj estas farataj per la demandvorto ĉu. Ĉu-demando serĉas konfirmon pri la ĝusteco de la tuta frazo. La respondo estas normale <a href="#respondvortoj">jes aŭ ne</a>.</p></div><div lang="th"><p>คำถาม Ĉu สร้างด้วยคำถาม ĉu คำถาม Ĉu ต้องการการยืนยันว่าทั้งประโยคถูกต้องหรือไม่ ตามปกติคำตอบคือ <a href="#respondvortoj">jes หรือ ne</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉu staras normale komence de la demanda frazo:</p></div><div lang="th"><p>ตามปกติ Ĉu จะอยู่ต้นประโยคคำถาม:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ĉu</strong> vi komprenas min? —
@@ -110,19 +123,19 @@ Neniu el ili! Ambaŭ!<ul><li>Ĉu li aŭ ŝi? — Ŝi! Li! Iu ajn el ili! Neniu e
 Li!
 Iu ajn el ili!
 Neniu el ili! Ambaŭ!<ul><li>เขาหรือเธอ? — เธอ! เขา! คนไหนก็ได้! ไม่ใช่ทั้งสองคน! ทั้งสองคน!</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="respondvortoj"></a>Respondvortoj</h2></div><div lang="th"><h2>คำที่ใช้ตอบ</h2></div></div>
+<a id="respondvortoj"></a><div class="row h2"><div lang="eo"><h2>Respondvortoj</h2></div><div lang="th"><h2>คำที่ใช้ตอบ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Por respondi al ĉu-demandoj oni povas simple eldiri frazon (plenan aŭ mallongigitan), kiu donas respondon al la demando:</p></div><div lang="th"><p>เพื่อตอบคำถาม ĉu อาจพูดประโยค (เต็มหรือย่อ) ที่ให้คำตอบต่อคำถามก็ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi amas min? — <strong>Mi amas vin!</strong><ul><li>Ĉu vi amas min? — Mi amas vin!</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi amas min? — <strong>Mi amas vin!</strong><ul><li>คุณรักฉันไหม? — ฉันรักคุณ!</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kaj ĉu vi longe lernis? — <strong>Ho, mi lernis ne malpli ol tri jarojn.</strong><ul><li>Kaj ĉu vi longe lernis? — Ho, mi lernis ne malpli ol tri jarojn.</li></ul></li></ul></div><div lang="th"><ul><li>Kaj ĉu vi longe lernis? — <strong>Ho, mi lernis ne malpli ol tri jarojn.</strong><ul><li>แล้วคุณเรียนมานานไหม? — โอ้ ฉันเรียนมาไม่น้อยกว่าสามปี</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Sed normale oni uzas la respondvortojn jes kaj ne. Tia respondvorto estas kiel tuta frazo per si mem. Ofte oni tamen post la respondvorto aldonas tutan respondan frazon aŭ parton de tia frazo por plia klareco.</p></div><div lang="th"><p>แต่ตามปกติจะใช้คำที่ใช้ตอบ jes และ ne คำที่ใช้ตอบแบบนี้เป็นเหมือนประโยคทั้งประโยคในตัวเอง อย่างไรก็ตาม บ่อยครั้งหลังคำที่ใช้ตอบจะเติมประโยคคำตอบเต็มหรือบางส่วนของประโยคนั้นเพื่อให้ชัดเจนยิ่งขึ้น</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="respondvorto-jes"></a>Jes</h3></div><div lang="th"><h3>Jes</h3></div></div>
+<a id="respondvorto-jes"></a><div class="row h3"><div lang="eo"><h3>Jes</h3></div><div lang="th"><h3>Jes</h3></div></div>
 <div class="row p"><div lang="eo"><p>La respondvorto jes donas <strong>pozitivan</strong> respondon:</p></div><div lang="th"><p>คำที่ใช้ตอบ jes ให้คำตอบ<strong>เชิงบวก</strong>:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>— Ĉu vi volas kafon? — <strong>Jes</strong>! (= Mi volas kafon.)<ul><li>— Ĉu vi volas kafon? — Jes! (= Mi volas kafon.)</li></ul></li></ul></div><div lang="th"><ul><li>— Ĉu vi volas kafon? — <strong>Jes</strong>! (= Mi volas kafon.)<ul><li>— คุณจะเอากาแฟไหม? — ใช่! (= ฉันเอากาแฟ)</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>— Ĉu vi ion deziras? — <strong>Jes</strong>! (= Mi ion deziras.)<ul><li>— Ĉu vi ion deziras? — Jes! (= Mi ion deziras.)</li></ul></li></ul></div><div lang="th"><ul><li>— Ĉu vi ion deziras? — <strong>Jes</strong>! (= Mi ion deziras.)<ul><li>— คุณต้องการอะไรไหม? — ใช่! (= ฉันต้องการบางอย่าง)</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu la Universala Kongreso estos en Eŭropo ĉi-jare? — Mi pensas, ke <strong>jes</strong>! = Mi pensas, ke ĝi ja estos en Eŭropo ĉi-jare!<ul><li>Ĉu la Universala Kongreso estos en Eŭropo ĉi-jare? — Mi pensas, ke jes! = Mi pensas, ke ĝi ja estos en Eŭropo ĉi-jare!</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu la Universala Kongreso estos en Eŭropo ĉi-jare? — Mi pensas, ke <strong>jes</strong>! = Mi pensas, ke ĝi ja estos en Eŭropo ĉi-jare!<ul><li>การประชุมสากลปีนี้จะจัดที่ยุโรปหรือเปล่า? — ฉันคิดว่าใช่! = ฉันคิดว่าปีนี้จะจัดที่ยุโรปจริง ๆ!</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La respondvorto jes anstataŭas la tutan respondan subfrazon (krom la enkonduka ke).</p></div><div lang="th"><p>  คำที่ใช้ตอบ jes แทนอนุประโยคคำตอบทั้งหมด (ยกเว้น ke ที่นำหน้า)</p></div></div>
 <div class="row p"><div lang="eo"><p>Oni ne uzu jes ene de frazo por emfazi la verecon de io. Por tio oni uzu la vorteton ja. Ne diru: Tiu ĉi suko ne estas dolĉa, dum tiu alia <strong>jes</strong> estas. Diru: Tiu ĉi suko ne estas dolĉa, dum tiu alia <strong>ja</strong> estas.</p></div><div lang="th"><p>ไม่ควรใช้ jes ภายในประโยคเพื่อเน้นความจริงของบางสิ่ง สำหรับกรณีนั้นควรใช้จุลศัพท์ ja อย่าพูดว่า: Tiu ĉi suko ne estas dolĉa, dum tiu alia <strong>jes</strong> estas. ให้พูดว่า: Tiu ĉi suko ne estas dolĉa, dum tiu alia <strong>ja</strong> estas. (น้ำผลไม้นี้ไม่หวาน ส่วนอีกอันหวานจริง ๆ)</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="respondvorto-ne"></a>Ne</h3></div><div lang="th"><h3>Ne</h3></div></div>
+<a id="respondvorto-ne"></a><div class="row h3"><div lang="eo"><h3>Ne</h3></div><div lang="th"><h3>Ne</h3></div></div>
 <div class="row p"><div lang="eo"><p>La respondvorto ne donas <strong>negativan</strong> respondon:</p></div><div lang="th"><p>คำที่ใช้ตอบ ne ให้คำตอบ<strong>เชิงลบ</strong>:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>— Ĉu vi volas kafon? — <strong>Ne</strong>! (= Mi ne volas kafon.)<ul><li>— Ĉu vi volas kafon? — Ne! (= Mi ne volas kafon.)</li></ul></li></ul></div><div lang="th"><ul><li>— Ĉu vi volas kafon? — <strong>Ne</strong>! (= Mi ne volas kafon.)<ul><li>— คุณจะเอากาแฟไหม? — ไม่! (= ฉันไม่เอากาแฟ)</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>— Ĉu vi ion deziras? — <strong>Ne</strong>! (= Mi nenion deziras.)<ul><li>— Ĉu vi ion deziras? — Ne! (= Mi nenion deziras.)</li></ul></li></ul></div><div lang="th"><ul><li>— Ĉu vi ion deziras? — <strong>Ne</strong>! (= Mi nenion deziras.)<ul><li>— คุณต้องการอะไรไหม? — ไม่! (= ฉันไม่ต้องการอะไรเลย)</li></ul></li></ul></div></div>
@@ -130,11 +143,8 @@ Neniu el ili! Ambaŭ!<ul><li>เขาหรือเธอ? — เธอ! เ�
 <div class="row item"><div lang="eo"><ul><li>Ha, ĉu efektive la malgranda Kay mortis? La rozoj estis sub la tero, kaj ili diras, ke <strong>ne</strong>! = ...ili diras, ke li ne mortis.<ul><li>Ha, ĉu efektive la malgranda Kay mortis? La rozoj estis sub la tero, kaj ili diras, ke ne! = ...ili diras, ke li ne mortis.</li></ul></li></ul></div><div lang="th"><ul><li>Ha, ĉu efektive la malgranda Kay mortis? La rozoj estis sub la tero, kaj ili diras, ke <strong>ne</strong>! = ...ili diras, ke li ne mortis.<ul><li>โอ้ เคย์ตัวน้อยตายไปแล้วจริง ๆ หรือ? ดอกกุหลาบอยู่ใต้ดิน และพวกมันบอกว่าไม่! = ...พวกมันบอกว่าเขาไม่ได้ตาย</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Oni atentu pri la diferenco inter <a href="17_negacio.html">ne kiel nea vorto ene de frazo</a>, kaj ne kiel respondvorto:</p></div><div lang="th"><p>ควรสังเกตความแตกต่างระหว่าง <a href="17_negacio.html">ne ที่เป็นคำปฏิเสธภายในประโยค</a> กับ ne ที่เป็นคำที่ใช้ตอบ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ne venu ĉi tien! = Mi volas, ke vi ne venu ĉi tien.<ul><li>Ne venu ĉi tien! = Mi volas, ke vi ne venu ĉi tien.</li></ul></li></ul></div><div lang="th"><ul><li>Ne venu ĉi tien! = Mi volas, ke vi ne venu ĉi tien.<ul><li>อย่ามาที่นี่! = ฉันต้องการให้คุณไม่มาที่นี่</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ne neas la predikaton.
-- Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.
-   - Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.</p></div><div lang="th"><p>  Ne ปฏิเสธภาคแสดง
-- Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.
-   - ไม่ มาที่นี่สิ! = ไม่! ฉันต้องการให้คุณมาที่นี่จริง ๆ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ne neas la predikaton.</p></div><div lang="th"><p>  Ne ปฏิเสธภาคแสดง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.<ul><li>Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.</li></ul></li></ul></div><div lang="th"><ul><li>Ne, venu ĉi tien! = Ne! Mi ja volas, ke vi venu ĉi tien.<ul><li>ไม่ มาที่นี่สิ! = ไม่! ฉันต้องการให้คุณมาที่นี่จริง ๆ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ne estas respondvorto, kaj rolas pli-malpli kiel tuta frazo per si mem.</p></div><div lang="th"><p>  Ne เป็นคำที่ใช้ตอบ และทำหน้าที่เกือบเหมือนประโยคทั้งประโยคในตัวเอง</p></div></div>
 <div class="row p"><div lang="eo"><p>Se tuj post responda ne sekvas frazo, kiu komenciĝas per verbo, oni devas elparoli kun klara paŭzo post ne por eviti miskomprenon.</p></div><div lang="th"><p>ถ้าหลัง ne ที่ใช้ตอบตามด้วยประโยคที่ขึ้นต้นด้วยกริยาทันที เวลาพูดต้องหยุดเว้นจังหวะให้ชัดเจนหลัง ne เพื่อป้องกันความเข้าใจผิด</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Jes kaj ne ĉe neaj demandoj</h3></div><div lang="th"><h3>Jes และ ne กับคำถามเชิงปฏิเสธ</h3></div></div>
@@ -154,7 +164,8 @@ Neniu el ili! Ambaŭ!<ul><li>เขาหรือเธอ? — เธอ! เ�
 <div class="row p"><div lang="eo"><p>Ambaŭ sistemoj respondi al neaj demandoj, estas logikaj, sed en malsamaj manieroj. Estus bone, se nur unu sistemo ekzistus en Esperanto. Principe oni povas rekomendi la okcidentan sistemon, ĉar ĝi estas ĝis nun la pli ofte uzata, kaj klare la pli ofta ĉe Zamenhof. Sed ŝajnas, ke ne estas eble atingi tute unuecan uzon de unu sola sistemo. Ambaŭ uzoj estas hejmaj en la lingvo. Oni tial estu singarda pri respondado al negativaj demandoj. Oni prefere aldonu klaran respondfrazon por ne riski miskomprenon.</p></div><div lang="th"><p>ระบบการตอบคำถามเชิงปฏิเสธทั้งสองแบบล้วนมีเหตุผล แต่ในลักษณะที่ต่างกัน จะดีถ้าในภาษาเอสเปรันโตมีเพียงระบบเดียว โดยหลักการแล้วอาจแนะนำระบบตะวันตก เพราะจนถึงปัจจุบันเป็นระบบที่ใช้บ่อยกว่า และซาเมนฮอฟก็ใช้บ่อยกว่าอย่างชัดเจน แต่ดูเหมือนว่าไม่อาจทำให้ทุกคนใช้ระบบเดียวอย่างเป็นเอกภาพได้ ทั้งสองแบบเป็นการใช้ที่มีอยู่ในภาษามาแต่เดิม ดังนั้นจึงควรระมัดระวังเมื่อตอบคำถามเชิงปฏิเสธ ควรเติมประโยคคำตอบที่ชัดเจนเพื่อไม่ให้เสี่ยงต่อความเข้าใจผิด</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="17_negacio.html">← <span lang="eo">17 Negacio</span><span lang="th">17 การปฏิเสธ</span></a><a rel="next" href="19_nombraj_vortoj.html"><span lang="eo">19 Nombraj vortoj</span><span lang="th">19 คำศัพท์บอกจำนวน</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

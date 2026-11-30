@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12.3.5 Da · 12.3.5 Da – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,13 +65,13 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>12.3.5 Da</h1></div><div lang="th"><h1>12.3.5 Da</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/da" target="_blank" rel="noopener">https://lernu.net/gramatiko/da</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/da" target="_blank" rel="noopener">https://lernu.net/gramatiko/da</a></p></div></div>
-<div class="row p"><div lang="eo"><p><a id="da-tabelo"></a>La prepozicio da ligas kvantan esprimon al substantiva frazparto, kiu montras ion "substancecan" (ion nelimigitan kaj nedifinitan):</p></div><div lang="th"><p>คำบุพบท da เชื่อมต่อคำขยายความเชิงปริมาณไปยังส่วนที่เป็น"เนื้อความ"ของประโยค ที่แสดงบางอย่างที่เกียวข้องกับ"เนื้อความ"นั้น (บางอย่างที่ไม่จำกัดขอบเขต และยังไม่ระบุเฉพาะเจาะจง):</p></div></div>
+<a id="da-tabelo"></a><div class="row p"><div lang="eo"><p>La prepozicio da ligas kvantan esprimon al substantiva frazparto, kiu montras ion "substancecan" (ion nelimigitan kaj nedifinitan):</p></div><div lang="th"><p>คำบุพบท da เชื่อมต่อคำขยายความเชิงปริมาณไปยังส่วนที่เป็น"เนื้อความ"ของประโยค ที่แสดงบางอย่างที่เกียวข้องกับ"เนื้อความ"นั้น (บางอย่างที่ไม่จำกัดขอบเขต และยังไม่ระบุเฉพาะเจาะจง):</p></div></div>
 <div class="row table"><div lang="eo"><div class="scroll"><table><thead><tr><th>kvanto</th><th></th><th>"substanco"</th></tr></thead><tbody><tr><td>unu kilogramo</td><td>da</td><td>pano</td></tr><tr><td>litro</td><td>da</td><td>lakto</td></tr><tr><td>skatolo</td><td>da</td><td>rizo</td></tr><tr><td>amason</td><td>da</td><td>komencantoj</td></tr><tr><td>du milionoj</td><td>da</td><td>rubloj</td></tr><tr><td>iom</td><td>da</td><td>valizoj</td></tr><tr><td>tiom</td><td>da</td><td>feliĉo</td></tr><tr><td>multe</td><td>da</td><td>problemoj</td></tr></tbody></table></div></div><div lang="th"><div class="scroll"><table><thead><tr><th>ปริมาณ</th><th></th><th>"เนื้อความ"</th></tr></thead><tbody><tr><td>unu kilogramo</td><td>da</td><td>pano</td></tr><tr><td>litro</td><td>da</td><td>lakto</td></tr><tr><td>skatolo</td><td>da</td><td>rizo</td></tr><tr><td>amason</td><td>da</td><td>komencantoj</td></tr><tr><td>du milionoj</td><td>da</td><td>rubloj</td></tr><tr><td>iom</td><td>da</td><td>valizoj</td></tr><tr><td>tiom</td><td>da</td><td>feliĉo</td></tr><tr><td>multe</td><td>da</td><td>problemoj</td></tr></tbody></table></div></div></div>
 <div class="row p"><div lang="eo"><p>La kvanta esprimo montras, kiom estas. Ĝi estas substantiva frazparto, kvanta adverbo aŭ kvanta adverbeca vorteto.</p></div><div lang="th"><p>สำนวนบอกปริมาณแสดงว่ามีมากน้อยเพียงใด อาจเป็นส่วนประโยคที่เป็นคำนาม กริยาวิเศษณ์บอกปริมาณ หรือจุลศัพท์ที่ทำหน้าที่อย่างกริยาวิเศษณ์บอกปริมาณ</p></div></div>
 <div class="row p"><div lang="eo"><p>La "substanceca" esprimo montras, el kio konsistas la kvanto:</p></div><div lang="th"><p>คำขยาย "ของเนื้อความ" แสดงให้เห็นว่าปริมาณประกอบไปด้วย:</p></div></div>
@@ -76,45 +89,30 @@
 <div class="row p"><div lang="eo"><p><a href="19_nombraj_vortoj.html#substantivaj-nombrovortoj">Substantivaj nombrovortoj</a> kiel miliono, miliardo, deko kaj cento tamen bezonas da:</p></div><div lang="th"><p><a href="19_nombraj_vortoj.html#substantivaj-nombrovortoj">คำแสดงจำนวนที่เป็นคำนาม</a> เช่น miliono, miliardo, deko และ cento ต้องใช้คำ da คู่กัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tiu ĉi urbo havas milionon <strong>da loĝantoj</strong>.<ul><li>Tiu ĉi urbo havas milionon da loĝantoj.</li></ul></li></ul></div><div lang="th"><ul><li>Tiu ĉi urbo havas milionon <strong>da loĝantoj</strong>.<ul><li>เมืองนี้มีผู้อาศัยอยู่หนึ่งล้านคน.</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>En la kesto estas cento <strong>da pomoj</strong>.<ul><li>En la kesto estas cento da pomoj.</li></ul></li></ul></div><div lang="th"><ul><li>En la kesto estas cento <strong>da pomoj</strong>.<ul><li>ในกล่องนี้มีแอปเปิ้ลอยู่หนึ่งร้อยผล.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>Normale da-esprimo staras tuj post sia kvantesprimo, sed okaze da-esprimo staras sola. Tiam normale la kvantesprimo troviĝas en alia loko de la frazo (nekutima vortordo). Iafoje tamen la kvanta vorto estas subkomprenata:</p></div><div lang="th"><p>โดยทั่วไปแล้ว คำขยาย da สามารถพบได้ทันทีหลังจากคำขยายบอกปริมาณ, แต่ในบางกรณ๊ คำขยาย da ปรากฎอยู่เดี่ยวๆ. หลังจากนั้น, โดยทั่วไป, คำขยายบอกปริมาณสามารถพบได้ในที่อื่นในประโยค (เนื่องจากเกิดการเรียงคำแบบไม่ปกติ). คำบอกปริมาณ, อย่างไรก็ตาม, สามารถทำความเข้าใจได้จากบริบทของข้อความ:</p></div></div>
+<div class="row p"><div lang="eo"><p>Normale da-esprimo staras tuj post sia kvantesprimo, sed okaze da-esprimo staras sola. Tiam normale la kvantesprimo troviĝas en alia loko de la frazo (nekutima vortordo). Iafoje tamen la kvanta vorto estas subkomprenata:</p></div><div lang="th"><p>โดยทั่วไปแล้ว คำขยาย da สามารถพบได้ทันทีหลังจากคำขยายบอกปริมาณ, แต่ในบางกรณ คำขยาย da ปรากฏอยู่เดี่ยวๆ. หลังจากนั้น, โดยทั่วไป, คำขยายบอกปริมาณสามารถพบได้ในที่อื่นในประโยค (เนื่องจากเกิดการเรียงคำแบบไม่ปกติ). คำบอกปริมาณ, อย่างไรก็ตาม, สามารถทำความเข้าใจได้จากบริบทของข้อความ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Da ŝafoj kaj bovoj</strong> li havis multe. = Li havis multe <strong>da ŝafoj kaj bovoj</strong>.<ul><li>Da ŝafoj kaj bovoj li havis multe.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Da ŝafoj kaj bovoj</strong> li havis multe. = Li havis multe <strong>da ŝafoj kaj bovoj</strong>.<ul><li>เขามีแกะในปศุสัตว์มากมายมหาศาล.</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Da pulvo</strong> ni havas kiom vi volas. = Ni havas tiom <strong>da pulvo</strong>, kiom vi volas.<ul><li>Da pulvo ni havas kiom vi volas.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Da pulvo</strong> ni havas kiom vi volas. = Ni havas tiom <strong>da pulvo</strong>, kiom vi volas.<ul><li>เรามีแป้งฝุ่นมากเท่าที่คุณต้องการ.</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="nn"></a>Ne uzu N-finaĵon post da</h2></div><div lang="th"><h2>ไม่ควรใช้ตัวลงท้าย N หลัง da</h2></div></div>
+<a id="nn"></a><div class="row h2"><div lang="eo"><h2>Ne uzu N-finaĵon post da</h2></div><div lang="th"><h2>ไม่ควรใช้ตัวลงท้าย N หลัง da</h2></div></div>
 <div class="row p"><div lang="eo"><p>Post la prepozicio da oni neniam uzu N-finaĵon. Substanceca da-esprimo neniam estas mem objekto. La kvanta esprimo antaŭ da tamen povas esti objekto: Li portas multon <strong>da valizoj</strong>.</p></div><div lang="th"><p>หลังคำบุพบท da ไม่ควรใช้ตัวลงท้าย N คำที่แสดงถึงสสารในสำนวน da จะไม่สามารถเป็นกรรมได้ อย่างไรก็ตาม วลีที่เกี่ยวกับปริมาณที่อยู่ก่อนคำ da สามารถเป็นกรรมได้: Li portas multon <strong>da valizoj</strong>. (เขาเอากระเป๋าเดินทางมามากมาย)</p></div></div>
 <div class="row p"><div lang="eo"><p>Sed la kvanta esprimo ofte estas kvanta adverbo aŭ kvanta adverbeca vorteto, kiu ne povas ricevi objektan N-finaĵon, eĉ kiam ĝi rolas kiel objekto:</p></div><div lang="th"><p>แต่วลีที่เกี่ยวกับปริมาณมักเป็นกริยาวิเศษณ์ที่เกี่ยวกับปริมาณหรือคำจุลศัพท์กริยาวิเศษณ์เชิงปริมาณซึ่งไม่สามารถตัวลงท้ายกรรม N ได้ แม้ว่าจะทำหน้าที่เป็นกรรมก็ตาม:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La riĉulo havas multe <strong>da mono</strong>. = La riĉulo havas multon <strong>da mono</strong>.<ul><li>La riĉulo havas multe da mono.</li></ul></li></ul></div><div lang="th"><ul><li>La riĉulo havas multe <strong>da mono</strong>. = La riĉulo havas multon <strong>da mono</strong>.<ul><li>คนรวยมีเงินมากมายมหาศาล.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Nepre ne: La riĉulo havas multe da mono<strong>n</strong>.
-- Kiom <strong>da pano</strong> vi volas? = Kiel grandan kvanton <strong>da pano</strong> vi volas?
-   - Kiom da pano vi volas? = Kiel grandan kvanton da pano vi volas?</p></div><div lang="th"><p>  จะไม่ใช่: La riĉulo havas multe da mono<strong>n</strong>.
-- Kiom <strong>da pano</strong> vi volas? = Kiel grandan kvanton <strong>da pano</strong> vi volas?
-   - คุณต้องการขนมปังมากแค่ไหน?=คุณต้องการขนมปังปริมาณเท่าใด?</p></div></div>
+<div class="row p"><div lang="eo"><p>  Nepre ne: La riĉulo havas multe da mono<strong>n</strong>.</p></div><div lang="th"><p>  จะไม่ใช่: La riĉulo havas multe da mono<strong>n</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Kiom <strong>da pano</strong> vi volas? = Kiel grandan kvanton <strong>da pano</strong> vi volas?<ul><li>Kiom da pano vi volas? = Kiel grandan kvanton da pano vi volas?</li></ul></li></ul></div><div lang="th"><ul><li>Kiom <strong>da pano</strong> vi volas? = Kiel grandan kvanton <strong>da pano</strong> vi volas?<ul><li>คุณต้องการขนมปังมากแค่ไหน?=คุณต้องการขนมปังปริมาณเท่าใด?</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Nepre ne: Kiom da pano<strong>n</strong> vi volas?</p></div><div lang="th"><p>  จะไม่ใช่: Kiom da pano<strong>n</strong> vi volas?</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="ne-da"></a>Kiam oni ne uzu da?</h2></div><div lang="th"><h2>เมื่อใหร่ที่เราไม่ควรจะใช้ da ?</h2></div></div>
+<a id="ne-da"></a><div class="row h2"><div lang="eo"><h2>Kiam oni ne uzu da?</h2></div><div lang="th"><h2>เมื่อใหร่ที่เราไม่ควรจะใช้ da ?</h2></div></div>
 <div class="row p"><div lang="eo"><p>Se tute ne temas pri kvanto, mezuro aŭ nombro, sed ekz. pri speco, oni ne uzu da, sed ordinare <a href="12-03-04_de.html">de</a>:</p></div><div lang="th"><p>ถ้าข้อความไม่ได้กำลังกล่าวถึงปริมาณ, ค่าที่วัดได้, แต่, เป็นเกี่ยวกับประเภท, da ก็ไม่ควรจะใช้; โดยทั่วไปแล้ว, <a href="12-03-04_de.html">de</a> จะถูกใช้ที่นี่:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni manĝis specon <strong>de fiŝo</strong>.<ul><li>Ni manĝis specon de fiŝo.</li></ul></li></ul></div><div lang="th"><ul><li>Ni manĝis specon <strong>de fiŝo</strong>.<ul><li>เรากินปลาพันธุ์เดียว.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La vorto speco neniam povas esprimi kvanton, mezuron aŭ nombron. Do neniam diru speco da....
-- Ĉe ni estas manko <strong>de akvo</strong>.
-   - Ĉe ni estas manko de akvo.</p></div><div lang="th"><p>  คำว่า speco (เผ่าพันธุ์, ประเภท) ไม่สามารถบ่งบอกปริมาณ, ค่าที่ได้จากการวัด หรือจำนวนได้. เพราะฉะนั้นไม่ควรพูด speco da...:
-- Ĉe ni estas manko <strong>de akvo</strong>.
-   - เราหมดน้ำแล้ว.</p></div></div>
-<div class="row p"><div lang="eo"><p>  La vorto manko neniam esprimas kvanton, mezuron aŭ nombron.
-- Pro perdo <strong>de kuraĝo</strong> ili ne venis.
-   - Pro perdo de kuraĝo ili ne venis.</p></div><div lang="th"><p>  คำว่า manko ไม่สามารถบ่งบอกปริมาณ, ค่าที่ได้จากการวัด หรือจำนวนได้.
-- Pro perdo <strong>de kuraĝo</strong> ili ne venis.
-   - เพื่อการสูญเสียความกล้าที่พวกเขาไม่ได้มา.</p></div></div>
+<div class="row p"><div lang="eo"><p>  La vorto speco neniam povas esprimi kvanton, mezuron aŭ nombron. Do neniam diru speco da....</p></div><div lang="th"><p>  คำว่า speco (เผ่าพันธุ์, ประเภท) ไม่สามารถบ่งบอกปริมาณ, ค่าที่ได้จากการวัด หรือจำนวนได้. เพราะฉะนั้นไม่ควรพูด speco da...:</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉe ni estas manko <strong>de akvo</strong>.<ul><li>Ĉe ni estas manko de akvo.</li></ul></li></ul></div><div lang="th"><ul><li>Ĉe ni estas manko <strong>de akvo</strong>.<ul><li>เราหมดน้ำแล้ว.</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La vorto manko neniam esprimas kvanton, mezuron aŭ nombron.</p></div><div lang="th"><p>  คำว่า manko ไม่สามารถบ่งบอกปริมาณ, ค่าที่ได้จากการวัด หรือจำนวนได้.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Pro perdo <strong>de kuraĝo</strong> ili ne venis.<ul><li>Pro perdo de kuraĝo ili ne venis.</li></ul></li></ul></div><div lang="th"><ul><li>Pro perdo <strong>de kuraĝo</strong> ili ne venis.<ul><li>เพื่อการสูญเสียความกล้าที่พวกเขาไม่ได้มา.</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La vorto perdo neniam esprimas kvanton, mezuron aŭ nombron.</p></div><div lang="th"><p>  คำว่า perdo ไม่สามารถบ่งบอกปริมาณ, ค่าที่ได้จากการวัด หรือจำนวนได้.</p></div></div>
 <div class="row p"><div lang="eo"><p>Neniam uzu da rilate al adjektivo, eĉ se ĝi esprimas kvanton, mezuron aŭ nombron:</p></div><div lang="th"><p>ห้ามใช้ da กับคำที่เกี่ยวข้องกับคำคุณศัพท์ แม้ว่าจะแสดงถึงปริมาณ หน่วยวัด หรือจำนวนก็ตาม:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni renkontis <strong>multajn homojn</strong>. (= Ni renkontis multe/multon <strong>da homoj</strong>.)<ul><li>Ni renkontis multajn homojn.</li></ul></li></ul></div><div lang="th"><ul><li>Ni renkontis <strong>multajn homojn</strong>. (= Ni renkontis multe/multon <strong>da homoj</strong>.)<ul><li>พวกเราพบเจอผู้คนมาแล้วมากมาย.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Kvantaj adjektivoj, multa(j), kelka(j), pluraj k.a., ligiĝas rekte al la mezurata substantivo kiel epiteto sen da.
-- La botelo estas plena <strong>de/je akvo</strong>.
-   - La botelo estas plena de/je akvo.</p></div><div lang="th"><p>  คำคุณศัพท์บอกปริมาณเช่น multa(j), kelka(j), pluraj และอื่นๆถูกเชื่อมโยงโดยตรงกับคำนามที่ถูกวัดในฐานะคำคุณศัพท์ที่ไม่มีคำว่า da.
-- La botelo estas plena <strong>de/je akvo</strong>.
-   - ขวดมีน้ำเต็ม</p></div></div>
-<div class="row p"><div lang="eo"><p>  La adjektivo plena ĉiuokaze ne esprimas kvanton, sed staton. Ankaŭ la adverbo plene ne esprimas kvanton: Tie estas plene <strong>de/je homoj</strong>. Neniam diru plena da... aŭ plene da....
-- Tie ni trovis ĉambron plenan <strong>de/je rubaĵoj</strong>.
-   - Tie ni trovis ĉambron plenan de/je rubaĵoj.</p></div><div lang="th"><p>  อย่างไรก็ตาม คำคุณศัพท์ plena ไม่ได้แสดงถึงปริมาณ แต่เป็นการบอกสถานะ นอกจากนี้ กริยาวิเศษณ์ plene ก็ไม่ได้แสดงถึงปริมาณเช่นกัน: Tie estas plene <strong>de/je homoj</strong>. อย่าใช้ plena da... หรือ plene da...
-- Tie ni trovis ĉambron plenan <strong>de/je rubaĵoj</strong>.
-   - ที่นั่นเราพบห้องที่เต็มไปด้วยขยะ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Kvantaj adjektivoj, multa(j), kelka(j), pluraj k.a., ligiĝas rekte al la mezurata substantivo kiel epiteto sen da.</p></div><div lang="th"><p>  คำคุณศัพท์บอกปริมาณเช่น multa(j), kelka(j), pluraj และอื่นๆถูกเชื่อมโยงโดยตรงกับคำนามที่ถูกวัดในฐานะคำคุณศัพท์ที่ไม่มีคำว่า da.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La botelo estas plena <strong>de/je akvo</strong>.<ul><li>La botelo estas plena de/je akvo.</li></ul></li></ul></div><div lang="th"><ul><li>La botelo estas plena <strong>de/je akvo</strong>.<ul><li>ขวดมีน้ำเต็ม</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La adjektivo plena ĉiuokaze ne esprimas kvanton, sed staton. Ankaŭ la adverbo plene ne esprimas kvanton: Tie estas plene <strong>de/je homoj</strong>. Neniam diru plena da... aŭ plene da....</p></div><div lang="th"><p>  อย่างไรก็ตาม คำคุณศัพท์ plena ไม่ได้แสดงถึงปริมาณ แต่เป็นการบอกสถานะ นอกจากนี้ กริยาวิเศษณ์ plene ก็ไม่ได้แสดงถึงปริมาณเช่นกัน: Tie estas plene <strong>de/je homoj</strong>. อย่าใช้ plena da... หรือ plene da...</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tie ni trovis ĉambron plenan <strong>de/je rubaĵoj</strong>.<ul><li>Tie ni trovis ĉambron plenan de/je rubaĵoj.</li></ul></li></ul></div><div lang="th"><ul><li>Tie ni trovis ĉambron plenan <strong>de/je rubaĵoj</strong>.<ul><li>ที่นั่นเราพบห้องที่เต็มไปด้วยขยะ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Frazparto kun <a href="09_difiniloj.html">difinilo</a> — la, tiu, ĉiu, poseda pronomo... — estas difinita, do limigita kaj individueca (ne-substanceca). Sekve ne uzu da antaŭ tia frazparto, sed anstataŭe de aŭ el:</p></div><div lang="th"><p>ส่วนของประโยคที่มี<a href="09_difiniloj.html">คำนำหน้านาม</a> — la, tiu, ĉiu, คำสรรพนามแสดงความเป็นเจ้าของ... — ซึ่งเป็นสิ่งที่กำหนดไว้ชัดเจนแล้ว ซึ่งมีขอบเขตชัดเจน ดังนั้นไม่ควรใช้ da นำหน้าคำดังกล่าว แต่ควรใช้ de หรือ el แทน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni manĝis iom <strong>de/el la pano</strong>.<ul><li>Ni manĝis iom de/el la pano.</li></ul></li></ul></div><div lang="th"><ul><li>Ni manĝis iom <strong>de/el la pano</strong>.<ul><li>เรากินขนมปังบางส่วนไปแล้ว</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili aĉetis kelkajn botelojn <strong>de/el tiuj vinoj</strong>.<ul><li>Ili aĉetis kelkajn botelojn de/el tiuj vinoj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili aĉetis kelkajn botelojn <strong>de/el tiuj vinoj</strong>.<ul><li>พวกเขาซื้อไวน์เหล่านั้นสองสามขวด</li></ul></li></ul></div></div>
@@ -123,44 +121,29 @@
 <div class="row item"><div lang="eo"><ul><li>Ili aĉetis kelkajn botelojn <strong>de/el ili</strong> (= de/el tiuj vinoj).<ul><li>Ili aĉetis kelkajn botelojn de/el ili (= de/el tiuj vinoj).</li></ul></li></ul></div><div lang="th"><ul><li>Ili aĉetis kelkajn botelojn <strong>de/el ili</strong> (= de/el tiuj vinoj).<ul><li>พวกเขาซื้อขวดจำนวนหนึ่ง (= จากไวน์เหล่านั้น)</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Se la kvanto aŭ nombro jam estas montrata per <a href="19_nombraj_vortoj.html#numeraloj">numeralo</a> aŭ adjektivo, oni ne uzu da, sed de aŭ el:</p></div><div lang="th"><p>หากปริมาณหรือจำนวนแสดงโดย<a href="19_nombraj_vortoj.html#numeraloj">คำบอกจำนวน</a> หรือคำคุณศัพท์อยู่แล้ว ไม่ควรใช้ da แต่ควรใช้ de หรือ el:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi pagis kotizon <strong>de cent eŭroj</strong>.<ul><li>Ŝi pagis kotizon de cent eŭroj.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi pagis kotizon <strong>de cent eŭroj</strong>.<ul><li>เธอจ่ายค่าธรรมเนียมหนึ่งร้อยยูโร</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La vorto kotizo ĉiuokaze ne esprimas kvanton. Sed ja eblas diri ŝi pagis cent eŭrojn <strong>da kotizo</strong>.
-- Ni gustumis tre multe <strong>de unu vino</strong>.
-   - Ni gustumis tre multe de unu vino.
-- Ili manĝis ĉiom <strong>de/el tuta bovo</strong>.
-   - Ili manĝis ĉiom de/el tuta bovo.
-- Li trinkis iom <strong>de/el kelkaj bieroj</strong>.
-   - Li trinkis iom de/el kelkaj bieroj.</p></div><div lang="th"><p>  คำ kotizo ไม่ได้แสดงถึงปริมาณ แต่ก็ยังสามารถใช้ ŝi pagis cent eŭrojn <strong>da kotizo</strong>
-- Ni gustumis tre multe <strong>de unu vino</strong>.
-   - เราได้ชิมรสไวน์มากมายจากไวน์(เพียงขวดเดียว)
-- Ili manĝis ĉiom <strong>de/el tuta bovo</strong>.
-   - พวกเขากินทุกอย่างจากวัวทั้งตัว
-- Li trinkis iom <strong>de/el kelkaj bieroj</strong>.
-   - เขาดื่มเบียร์นิดหน่อยจากเบียร์ที่มี</p></div></div>
+<div class="row p"><div lang="eo"><p>  La vorto kotizo ĉiuokaze ne esprimas kvanton. Sed ja eblas diri ŝi pagis cent eŭrojn <strong>da kotizo</strong>.</p></div><div lang="th"><p>  คำ kotizo ไม่ได้แสดงถึงปริมาณ แต่ก็ยังสามารถใช้ ŝi pagis cent eŭrojn <strong>da kotizo</strong></p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni gustumis tre multe <strong>de unu vino</strong>.<ul><li>Ni gustumis tre multe de unu vino.</li></ul></li></ul></div><div lang="th"><ul><li>Ni gustumis tre multe <strong>de unu vino</strong>.<ul><li>เราได้ชิมรสไวน์มากมายจากไวน์(เพียงขวดเดียว)</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili manĝis ĉiom <strong>de/el tuta bovo</strong>.<ul><li>Ili manĝis ĉiom de/el tuta bovo.</li></ul></li></ul></div><div lang="th"><ul><li>Ili manĝis ĉiom <strong>de/el tuta bovo</strong>.<ul><li>พวกเขากินทุกอย่างจากวัวทั้งตัว</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li trinkis iom <strong>de/el kelkaj bieroj</strong>.<ul><li>Li trinkis iom de/el kelkaj bieroj.</li></ul></li></ul></div><div lang="th"><ul><li>Li trinkis iom <strong>de/el kelkaj bieroj</strong>.<ul><li>เขาดื่มเบียร์นิดหน่อยจากเบียร์ที่มี</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Se singulara substantivo jam per si mem esprimas klare limigitan kvanton, oni ne uzu da:</p></div><div lang="th"><p>หากคำนามเอกพจน์แสดงปริมาณอย่างชัดเจนอยู่แล้ว ไม่ควรใช้ da:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Unu tago estas tricent-sesdek-kvinono aŭ tricent-sesdek-sesono <strong>de jaro</strong>.<ul><li>Unu tago estas tricent-sesdek-kvinono aŭ tricent-sesdek-sesono de jaro.</li></ul></li></ul></div><div lang="th"><ul><li>Unu tago estas tricent-sesdek-kvinono aŭ tricent-sesdek-sesono <strong>de jaro</strong>.<ul><li>วันหนึ่งคือหนึ่งในสามร้อยหกสิบห้าส่วนหรือหนึ่งในสามร้อยหกสิบหกส่วนของปี</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Jaro montras per si mem klare limigitan tempon.
-- Ili fortranĉis duonon <strong>de centimetro</strong>.
-   - Ili fortranĉis duonon de centimetro.</p></div><div lang="th"><p>  Jaro (ปี) แสดงช่วงเวลาอย่างชัดเจนด้วยตัวมันเอง
-- Ili fortranĉis duonon <strong>de centimetro</strong>.
-   - พวกเขาตัดออกครึ่งเซนติเมตร</p></div></div>
+<div class="row p"><div lang="eo"><p>  Jaro montras per si mem klare limigitan tempon.</p></div><div lang="th"><p>  Jaro (ปี) แสดงช่วงเวลาอย่างชัดเจนด้วยตัวมันเอง</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili fortranĉis duonon <strong>de centimetro</strong>.<ul><li>Ili fortranĉis duonon de centimetro.</li></ul></li></ul></div><div lang="th"><ul><li>Ili fortranĉis duonon <strong>de centimetro</strong>.<ul><li>พวกเขาตัดออกครึ่งเซนติเมตร</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iuj vortoj iafoje esprimas kvanton, alifoje ion alian. La intencita senco decidas, ĉu oni uzu da aŭ alian prepozicion:</p></div><div lang="th"><p>บางครั้งคำบางคำที่แสดงปริมาณ หรือบางครั้งที่แสดงอย่างอื่น การตัดสินใจว่าจะใช้ da หรือคำบุพบทอื่น ขึ้นอยู่กับความหมายที่ต้องการจะสื่อ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Glaso <strong>de vino</strong> estas glaso, en kiu antaŭe sin trovis vino, aŭ kiun oni uzas por vino; glaso <strong>da vino</strong> estas glaso plena je vino.<ul><li>Glaso de vino estas glaso, en kiu antaŭe sin trovis vino, aŭ kiun oni uzas por vino; glaso da vino estas glaso plena je vino.</li></ul></li></ul></div><div lang="th"><ul><li>Glaso <strong>de vino</strong> estas glaso, en kiu antaŭe sin trovis vino, aŭ kiun oni uzas por vino; glaso <strong>da vino</strong> estas glaso plena je vino.<ul><li>แก้วไวน์คือแก้วที่ใส่ไวน์ก่อนหน้านี้หรือใช้สำหรับไวน์ แก้วไวน์ก็คือแก้วที่เต็มไปด้วยไวน์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Glaso jen montras individuaĵon, jen kvanton.
-- Ili konstruis grandan reton <strong>da/de komputiloj</strong>.
-   - Ili konstruis grandan reton da/de komputiloj.</p></div><div lang="th"><p>  Glaso ในบริบทแสดงถึงสิ่งของ และแสดงถึงปริมาณด้วย
-- Ili konstruis grandan reton <strong>da/de komputiloj</strong>.
-   - พวกเขาสร้างเครือข่ายคอมพิวเตอร์ขนาดใหญ่</p></div></div>
+<div class="row p"><div lang="eo"><p>  Glaso jen montras individuaĵon, jen kvanton.</p></div><div lang="th"><p>  Glaso ในบริบทแสดงถึงสิ่งของ และแสดงถึงปริมาณด้วย</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili konstruis grandan reton <strong>da/de komputiloj</strong>.<ul><li>Ili konstruis grandan reton da/de komputiloj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili konstruis grandan reton <strong>da/de komputiloj</strong>.<ul><li>พวกเขาสร้างเครือข่ายคอมพิวเตอร์ขนาดใหญ่</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Se la esprimo grandan reton montras, kiom da komputiloj estis, tiam oni diru da komputiloj. Sed se grandan reton montras, kiamaniere la komputiloj interrilatas (en la formo de granda reto), tiam oni diru de komputiloj.</p></div><div lang="th"><p>  หากวลี grandan reton แสดงจำนวนคอมพิวเตอร์ที่มี ให้พูดว่า da komputiloj แต่ถ้า grandan reton แสดงให้เห็นว่าคอมพิวเตอร์โต้ตอบกันอย่างไร (ในรูปแบบของเครือข่ายขนาดใหญ่) ในความหมายนี้ควรใช้ de komputiloj</p></div></div>
 <div class="row p"><div lang="eo"><p>La uzo de da do dependas de tio, kion la parolanto volas diri. Por helpi sin, oni povas imagi demandon, al kiu la frazo povus respondi:</p></div><div lang="th"><p>การใช้ da จึงขึ้นอยู่กับสิ่งที่ผู้พูดต้องการพูด เพื่อเป็นการตรวจสอบเราจะใช้วิธีจินตนาการถึงคำถามกับประโยคที่จะตอบ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kiom</strong> da soldatoj estis? — Estis grupo <strong>da soldatoj</strong>!<ul><li>Kiom da soldatoj estis? — Estis grupo da soldatoj!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kiom</strong> da soldatoj estis? — Estis grupo <strong>da soldatoj</strong>!<ul><li>มีทหารกี่คน — มีทหารกลุ่มหนึ่งครับ</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kia</strong> grupo ĝi estas? — Ĝi estas grupo <strong>de soldatoj</strong>!<ul><li>Kia grupo ĝi estas? — Ĝi estas grupo de soldatoj!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kia</strong> grupo ĝi estas? — Ĝi estas grupo <strong>de soldatoj</strong>!<ul><li>เป็นกลุ่มแบบไหน — กลุ่มทหารครับ</li></ul></li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="bukedo-da-rozoj"></a>
+<a id="bukedo-da-rozoj"></a><div class="row item"><div lang="eo"><ul><li>
 <strong>Kiom</strong> da rozoj vi volas? — Mi volas bukedon <strong>da rozoj</strong>!<ul><li>Kiom da rozoj vi volas? — Mi volas bukedon da rozoj!</li></ul></li></ul></div><div lang="th"><ul><li>
 <strong>Kiom</strong> da rozoj vi volas? — Mi volas bukedon <strong>da rozoj</strong>!<ul><li>คุณต้องการดอกกุหลาบเท่าไหร่ — ฉันต้องการกุหลาบเป็นช่อ</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Kian</strong> bukedon vi volas? — Mi volas bukedon <strong>de rozoj</strong>!<ul><li>Kian bukedon vi volas? — Mi volas bukedon de rozoj!</li></ul></li></ul></div><div lang="th"><ul><li><strong>Kian</strong> bukedon vi volas? — Mi volas bukedon <strong>de rozoj</strong>!<ul><li>คุณต้องการช่อแบบไหน — ฉันต้องการช่อกุหลาบ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Necesas ofte atenti, ĉu la posta vorto estas pli grava (→ da), aŭ la antaŭa vorto (→ de). Grupo da soldatoj estas unuavice soldatoj (en grupa kvanto). Grupo de soldatoj estas unuavice grupo (kiu konsistas el soldatoj). Bukedo da rozoj estas rozoj (en bukeda kvanto). Bukedo de rozoj (aŭ bukedo el rozoj) estas bukedo (kiu konsistas el rozoj).</p></div><div lang="th"><p>ต้องสังเกตว่าประโยคดังกล่าวเราต้องการเน้นคำไหน เป็นคำหน้า (→ da) หรือคำหลัง (→ de) ที่สำคัญ ประโยค Grupo da soldatoj คำที่เน้นคือ soldatoj (เน้นว่าปริมาณกลุ่ม) Grupo de soldatoj คำที่เน้นคือ grupo (ซึ่งเป็นกลุ่มที่มีทหารอยู่) Bukedo da rozoj เน้น rozoj (ที่อยู่ในช่อ) Bukedo de rozoj (หรือ bukedo el rozoj) เน้นว่า bukedo (ที่มีดอกกุหลาบอยู่)</p></div></div>
 <div class="row p"><div lang="eo"><p>La uzo de la prepozio da iom evoluis kaj ŝanĝiĝis dum la historio de Esperanto. Tial en malnovaj tekstoj oni povas trovi da, kie devus esti de aŭ el laŭ la ĉi-antaŭaj klarigoj.</p></div><div lang="th"><p>การใช้คำบุพบท da มีการเปลี่ยนแปลงเล็กน้อยในช่วงประวัติศาสตร์ของภาษาเอสเปรันโต นั่นเป็นสาเหตุที่คุณสามารถพบ da ในข้อความเก่า ๆ ซึ่งอันที่จริงควรเป็น de หรือ el ตามคำอธิบายก่อนหน้านี้</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="da-ismo"></a>"Da-ismo"</h2></div><div lang="th"><h2>"Da-ismo"</h2></div></div>
+<a id="da-ismo"></a><div class="row h2"><div lang="eo"><h2>"Da-ismo"</h2></div><div lang="th"><h2>"Da-ismo"</h2></div></div>
 <div class="row p"><div lang="eo"><p>En parola Esperanto disvastiĝis malĝusta maniero uzi da, kiun oni povas nomi "da-ismo". En tiu uzo da ne havas postan esprimon, kies rolon ĝi povus montri. Da ĉesis esti prepozicio. Tiam da nur montras, ke la antaŭa esprimo estas kvanta:</p></div><div lang="th"><p>ในภาษาเอสเปรันโต มีการใช้ da ในทางที่ไม่ถูกต้องอยู่ ซึ่งอาจเรียกได้ว่า "da-ismo" ในการใช้งานนั้น da ไม่สามารถใช้หากไม่มีคำมาขยายได้ ซึ่ง Da จะไม่ทำหน้าที่เป็นคำบุพบท และ da จะขยายคำก่อนหน้ามีความหมายเชิงปริมาณเท่านั้น:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi havas multe <strong>da</strong>.</li></ul></div><div lang="th"><ul><li>Mi havas multe <strong>da</strong>.</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Kiom <strong>da</strong> vi volas? Da ĉi tie <strong>ne</strong> rilatas al la posta vi.</li></ul></div><div lang="th"><ul><li>Kiom <strong>da</strong> vi volas? Da ในที่นี้<strong>ไม่</strong>ได้ขยาย vi ที่เป็นคำที่ตามหลังมา</li></ul></div></div>
@@ -173,7 +156,8 @@
 <div class="row p"><div lang="eo"><p>Oni do diru simple: Mi havas multe. Kiom vi volas? Ili kunportis tiom, ke ĉiu povis ricevi iom. Vortoj kiel multe, tiom kaj iom estas kvantaj per si mem. Ili neniel bezonas da por povi esprimi kvantan signifon. Nur se oni volas montri, el kio konsistas la kvanto, oni uzu da, sed tiam nepre kun substantiva frazparto poste.</p></div><div lang="th"><p>ดังนั้นเราจึงควรใช้: Mi havas multe. Kiom vi volas? Ili kunportis tiom, ke ĉiu povis ricevi iom. คำเช่น multe, tiom และ iom ล้วนเป็นคำแสดงปริมาณ ดังนั้น da จึงไม่จำเป็นในการแสดงความหมายเชิงปริมาณ เฉพาะในกรณีที่ต้องการบอกว่าปริมาณนั้นคือปริมาณของอะไร ตอนนั้นจึงควรใช้ da และหลังจากนั้นต้องใช้ส่วนของประโยคที่เป็นคำนามต่อท้ายอีกด้วย</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="12-03-04_de.html">← <span lang="eo">12.3.4 De</span><span lang="th">12.3.4 De</span></a><a rel="next" href="12-03-06_anstatau_kaj_krom.html"><span lang="eo">12.3.6 Anstataŭ kaj krom</span><span lang="th">12.3.6 Anstataŭ และ krom</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>30 Prefiksoj · 30 อุปสรรค – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,13 +65,13 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html" aria-current="page"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>30 Prefiksoj</h1></div><div lang="th"><h1>30 อุปสรรค</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/prefiksoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/prefiksoj</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/prefiksoj" target="_blank" rel="noopener">https://lernu.net/gramatiko/prefiksoj</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="bo"></a>BO</h2></div><div lang="th"><h2>BO</h2></div></div>
+<a id="bo"></a><div class="row h2"><div lang="eo"><h2>BO</h2></div><div lang="th"><h2>BO</h2></div></div>
 <div class="row p"><div lang="eo"><p>BO = "parenceco pro geedziĝo".</p></div><div lang="th"><p>BO = "ความเป็นญาติทางการแต่งงาน"</p></div></div>
 <div class="row p"><div lang="eo"><p>BO aperas precipe en la jenaj tri parencovortoj, kaj en la tri respondaj IN-vortoj:</p></div><div lang="th"><p>BO ปรากฏเป็นหลักในคำเรียกญาติสามคำต่อไปนี้ และในคำที่มี -IN- สามคำที่สอดคล้องกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>patro → via bopatro = la patro de via edz(in)o</li></ul></div><div lang="th"><ul><li>patro (พ่อ) → via bopatro = พ่อของสามี (ภรรยา) ของคุณ, พ่อตา, พ่อสามี</li></ul></div></div>
@@ -67,7 +80,7 @@
 <div class="row p"><div lang="eo"><p>Ankaŭ la BO-vortoj bokuzo, bonevo, boonklo, boavo, bonepo, boparenco kaj bofamiliano (kaj la respondaj IN-formoj) estas eblaj, sed malpli ofte uzataj. Anstataŭe oni uzas normale la simplajn vortojn sen BO.</p></div><div lang="th"><p>คำที่ขึ้นต้นด้วย BO- อย่าง bokuzo, bonevo, boonklo, boavo, bonepo, boparenco และ bofamiliano (รวมทั้งรูปที่มี -IN- ที่สอดคล้องกัน) ก็ใช้ได้ แต่พบน้อยกว่า ตามปกติจะใช้คำธรรมดาที่ไม่มี BO แทน</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam temas pri parenceco pere de <strong>du geedzecoj</strong>, oni logike povus uzi vortojn kun duobla BO-prefikso: via bobofrato = "la edzo de fratino de via edz(in)o", via bobokuzo = "la edzo de kuz(in)o de via edz(in)o", via bobonevo = "la edzo de nev(in)o de via edz(in)o", via boboonklo = "la edzo de onkl(in)o de via edz(in)o". En la praktiko oni tamen uzas nur simplajn BO-formojn ankaŭ por tiaj signifoj.</p></div><div lang="th"><p>เมื่อเป็นความเป็นญาติผ่าน<strong>การแต่งงานสองครั้ง</strong> ตามหลักตรรกะอาจใช้คำที่มีอุปสรรค BO- ซ้อนกันสองตัว: via bobofrato = "สามีของพี่น้องหญิงของสามี (ภรรยา) ของคุณ", via bobokuzo = "สามีของลูกพี่ลูกน้องของสามี (ภรรยา) ของคุณ", via bobonevo = "สามีของหลาน (ลูกของพี่น้อง) ของสามี (ภรรยา) ของคุณ", via boboonklo = "สามีของป้า/น้า/อาของสามี (ภรรยา) ของคุณ" แต่ในทางปฏิบัติใช้เพียงรูปที่ขึ้นต้นด้วย BO- ธรรมดาสำหรับความหมายเหล่านี้ด้วย</p></div></div>
 <div class="row p"><div lang="eo"><p>BO povas aperi kune kun la prefiksoj <a href="#ge">GE</a> kaj <a href="#pra">PRA</a>. La reciproka ordo de tiuj prefiksoj ne gravas por la signifo, sed kutime GE aperas laste: bogepatroj, bogefratoj, prageavoj, bopragekuzoj k.s.</p></div><div lang="th"><p>BO ปรากฏร่วมกับอุปสรรค <a href="#ge">GE</a> และ <a href="#pra">PRA</a> ได้ ลำดับของอุปสรรคเหล่านี้ไม่มีผลต่อความหมาย แต่ตามปกติ GE จะอยู่ท้ายสุด: bogepatroj, bogefratoj, prageavoj, bopragekuzoj ฯลฯ</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="chef"></a>ĈEF</h2></div><div lang="th"><h2>ĈEF</h2></div></div>
+<a id="chef"></a><div class="row h2"><div lang="eo"><h2>ĈEF</h2></div><div lang="th"><h2>ĈEF</h2></div></div>
 <div class="row p"><div lang="eo"><p>ĈEF = "la plej grava, la plej altranga". ĈEF montras, ke la posta afero estas la plej grava inter ĉiuj similaj aferoj:</p></div><div lang="th"><p>ĈEF = "สำคัญที่สุด, มีตำแหน่งสูงสุด" ĈEF แสดงว่าสิ่งที่ตามมาสำคัญที่สุดในบรรดาสิ่งที่คล้ายกันทั้งหมด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>redaktoro → ĉefredaktoro = la plej grava redaktoro (de ekz. gazeto), kiu respondecas pri la gazeta enhavo</li></ul></div><div lang="th"><ul><li>redaktoro (บรรณาธิการ) → ĉefredaktoro = บรรณาธิการที่สำคัญที่สุด (ของหนังสือพิมพ์ เป็นต้น) ซึ่งรับผิดชอบเนื้อหา, บรรณาธิการบริหาร</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>artikolo → ĉefartikolo = la plej grava artikolo de gazeto, normale artikolo, kiu montras opinion de la eldonisto aŭ ĉefredaktoro</li></ul></div><div lang="th"><ul><li>artikolo (บทความ) → ĉefartikolo = บทความที่สำคัญที่สุดของหนังสือพิมพ์ ตามปกติเป็นบทความที่แสดงความเห็นของผู้จัดพิมพ์หรือบรรณาธิการบริหาร, บทบรรณาธิการ</li></ul></div></div>
@@ -75,7 +88,7 @@
 <div class="row item"><div lang="eo"><ul><li>strato → ĉefstrato = la plej grava kaj plej granda strato de urbo</li></ul></div><div lang="th"><ul><li>strato (ถนน) → ĉefstrato = ถนนที่สำคัญที่สุดและใหญ่ที่สุดของเมือง, ถนนสายหลัก</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>ĉefo = la plej grava aŭ altranga persono; ĉefa = plej grava, plej altranga, precipa</li></ul></div><div lang="th"><ul><li>ĉefo = บุคคลที่สำคัญที่สุดหรือมีตำแหน่งสูงสุด, หัวหน้า; ĉefa = สำคัญที่สุด, มีตำแหน่งสูงสุด, หลัก</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>ĈEF montras la plej gravan aferon aŭ personon. La sufikso <a href="29_sufiksoj.html#estr">ESTR</a> montras personon, kiu gvidas kaj decidas. Ofte tiu persono, kiu estas plej grava, havas ankaŭ decidopovon, kaj tial oni iafoje povas esprimi la saman aferon ĉu per ESTR-vorto, ĉu per ĈEF-vorto, ekz.: ĉefredaktoro (la plej grava redaktoro) ≈ redakciestro (estro de redakcio). ESTR ĉiam montras personon, dum ĈEF kiel prefikso ne montras mem personon: ĉefurbo tute ne egalas al urbestro. La memstara substantivo ĉefo tamen ĉiam montras personon, kaj tial la vortoj ĉefo kaj estro estas en la praktiko preskaŭ samsignifaj.</p></div><div lang="th"><p>ĈEF แสดงสิ่งหรือบุคคลที่สำคัญที่สุด ส่วนปัจจัย <a href="29_sufiksoj.html#estr">ESTR</a> แสดงบุคคลที่นำและตัดสินใจ บ่อยครั้งบุคคลที่สำคัญที่สุดก็มีอำนาจตัดสินใจด้วย ดังนั้นบางครั้งจึงแสดงเรื่องเดียวกันได้ทั้งด้วยคำที่มี -ESTR- หรือด้วยคำที่ขึ้นต้นด้วย ĈEF- เช่น ĉefredaktoro (บรรณาธิการที่สำคัญที่สุด) ≈ redakciestro (หัวหน้ากองบรรณาธิการ) ESTR แสดงบุคคลเสมอ ในขณะที่ ĈEF ในฐานะอุปสรรคไม่ได้แสดงบุคคลในตัวเอง: ĉefurbo (เมืองหลวง) ไม่เท่ากับ urbestro (นายกเทศมนตรี) เลย แต่คำนามอิสระ ĉefo แสดงบุคคลเสมอ ดังนั้นในทางปฏิบัติ คำ ĉefo กับ estro จึงมีความหมายเกือบเหมือนกัน</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="dis"></a>DIS</h2></div><div lang="th"><h2>DIS</h2></div></div>
+<a id="dis"></a><div class="row h2"><div lang="eo"><h2>DIS</h2></div><div lang="th"><h2>DIS</h2></div></div>
 <div class="row p"><div lang="eo"><p>DIS = "for en malsamaj aŭ pluraj direktoj, malkunen". DIS estas uzata nur antaŭ agaj vortoj, kaj ĉiam montras manieron de la ago aŭ rezulton de la ago.</p></div><div lang="th"><p>DIS = "ออกไปในหลายทิศทางหรือทิศทางที่ต่างกัน, แยกจากกัน" ใช้ DIS เฉพาะหน้าคำแสดงการกระทำ และแสดงลักษณะของการกระทำหรือผลของการกระทำเสมอ</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe mova vorto DIS montras, ke pluraj aferoj moviĝas for en malsamaj direktoj:</p></div><div lang="th"><p>เมื่อใช้กับคำแสดงการเคลื่อนที่ DIS แสดงว่าหลายสิ่งเคลื่อนที่ออกไปในทิศทางที่ต่างกัน:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>iri → disiri = iri for en malsamaj direktoj</li></ul></div><div lang="th"><ul><li>iri (ไป) → disiri = แยกย้ายกันไปคนละทิศทาง</li></ul></div></div>
@@ -89,7 +102,7 @@
 <div class="row item"><div lang="eo"><ul><li>volvi → disvolvi = malvolvi</li></ul></div><div lang="th"><ul><li>volvi (ม้วน) → disvolvi = malvolvi, คลี่ม้วนออก</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>faldi → disfaldi = malfaldi</li></ul></div><div lang="th"><ul><li>faldi (พับ) → disfaldi = malfaldi, คลี่ออก</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>DIS uziĝas ankaŭ kiel ordinara radiko: disa = malkuna, dividita, maldensa; disigi = igi disa(j), disdividi.</p></div><div lang="th"><p>DIS ยังใช้เป็นรากคำธรรมดาได้: disa = ไม่อยู่รวมกัน, ถูกแบ่ง, เบาบาง; disigi = ทำให้แยกจากกัน, แบ่งแยก</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="ek"></a>EK</h2></div><div lang="th"><h2>EK</h2></div></div>
+<a id="ek"></a><div class="row h2"><div lang="eo"><h2>EK</h2></div><div lang="th"><h2>EK</h2></div></div>
 <div class="row p"><div lang="eo"><p>EK = "komenco de ago, subita ago". EK estas uzata nur ĉe agaj vortoj, kaj ĉiam montras manieron de la ago.</p></div><div lang="th"><p>EK = "การเริ่มต้นการกระทำ, การกระทำอย่างฉับพลัน" ใช้ EK เฉพาะกับคำแสดงการกระทำ และแสดงลักษณะของการกระทำเสมอ</p></div></div>
 <div class="row p"><div lang="eo"><p>Plej ofte EK montras, ke ago komenciĝas. Ĝi montras la plej unuan momenton de la ago, ofte kun nuanco de subiteco aŭ neatenditeco:</p></div><div lang="th"><p>ส่วนใหญ่ EK แสดงว่าการกระทำเริ่มต้นขึ้น โดยแสดงช่วงขณะแรกสุดของการกระทำ มักมีนัยว่าเกิดขึ้นอย่างฉับพลันหรือไม่คาดคิด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>kuri → ekkuri = komenci kuri</li></ul></div><div lang="th"><ul><li>kuri (วิ่ง) → ekkuri = เริ่มวิ่ง, ออกวิ่ง</li></ul></div></div>
@@ -106,7 +119,7 @@
 <div class="row item"><div lang="eo"><ul><li>eki = komenciĝi</li></ul></div><div lang="th"><ul><li>eki = เริ่มขึ้น</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>ekigi = komenci, startigi</li></ul></div><div lang="th"><ul><li>ekigi = เริ่ม, ทำให้เริ่ม</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>ek! = komencu tuj!, ni (tuj) komencu!, k.s.</li></ul></div><div lang="th"><ul><li>ek! = เริ่มเลย!, (เดี๋ยวนี้) เริ่มกันเถอะ! ฯลฯ</li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="eks"></a>EKS</h2></div><div lang="th"><h2>EKS</h2></div></div>
+<a id="eks"></a><div class="row h2"><div lang="eo"><h2>EKS</h2></div><div lang="th"><h2>EKS</h2></div></div>
 <div class="row p"><div lang="eo"><p>EKS = "iam antaŭe estinta, ne plu oficanta, ne plu tia". EKS estas uzata precipe ĉe profesioj kaj aliaj homaj roloj, sed iafoje ankaŭ ĉe alispecaj vortoj:</p></div><div lang="th"><p>EKS = "ซึ่งเคยเป็นมาก่อน, ไม่ได้ดำรงตำแหน่งแล้ว, ไม่เป็นเช่นนั้นแล้ว" ใช้ EKS เป็นหลักกับอาชีพและบทบาทอื่นของมนุษย์ แต่บางครั้งก็ใช้กับคำชนิดอื่นด้วย:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>reĝo → eksreĝo = persono, kiu antaŭe estis reĝo, abdikinta reĝo</li></ul></div><div lang="th"><ul><li>reĝo (กษัตริย์) → eksreĝo = บุคคลที่เคยเป็นกษัตริย์, กษัตริย์ที่สละราชสมบัติแล้ว, อดีตกษัตริย์</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>edzo → eksedzo = persono, kiu antaŭe estis edzo</li></ul></div><div lang="th"><ul><li>edzo (สามี) → eksedzo = บุคคลที่เคยเป็นสามี, อดีตสามี</li></ul></div></div>
@@ -114,7 +127,7 @@
 <div class="row item"><div lang="eo"><ul><li>moda → eksmoda = ne plu moda</li></ul></div><div lang="th"><ul><li>moda (ทันสมัย) → eksmoda = ไม่ทันสมัยแล้ว, ล้าสมัย</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>eksa = iama, ne plu estanta; eksiĝi = abdiki, deposteniĝi</li></ul></div><div lang="th"><ul><li>eksa = ซึ่งเคยเป็น, ไม่เป็นอยู่แล้ว, อดีต; eksiĝi = สละตำแหน่ง, ลาออก</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe besta vorto EKS havas la specialan signifon "kastrita": bovo → eksbovo = kastrita bovo.</p></div><div lang="th"><p>เมื่อใช้กับคำที่เป็นสัตว์ EKS มีความหมายพิเศษว่า "ถูกตอน": bovo → eksbovo = วัวตัวผู้ที่ถูกตอน</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="ge"></a>GE</h2></div><div lang="th"><h2>GE</h2></div></div>
+<a id="ge"></a><div class="row h2"><div lang="eo"><h2>GE</h2></div><div lang="th"><h2>GE</h2></div></div>
 <div class="row p"><div lang="eo"><p>GE = "ambaŭ seksoj". GE estas uzata ĉe viraj kaj sekse neŭtraj vortoj por doni al ili ambaŭseksan signifon.</p></div><div lang="th"><p>GE = "ทั้งสองเพศ" ใช้ GE กับคำที่เป็นเพศชายและคำที่เป็นกลางทางเพศ เพื่อให้มีความหมายรวมทั้งสองเพศ</p></div></div>
 <div class="row p"><div lang="eo"><p>GE plej ofte montras paron:</p></div><div lang="th"><p>ส่วนใหญ่ GE แสดงคู่:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>patro → gepatroj = patro kaj patrino (de komunaj infanoj)</li></ul></div><div lang="th"><ul><li>patro (พ่อ) → gepatroj = พ่อและแม่ (ของลูกร่วมกัน), พ่อแม่</li></ul></div></div>
@@ -131,7 +144,7 @@
 <div class="row p"><div lang="eo"><p>Se vorto per si mem estas neŭtra, oni ne bezonas aldoni GE, krom se oni volas aparte emfazi, ke ambaŭ seksoj ĉeestas. Normale oni diru simple lernantoj kaj doktoroj.</p></div><div lang="th"><p>ถ้าคำนั้นเป็นกลางทางเพศอยู่แล้ว ไม่จำเป็นต้องเติม GE เว้นแต่ต้องการเน้นเป็นพิเศษว่ามีทั้งสองเพศ ตามปกติควรพูดง่าย ๆ ว่า lernantoj และ doktoroj</p></div></div>
 <div class="row p"><div lang="eo"><p>Malofte GE aperas antaŭ io, kio mem ne povas havi sekson. Tia GE-vorto montras, ke io koncernas ambaŭ seksojn, ofte kun ŝerca nuanco. Tiaj vortoj estas nenormalaj, kaj oni ne uzu ilin tro multe: lernejo → gelernejo = lernejo por ambaŭ seksoj.</p></div><div lang="th"><p>น้อยครั้งที่ GE จะปรากฏหน้าสิ่งที่ไม่มีเพศในตัวเอง คำที่ขึ้นต้นด้วย GE- แบบนี้แสดงว่าสิ่งนั้นเกี่ยวข้องกับทั้งสองเพศ มักมีนัยขบขัน คำแบบนี้ผิดปกติ และไม่ควรใช้มากเกินไป: lernejo → gelernejo = โรงเรียนสำหรับทั้งสองเพศ, โรงเรียนสหศึกษา</p></div></div>
 <div class="row p"><div lang="eo"><p>Noto: GE-vorto kun O-finaĵo povas normale esti nur plurala, ĉar devas esti pli ol unu por ke ambaŭ seksoj povu ĉeesti. Sed oni iafoje provas streĉi la signifon de GE al la simila signifo "iu ajn el la du seksoj". Tiam oni povas fari vortojn kiel gepatro = "patro aŭ patrino", geedzo = "edzino aŭ edzo". Tia uzo tamen ne estas normala, kaj multaj opinias ĝin nelogika kaj nekorekta. Tiaj vortoj estas tamen kompreneblaj kaj povas esti utilaj. La estonteco montros, ĉu ili akceptiĝos.</p></div><div lang="th"><p>หมายเหตุ: ตามปกติคำที่ขึ้นต้นด้วย GE- ซึ่งมีตัวลงท้าย -O เป็นได้เฉพาะพหูพจน์ เพราะต้องมีมากกว่าหนึ่งคนจึงจะมีทั้งสองเพศได้ แต่บางครั้งมีผู้พยายามขยายความหมายของ GE ไปเป็นความหมายที่ใกล้เคียงว่า "ใครก็ได้ในสองเพศ" แล้วสร้างคำอย่าง gepatro = "พ่อหรือแม่", geedzo = "ภรรยาหรือสามี" แต่การใช้แบบนี้ไม่ใช่การใช้ปกติ และหลายคนเห็นว่าไม่สมเหตุสมผลและไม่ถูกต้อง อย่างไรก็ตาม คำแบบนี้เข้าใจได้และอาจมีประโยชน์ อนาคตจะเป็นตัวบอกว่าจะได้รับการยอมรับหรือไม่</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="mal"></a>MAL</h2></div><div lang="th"><h2>MAL</h2></div></div>
+<a id="mal"></a><div class="row h2"><div lang="eo"><h2>MAL</h2></div><div lang="th"><h2>MAL</h2></div></div>
 <div class="row p"><div lang="eo"><p>MAL = "la rekte kontraŭa ideo". MAL estas uzebla nur ĉe vortoj, por kiuj ekzistas rekta kontraŭo.</p></div><div lang="th"><p>MAL = "ความคิดที่ตรงข้ามโดยตรง" ใช้ MAL ได้เฉพาะกับคำที่มีคำตรงข้ามโดยตรง</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>bona → malbona</li></ul></div><div lang="th"><ul><li>bona (ดี) → malbona (เลว)</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>granda → malgranda</li></ul></div><div lang="th"><ul><li>granda (ใหญ่) → malgranda (เล็ก)</li></ul></div></div>
@@ -159,7 +172,7 @@
 <div class="row item"><div lang="eo"><ul><li>amiko = persono, al kiu oni sentas simpation aŭ amon</li></ul></div><div lang="th"><ul><li>amiko = บุคคลที่รู้สึกเห็นอกเห็นใจหรือรัก, เพื่อน</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>neamiko = persono, al kiu oni ne sentas ion specialan</li></ul></div><div lang="th"><ul><li>neamiko = บุคคลที่ไม่ได้รู้สึกอะไรเป็นพิเศษด้วย, คนที่ไม่ใช่เพื่อน</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>malamiko = persono, al kiu oni sentas malsimpation aŭ malamon</li></ul></div><div lang="th"><ul><li>malamiko = บุคคลที่รู้สึกไม่ชอบหรือเกลียด, ศัตรู</li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="mis"></a>MIS</h2></div><div lang="th"><h2>MIS</h2></div></div>
+<a id="mis"></a><div class="row h2"><div lang="eo"><h2>MIS</h2></div><div lang="th"><h2>MIS</h2></div></div>
 <div class="row p"><div lang="eo"><p>MIS = "erareco, malĝusteco, malboneco". MIS ĉiam montras manieron aŭ econ de tio, kio staras poste.</p></div><div lang="th"><p>MIS = "ความผิดพลาด, ความไม่ถูกต้อง, ความไม่ดี" MIS แสดงลักษณะหรือคุณสมบัติของสิ่งที่ตามมาเสมอ</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>kalkuli → miskalkuli = kalkuli erare</li></ul></div><div lang="th"><ul><li>kalkuli (คำนวณ) → miskalkuli = คำนวณผิด</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>kompreni → miskompreni = kompreni erare</li></ul></div><div lang="th"><ul><li>kompreni (เข้าใจ) → miskompreni = เข้าใจผิด</li></ul></div></div>
@@ -175,7 +188,7 @@
 <div class="row item"><div lang="eo"><ul><li>mislaŭdi = erare diri, ke io estas bona, dum ĝi fakte estas malbona</li></ul></div><div lang="th"><ul><li>mislaŭdi = พูดอย่างผิด ๆ ว่าสิ่งใดดี ทั้งที่จริงแล้วไม่ดี, ชมผิด</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>mallaŭdi = diri, kiel malbona io estas</li></ul></div><div lang="th"><ul><li>mallaŭdi = พูดว่าสิ่งใดแย่เพียงใด, ติ</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>mismallaŭdi = erare diri, ke io estas malbona, dum ĝi fakte estas bona</li></ul></div><div lang="th"><ul><li>mismallaŭdi = พูดอย่างผิด ๆ ว่าสิ่งใดไม่ดี ทั้งที่จริงแล้วดี, ติผิด</li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="pra"></a>PRA</h2></div><div lang="th"><h2>PRA</h2></div></div>
+<a id="pra"></a><div class="row h2"><div lang="eo"><h2>PRA</h2></div><div lang="th"><h2>PRA</h2></div></div>
 <div class="row p"><div lang="eo"><p>PRA = "antaŭ tre longa tempo, primitiva". PRA montras, ke tio, kio staras poste estas tempe malproksima:</p></div><div lang="th"><p>PRA = "เมื่อนานมาแล้ว, ดั้งเดิม" PRA แสดงว่าสิ่งที่ตามมาอยู่ห่างไกลในทางเวลา:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>homo → prahomo = plej unua kaj primitiva speco de homo</li></ul></div><div lang="th"><ul><li>homo (มนุษย์) → prahomo = มนุษย์ชนิดแรกสุดและดั้งเดิม, มนุษย์ยุคดึกดำบรรพ์</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>arbaro → praarbaro = primitiva, netuŝita arbaro, ekzistanta de nememorebla tempo</li></ul></div><div lang="th"><ul><li>arbaro (ป่า) → praarbaro = ป่าดั้งเดิมที่ไม่ถูกแตะต้อง ซึ่งมีมาตั้งแต่สมัยที่ไม่มีใครจำได้, ป่าดึกดำบรรพ์</li></ul></div></div>
@@ -195,7 +208,7 @@
 <div class="row item"><div lang="eo"><ul><li>filo → prafilo = malproksima vira parenco, kiu devenas de certa persono</li></ul></div><div lang="th"><ul><li>filo (ลูกชาย) → prafilo = ญาติผู้ชายที่ห่างไกลซึ่งสืบเชื้อสายมาจากบุคคลหนึ่ง, ผู้สืบสกุล</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ofte oni uzas prapatroj kaj prafiloj (kun J-finaĵo) ĝenerale pri ies antaŭuloj kaj posteuloj, ofte eĉ sen seksa distingo.</p></div><div lang="th"><p>บ่อยครั้งใช้ prapatroj และ prafiloj (ที่มีตัวลงท้าย -J) ในความหมายทั่วไปว่าบรรพบุรุษและลูกหลานของใครบางคน มักไม่แยกเพศด้วย</p></div></div>
 <div class="row p"><div lang="eo"><p>Ĉe parencovortoj <a href="#bo">PRA povas aperi kune kun la prefiksoj BO kaj GE</a>.</p></div><div lang="th"><p>เมื่อใช้กับคำเรียกญาติ <a href="#bo">PRA อาจปรากฏร่วมกับอุปสรรค BO และ GE ได้</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="re"></a>RE</h2></div><div lang="th"><h2>RE</h2></div></div>
+<a id="re"></a><div class="row h2"><div lang="eo"><h2>RE</h2></div><div lang="th"><h2>RE</h2></div></div>
 <div class="row p"><div lang="eo"><p>RE = "veni aŭ meti denove en la saman lokon kiel antaŭe, denove fari aŭ fariĝi tia kiel antaŭe, fari aŭ okazi ankoraŭ unu fojon en sama aŭ alia maniero". RE estas uzata nur ĉe agaj vortoj, kaj ĉiam montras manieron de la ago:</p></div><div lang="th"><p>RE = "มาหรือวางกลับไปยังที่เดิมเหมือนก่อน, กลับมาทำหรือกลายเป็นเหมือนเดิม, ทำหรือเกิดขึ้นอีกครั้งด้วยวิธีเดิมหรือวิธีอื่น" ใช้ RE เฉพาะกับคำแสดงการกระทำ และแสดงลักษณะของการกระทำเสมอ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>veni → reveni = veni denove al loko, kie oni estis antaŭe</li></ul></div><div lang="th"><ul><li>veni (มา) → reveni = กลับมายังที่ที่เคยอยู่มาก่อน, กลับมา</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>doni → redoni = doni ion al tiu, kiu antaŭe havis tion</li></ul></div><div lang="th"><ul><li>doni (ให้) → redoni = ให้สิ่งใดแก่ผู้ที่เคยมีสิ่งนั้นมาก่อน, คืน</li></ul></div></div>
@@ -209,8 +222,9 @@
 <div class="row item"><div lang="eo"><ul><li>ree = denove, ankoraŭfoje</li></ul></div><div lang="th"><ul><li>ree = อีกครั้ง, อีกหน</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iuj RE-vortoj ekestis pro influo de nacilingvaj vortoj, kaj havas nelogikan signifon. Ekz. reprezenti ordinare ne signifas "prezenti denove", sed "agi anstataŭ iu, en ies nomo". Resumi ne estas "denove sumi", sed "koncize esprimi la esencon". Tiujn, kaj aliajn vortojn, oni nun normale rigardas kiel nekunmetitajn (faritajn el la radikoj REPREZENT kaj RESUM). Returni kaj precipe returna kaj returne estis antaŭe uzataj ankaŭ pri reirado kaj redonado. Nun oni uzas tiujn vortojn nur kiam temas pri efektiva turnado.</p></div><div lang="th"><p>คำที่ขึ้นต้นด้วย RE- บางคำเกิดขึ้นเพราะอิทธิพลของคำในภาษาประจำชาติ และมีความหมายที่ไม่สมเหตุสมผล เช่น reprezenti ตามปกติไม่ได้หมายถึง "นำเสนออีกครั้ง" แต่หมายถึง "ทำหน้าที่แทนใคร, ในนามของใคร", เป็นตัวแทน Resumi ไม่ได้หมายถึง "รวมอีกครั้ง" แต่หมายถึง "แสดงสาระสำคัญอย่างกระชับ", สรุป ปัจจุบันตามปกติถือว่าคำเหล่านี้และคำอื่น ๆ ไม่ใช่คำประสม (สร้างจากรากคำ REPREZENT และ RESUM) Returni และโดยเฉพาะ returna กับ returne แต่ก่อนเคยใช้กับการเดินทางกลับและการคืนของด้วย ปัจจุบันใช้คำเหล่านี้เฉพาะเมื่อเป็นการหันหรือหมุนจริง ๆ</p></div></div>
 
-<nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="29_sufiksoj.html">← <span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a><a rel="next" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="29_sufiksoj.html">← <span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a><a rel="next" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span> →</a></nav>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

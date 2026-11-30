@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""รวมทุกบทเป็น PDF สองภาษาเล่มเดียว (eo ซ้าย | th ขวา) ขนาด A4
+"""รวมทุกบทเป็น PDF เล่มเดียว ขนาด A4
 
-ใช้: python build_pdf.py   (ต้องมี Chrome หรือ Edge ในเครื่อง)
+ใช้: python build_pdf.py            สร้างทั้งสองฉบับ
+     python build_pdf.py th         เฉพาะฉบับภาษาไทย
+     python build_pdf.py eo_th      เฉพาะฉบับสองภาษา (eo ซ้าย | th ขวา)
+(ต้องมี Chrome หรือ Edge ในเครื่อง)
 """
 import os
 import re
@@ -13,15 +16,18 @@ from pathlib import Path
 
 import build
 
-PDF = build.ROOT / 'detala_gramatiko_eo_th.pdf'
+EDITIONS = {  # ฉบับ: (ชื่อเอกสาร, ชื่อรองบนปก)
+    'th': ('ไวยากรณ์ภาษาเอสเปรันโตฉบับละเอียด', '<span lang="th">ฉบับภาษาไทย</span>'),
+    'eo_th': ('Detala gramatiko (eo–th)', 'Esperanto – <span lang="th">ไทย</span>'),
+}
 
 CSS = '''
 @page { size: A4; margin: 15mm 14mm 17mm;
-  @bottom-center { content: counter(page); font: 9pt "Segoe UI", sans-serif; color: #5d6b63; } }
+  @bottom-center { content: counter(page); font: 9pt "Segoe UI", "Noto Sans", "Liberation Sans", sans-serif; color: #5d6b63; } }
 @page :first { @bottom-center { content: ""; } }
 * { box-sizing: border-box; }
-body { margin: 0; color: #1d2521; font: 9.5pt/1.5 "Segoe UI", system-ui, sans-serif; }
-[lang=th] { font-family: "Sarabun", "Noto Sans Thai", "Leelawadee UI", Thonburi, sans-serif; line-height: 1.65; }
+body { margin: 0; color: #1d2521; font: 9.5pt/1.5 "Segoe UI", "Noto Sans", "Liberation Sans", sans-serif; }
+[lang=th] { font-family: "Sarabun", "Noto Sans Thai", "Leelawadee UI", Thonburi, "Segoe UI", "Noto Sans", "Liberation Sans", sans-serif; line-height: 1.65; }
 p, ul, dl, dd, h1, h2, h3, h4 { margin: 0; }
 a { color: #0b7a3b; text-decoration: none; }
 .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
@@ -44,11 +50,17 @@ h1 { font-size: 18pt; color: #0b7a3b; } h2 { font-size: 13pt; } h3 { font-size: 
 ul { padding-left: 1.2em; }
 li ul { padding-left: .2em; list-style: none; color: #5d6b63; }
 li ul ul { padding-left: 1em; }
-dt { font-weight: 600; } dd { padding-left: 1.2em; }
+dt { font-weight: 600; break-after: avoid; } dd { padding-left: 1.2em; }
 table { border-collapse: collapse; font-size: 8.5pt; }
 tr { break-inside: avoid; }
 th, td { border: .5pt solid #cdd6cf; padding: 2pt 5pt; text-align: left; vertical-align: top; }
 th { background: #eff4ef; }
+/* ฉบับภาษาไทย: คอลัมน์เดียว */
+.th { font-size: 10.5pt; }
+.th .row { display: block; }
+.th .row > div, .th .row.item > div { padding-right: 0; }
+.th table { font-size: 9.5pt; }
+.th .src { font-size: 8pt; }
 '''
 
 
@@ -67,14 +79,17 @@ def find_browser():
     sys.exit('ไม่พบ Chrome หรือ Edge')
 
 
-def chapter(name, stem, depth):
+def chapter(name, stem, depth, edition):
     seen, body, pending = set(), [], ''
-    for kind, a, b in build.rows(name, build.load('eo', name), build.load('th', name)):
-        left, right = build.render(a, seen), build.render(b, seen)
+    eo, th = build.load('eo', name), build.load('th', name)
+    for kind, a, b in build.rows(name, th if edition == 'th' else eo, th):
+        left = '' if edition == 'th' else build.render(a, seen)
+        right = build.render(b, seen)
         if kind == 'p' and not re.sub(r'<[^>]+>', '', left + right).strip():
             pending += re.sub(r'</?p>', '', left + right)
             continue
-        body.append(f'<div class="row {kind}"><div lang="eo">{pending}{left}</div><div lang="th">{right}</div></div>')
+        first = '' if edition == 'th' else f'<div lang="eo">{left}</div>'
+        body.append(f'{pending}<div class="row {kind}">{first}<div lang="th">{right}</div></div>')
         pending = ''
     out = '\n'.join(body) + pending
     # ทุกบทอยู่ในไฟล์เดียว: เติมชื่อบทหน้า id และแปลงลิงก์ระหว่างหน้าเป็นลิงก์ในเล่ม
@@ -86,17 +101,18 @@ def chapter(name, stem, depth):
     return f'<section id="{stem}"{cls}>{out}</section>'
 
 
-def main():
+def make(edition, browser):
+    title, sub = EDITIONS[edition]
     toc = [(0, 'README.md')] + [(d, f) for d, _, f in build.toc_of('eo')]
-    parts = [chapter(f, build.page_url(f)[:-5], d) for d, f in toc]
-    doc = f'''<!doctype html><html lang="th"><head><meta charset="utf-8"><title>Detala gramatiko (eo–th)</title>
-<style>{CSS}</style></head><body>
+    parts = [chapter(f, build.page_url(f)[:-5], d, edition) for d, f in toc]
+    doc = f'''<!doctype html><html lang="th"><head><meta charset="utf-8"><title>{title}</title>
+<style>{CSS}</style></head><body class="{edition}">
 <div class="cover"><div class="t">Detala gramatiko</div>
 <div class="s" lang="th">ไวยากรณ์ภาษาเอสเปรันโตฉบับละเอียด</div>
-<div class="s">Esperanto – <span lang="th">ไทย</span></div>
+<div class="s">{sub}</div>
 <div class="c" lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก PMEG) © lernu.net</div></div>
 {chr(10).join(parts)}</body></html>'''
-    browser = find_browser()
+    pdf = build.ROOT / f'detala_gramatiko_{edition}.pdf'
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) if sys.version_info >= (3, 10) \
             else tempfile.TemporaryDirectory() as tmp:
         src, made = Path(tmp) / 'book.html', Path(tmp) / 'book.pdf'
@@ -108,11 +124,21 @@ def main():
         if not made.exists():
             sys.exit('เบราว์เซอร์สร้าง PDF ไม่สำเร็จ')
         try:
-            shutil.copyfile(made, PDF)
+            shutil.copyfile(made, pdf)
         except PermissionError:
-            sys.exit(f'เขียนทับไม่ได้ กรุณาปิดไฟล์ {PDF.name} ที่เปิดอยู่ก่อน')
-    print(f'สร้าง {PDF} ({PDF.stat().st_size / 1e6:.1f} MB)')
-    for w in build.warnings:
+            sys.exit(f'เขียนทับไม่ได้ กรุณาปิดไฟล์ {pdf.name} ที่เปิดอยู่ก่อน')
+    print(f'สร้าง {pdf} ({pdf.stat().st_size / 1e6:.1f} MB)')
+
+
+def main():
+    which = sys.argv[1:] or list(EDITIONS)
+    for e in which:
+        if e not in EDITIONS:
+            sys.exit(f'ไม่รู้จักฉบับ {e} (เลือกได้: {", ".join(EDITIONS)})')
+    browser = find_browser()
+    for e in which:
+        make(e, browser)
+    for w in dict.fromkeys(build.warnings):
         print('คำเตือน:', w)
 
 

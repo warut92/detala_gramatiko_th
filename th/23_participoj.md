@@ -299,12 +299,13 @@ OT
 - Dum la teatraĵo estis [iom post iom] **montrata**, okazis strangaj aferoj en la salono.
    - ระหว่างที่ละครกำลัง[ค่อย ๆ]ถูกแสดง ก็เกิดเรื่องแปลก ๆ ขึ้นในห้องโถง
 - Tiu ĉi komercaĵo estas ĉiam volonte [ree kaj ree] **aĉetata** de mi.
-   - สินค้าชิ้นนี้ถูกฉันซื้อ[ซ้ำแล้วซ้ำเล่า]ด้วยความยินดีเสมอ- Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] **pagataj** de mi.
-     - ฉันขอแจ้งว่าตั้งแต่นี้ไป หนี้สินของลูกชายฉันจะไม่ถูกฉันชำระ[ซ้ำแล้วซ้ำเล่า]อีกต่อไป
-  - Estu trankvila, mia tuta ŝuldo estos [definitive] **pagita** al vi baldaŭ.
-     - ไม่ต้องกังวล หนี้ทั้งหมดของฉันจะถูกชำระให้คุณ[อย่างเด็ดขาด]ในไม่ช้า
-  - Georgo Vaŝington estis [definitive] **naskita** la dudek duan de Februaro de la jaro mil sepcent tridek dua.
-     - จอร์จ วอชิงตันเกิด[แล้วอย่างเด็ดขาด]เมื่อวันที่ยี่สิบสองกุมภาพันธ์ ปีหนึ่งพันเจ็ดร้อยสามสิบสอง
+   - สินค้าชิ้นนี้ถูกฉันซื้อ[ซ้ำแล้วซ้ำเล่า]ด้วยความยินดีเสมอ
+- Mi sciigas, ke de nun la ŝuldoj de mia filo ne estos [ree kaj ree] **pagataj** de mi.
+   - ฉันขอแจ้งว่าตั้งแต่นี้ไป หนี้สินของลูกชายฉันจะไม่ถูกฉันชำระ[ซ้ำแล้วซ้ำเล่า]อีกต่อไป
+- Estu trankvila, mia tuta ŝuldo estos [definitive] **pagita** al vi baldaŭ.
+   - ไม่ต้องกังวล หนี้ทั้งหมดของฉันจะถูกชำระให้คุณ[อย่างเด็ดขาด]ในไม่ช้า
+- Georgo Vaŝington estis [definitive] **naskita** la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+   - จอร์จ วอชิงตันเกิด[แล้วอย่างเด็ดขาด]เมื่อวันที่ยี่สิบสองกุมภาพันธ์ ปีหนึ่งพันเจ็ดร้อยสามสิบสอง
 
 กริยาบางตัวมีสองความหมายที่ต่างกัน และการเลือกรูปกริยาบอกลักษณะและสถานะขึ้นอยู่กับว่าหมายถึงความหมายใด ตัวอย่างคลาสสิกคือกริยา okupi ซึ่งอาจหมายถึง "เข้ายึดครอง" หรือ "ครอบครองไว้" การเข้ายึดเป็นการกระทำที่ตามปกติเกิดขึ้นชั่วขณะ ดังนั้นความสำเร็จจึงน่าสนใจเป็นพิเศษ แต่การครอบครองเป็นเรื่องที่กินเวลานานกว่า ดังนั้นตามปกติความต่อเนื่องจึงน่าสนใจกว่า แต่หลังการเข้ายึดก็ตามมาด้วยการครอบครอง และก่อนการครอบครองตามปกติก็มีการเข้ายึดเกิดขึ้น ดังนั้นกับ okupi จึงมักใช้รูป -AT หรือรูป -IT ได้ตามสะดวกโดยไม่มีความแตกต่างในทางปฏิบัติ: Mi estas tre **okupata** de mia laboro. = Mia laboro nun "tenas min" (plu kaj plu), ĉar ĝi antaŭe "prenis min". (งานของฉันตอนนี้ "ครอบครองฉันไว้" เพราะก่อนหน้านี้มัน "เข้ายึดฉัน") Mi estas tre **okupita** de mia laboro. = Mia laboro (definitive) "prenis min", kaj tial ĝi nun "tenas min". (งานของฉัน "เข้ายึดฉัน" อย่างเด็ดขาดแล้ว ตอนนี้จึง "ครอบครองฉันไว้") อีกตัวอย่างหนึ่งคือกริยา "kovri" (ปกคลุม): Li kovris la plankon per tapiŝo. → La planko estis **kovrita** (de li) per tapiŝo. (พื้นถูก (เขา) ปูด้วยพรม) ในที่นี้เป็นเรื่องของผลลัพธ์ที่เด็ดขาดของการกระทำ "วางบนพื้น" Tapiŝo kovris la plankon. → La planko estis **kovrata** de tapiŝo. (พื้นถูกพรมปกคลุมอยู่) ในที่นี้เป็นเรื่องของความต่อเนื่องทีละน้อยของการกระทำ "วางอยู่บนพื้น" ส่วนใหญ่จะใช้รูป -IT กับกริยาอย่าง okupi และ kovri แต่ก็เลือกได้อย่างอิสระตามความคิดที่ต้องการแสดง
 

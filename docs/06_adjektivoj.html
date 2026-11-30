@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>6 Adjektivoj · 6 คำคุณศัพท์ – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -75,15 +88,15 @@
 = rilata al homoj</li></ul></li></ul></div><div lang="th"><ul><li>homa<ul><li>มนุษย-
 = เกี่ยวกับมนุษย์</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>malaperinta<ul><li>malaperinta
-= tia, ke ĝi jam malaperis</li></ul></li></ul></div><div lang="th"><ul><li>malaperinta<ul><li>ไม่ปรากฎ
+= tia, ke ĝi jam malaperis</li></ul></li></ul></div><div lang="th"><ul><li>malaperinta<ul><li>ไม่ปรากฏ
 = ซึ่งมันได้หายไปแล้ว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ankaŭ <a href="11_pronomoj.html">posedaj pronomoj</a> kaj <a href="19_nombraj_vortoj.html">vicordaj nombrovortoj</a> estas adjektivoj, sed en tiuj vortoj la A-finaĵo havas specialan signifon.</p></div><div lang="th"><p><a href="11_pronomoj.html">คำสรรพนามแสดงความเป็นเจ้าของ</a> และ <a href="19_nombraj_vortoj.html">คำบอกลำดับ</a> เป็นคำคุณศัพท์ด้วยเช่นกัน แต่ตัวลงท้าย -A ในคำเหล่านี้จะมีความหมายพิเศษ</p></div></div>
-<div class="row p"><div lang="eo"><p><a id="adjektivo-tabelo"></a>Post A-finaĵo povas sekvi <a href="08_singularo_pluralo.html">J-finaĵo por pluralo</a>, kaj <a href="12-02_akuzativo.html">akuzativa N-finaĵo</a>. Oni ankaŭ povas meti ambaŭ, sed ĉiam J antaŭ N:</p></div><div lang="th"><p>หลังจากตัวลงท้าย -A สามารถเติม <a href="08_singularo_pluralo.html">ตัวลงท้าย -J</a> สำหรับพหูพจน์และ <a href="12-02_akuzativo.html">ตัวลงท้าย -N</a> สำหรับกรรม เราสามารถใช้ได้ทั้งสองตัวลงท้าย แต่จะไม่เติมตัวลงท้าย J หลัง N</p></div></div>
+<a id="adjektivo-tabelo"></a><div class="row p"><div lang="eo"><p>Post A-finaĵo povas sekvi <a href="08_singularo_pluralo.html">J-finaĵo por pluralo</a>, kaj <a href="12-02_akuzativo.html">akuzativa N-finaĵo</a>. Oni ankaŭ povas meti ambaŭ, sed ĉiam J antaŭ N:</p></div><div lang="th"><p>หลังจากตัวลงท้าย -A สามารถเติม <a href="08_singularo_pluralo.html">ตัวลงท้าย -J</a> สำหรับพหูพจน์และ <a href="12-02_akuzativo.html">ตัวลงท้าย -N</a> สำหรับกรรม เราสามารถใช้ได้ทั้งสองตัวลงท้าย แต่จะไม่เติมตัวลงท้าย J หลัง N</p></div></div>
 <div class="row table"><div lang="eo"><div class="scroll"><table><tbody><tr><td>longaj</td><td>longan</td><td>longajn</td></tr><tr><td>ruĝaj</td><td>ruĝan</td><td>ruĝajn</td></tr><tr><td>miaj</td><td>mian</td><td>miajn</td></tr><tr><td>sesaj</td><td>sesan</td><td>sesajn</td></tr></tbody></table></div></div><div lang="th"><div class="scroll"><table><tbody><tr><td>longaj</td><td>longan</td><td>longajn</td></tr><tr><td>ruĝaj</td><td>ruĝan</td><td>ruĝajn</td></tr><tr><td>miaj</td><td>mian</td><td>miajn</td></tr><tr><td>sesaj</td><td>sesan</td><td>sesajn</td></tr></tbody></table></div></div></div>
 <div class="row p"><div lang="eo"><p>Por <a href="16_komparado.html">komparado</a> oni uzas adjektivojn kune kun la vortetoj pli kaj plej.</p></div><div lang="th"><p>สำหรับ<a href="16_komparado.html">การเปรียบเทียบ</a> เราจะใช้คำคุณศัพท์ร่วมกับคำจุลศัพท์ pli และ plej</p></div></div>
 <div class="row h2"><div lang="eo"><h2>Uzo de adjektivoj</h2></div><div lang="th"><h2>การใช้คำคุณศัพท์</h2></div></div>
 <div class="row p"><div lang="eo"><p>Adjektivoj estas uzataj precipe por priskribi substantivojn.</p></div><div lang="th"><p>คำคุณศัพท์มีหน้าที่หลักคือขยายคำนาม</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="epitetaj_adjektivoj"></a>Epitetaj adjektivoj</h3></div><div lang="th"><h3>คำคุณศัพท์ที่ทำหน้าที่ขยายคำ</h3></div></div>
+<a id="epitetaj_adjektivoj"></a><div class="row h3"><div lang="eo"><h3>Epitetaj adjektivoj</h3></div><div lang="th"><h3>คำคุณศัพท์ที่ทำหน้าที่ขยายคำ</h3></div></div>
 <div class="row p"><div lang="eo"><p>Adjektivoj povas roli kiel epitetoj de substantivoj (rekte priskribantaj adjektivoj). Epitetaj adjektivoj staras plej ofte antaŭ la substantivo, sed ili povas stari ankaŭ post ĝi. Eĉ povas esti adjektivoj samtempe antaŭ kaj post la sama substantivo:</p></div><div lang="th"><p>คำคุณศัพท์สามารถทำหน้าที่เป็นคำขยายคำนามโดยตรง (โดยไม่ผ่านทางกริยา) โดยส่วนใหญ่คำคุณศัพท์ที่ขยายคำนามมักจะวางอยู่ด้านหน้าของคำนาม แต่ก็สามารถวางไว้ด้านหลังคำนาม และยังสามารถวางไว้ได้ทั้งข้างหน้าและข้างหลังคำนามหากมีคำคุณศัพท์หลายตัว</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>granda</strong> domo<ul><li>granda domo</li></ul></li></ul></div><div lang="th"><ul><li><strong>granda</strong> domo<ul><li>บ้านหลังใหญ่</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>domo <strong>granda</strong><ul><li>domo granda</li></ul></li></ul></div><div lang="th"><ul><li>domo <strong>granda</strong><ul><li>บ้านหลังใหญ่</li></ul></li></ul></div></div>
@@ -96,16 +109,14 @@
 <div class="row h3"><div lang="eo"><h3>Predikativaj adjektivoj</h3></div><div lang="th"><h3>คำคุณศัพท์ที่ขยายผ่านทางกริยา</h3></div></div>
 <div class="row p"><div lang="eo"><p>Adjektivo povas ankaŭ priskribi ion <a href="12-01_nominativo.html#predikativo">predikative, pere de verbo</a>:</p></div><div lang="th"><p>คำคุณศัพท์สามารถใช้<a href="12-01_nominativo.html#predikativo">ขยายคำได้โดยผ่านทางกริยา</a></p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La domo estas <strong>granda</strong>.<ul><li>La domo estas granda.</li></ul></li></ul></div><div lang="th"><ul><li>La domo estas <strong>granda</strong>.<ul><li>บ้านนั้นมีขนาดใหญ่</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Granda priskribas la substantivon domo pere de la verbo estas.
-- Tiuj ĉi verkistoj iam iĝos <strong>famaj</strong>.
-  Tiuj ĉi verkistoj iam iĝos famaj.</p></div><div lang="th"><p>  Granda (ใหญ่) ขยายคำนาม domo (บ้าน) โดยผ่านทางกริยา estas (เป็น,อยู่,คือ, มี)
-- Tiuj ĉi verkistoj iam iĝos <strong>famaj</strong>.
-  นักเขียนเหล่านี้จะมีชื่อเสียงสักครั้งหนึ่ง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Famaj priskribas la substantivon verkistoj pere de iĝos.
-- Mi farbis mian domon <strong>blanka</strong>.
-  Mi farbis mian domon blanka.</p></div><div lang="th"><p>  Famaj (โด่งดัง) ขยายคำนาม verkistoj (นักเขียน) โดยผ่านทางกริยา iĝos (จะกลายเป็น)
-- Mi farbis mian domon <strong>blanka</strong>.
-  ฉันทาสีบ้านของฉันให้เป็นสีขาว</p></div></div>
+<div class="row p"><div lang="eo"><p>  Granda priskribas la substantivon domo pere de la verbo estas.</p></div><div lang="th"><p>  Granda (ใหญ่) ขยายคำนาม domo (บ้าน) โดยผ่านทางกริยา estas (เป็น,อยู่,คือ, มี)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tiuj ĉi verkistoj iam iĝos <strong>famaj</strong>.
+Tiuj ĉi verkistoj iam iĝos famaj.</li></ul></div><div lang="th"><ul><li>Tiuj ĉi verkistoj iam iĝos <strong>famaj</strong>.
+นักเขียนเหล่านี้จะมีชื่อเสียงสักครั้งหนึ่ง</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Famaj priskribas la substantivon verkistoj pere de iĝos.</p></div><div lang="th"><p>  Famaj (โด่งดัง) ขยายคำนาม verkistoj (นักเขียน) โดยผ่านทางกริยา iĝos (จะกลายเป็น)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi farbis mian domon <strong>blanka</strong>.
+Mi farbis mian domon blanka.</li></ul></div><div lang="th"><ul><li>Mi farbis mian domon <strong>blanka</strong>.
+ฉันทาสีบ้านของฉันให้เป็นสีขาว</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Blanka priskribas la substantivon domon pere de la verbo farbis.</p></div><div lang="th"><p>  Blanka ขยายาคำนามที่เป็นกรรม domon ผ่านทางกริยา farbis</p></div></div>
 <div class="row h3"><div lang="eo"><h3>Priskribado de aliaj vortoj</h3></div><div lang="th"><h3>การขยายคำประเภทอื่น</h3></div></div>
 <div class="row p"><div lang="eo"><p>Adjektivoj estas uzataj ankaŭ por priskribi substantivecajn vortetojn, ekz. <a href="https://lernu.net/gramatiko/pronomoj.php" target="_blank" rel="noopener">personajn pronomojn</a>, ordinare predikative:</p></div><div lang="th"><p>คำคุณศัพท์สามารถใช้ขยายคำนามจุลศัพท์ ตัวอย่างเช่น <a href="https://lernu.net/gramatiko/pronomoj.php" target="_blank" rel="noopener">บุรุษสรรพนามต่าง ๆ</a> ซึ่งโดยปกติจะผ่านทางกริยา</p></div></div>
@@ -117,46 +128,37 @@
 Ambaŭ ŝajnis dormantaj.</li></ul></div><div lang="th"><ul><li>Ambaŭ ŝajnis <strong>dormantaj</strong>.
 ดูเหมือนว่าทั้งคู่กำลังนอนอยู่</li></ul></div></div>
 <div class="row h3"><div lang="eo"><h3>Substantiveca uzo de adjektivoj</h3></div><div lang="th"><h3>การใช้คำคุณศัพท์ในฐานะคำนาม</h3></div></div>
-<div class="row p"><div lang="eo"><p>Kiam adjektivo rolas kiel epiteto de substantivo, oni iafoje forlasas la substantivon. Tiam la adjektivo kvazaŭ mem transprenas la rolon de substantivo. Tio eblas, kiam la kunteksto klare montras, kiu substantivo estu subkomprenata:</p></div><div lang="th"><p>เมื่อคำคุณศัพท์ทำหน้าที่ขยายคำนามโดยตรง เราสามารถละคำนามนั้นได้ เราจะทำได้ก็ต่อเมื่อบริบทของประโยคแสดงอย่างชัดเจนว่าคำนามนั้นสามารถละได้และไม่ทำให้เกิดความสบสัน</p></div></div>
+<div class="row p"><div lang="eo"><p>Kiam adjektivo rolas kiel epiteto de substantivo, oni iafoje forlasas la substantivon. Tiam la adjektivo kvazaŭ mem transprenas la rolon de substantivo. Tio eblas, kiam la kunteksto klare montras, kiu substantivo estu subkomprenata:</p></div><div lang="th"><p>เมื่อคำคุณศัพท์ทำหน้าที่ขยายคำนามโดยตรง เราสามารถละคำนามนั้นได้ เราจะทำได้ก็ต่อเมื่อบริบทของประโยคแสดงอย่างชัดเจนว่าคำนามนั้นสามารถละได้และไม่ทำให้เกิดความสับสน</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>La palaco de la imperiestro estis <strong>la plej belega</strong> [palaco] en la mondo.</li></ul></div><div lang="th"><ul><li>La palaco de la imperiestro estis <strong>la plej belega</strong> [palaco] en la mondo.</li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La palaco de la imperiestro estis la plej belega [palaco] en la mondo.
-- Mi ne volas tiun ĉi supon, donu al mi <strong>alian</strong> [supon].</p></div><div lang="th"><p>  วังขององค์จักรพรรดินั้น[เป็นวังที่]งดงามที่สุดในโลก
-- Mi ne volas tiun ĉi supon, donu al mi <strong>alian</strong> [supon].</p></div></div>
-<div class="row p"><div lang="eo"><p>  Mi ne volas tiun ĉi supon, donu al mi alian [supon].
-- Tro <strong>malmultaj</strong> [homoj/aŭskultantoj] venis.</p></div><div lang="th"><p>  ฉันไม่ต้องการซุปนี้, เอา[ซุป]อันอื่นมาให้ฉัน
-- Tro <strong>malmultaj</strong> [homoj/aŭskultantoj] venis.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Tro malmultaj [homoj/aŭskultantoj] venis.
-- <strong>Kelkaj</strong> [personoj] el ni alvenis malfrue.</p></div><div lang="th"><p>  มีคน[ผู้คน/ผู้ฟัง]มาน้อยเกินไป
-- <strong>Kelkaj</strong> [personoj] el ni alvenis malfrue.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Kelkaj [personoj] el ni alvenis malfrue.
-- Ni ambaŭ volas <strong>la saman</strong> [aferon]. (Aŭ: Ni ambaŭ volas la samon.)</p></div><div lang="th"><p>  [คน]บางคนในกลุ่มของเรามาถึงช้า
-- Ni ambaŭ volas <strong>la saman</strong> [aferon]. (Aŭ: Ni ambaŭ volas la samon.)</p></div></div>
-<div class="row p"><div lang="eo"><p>  Ni ambaŭ volas la saman [aferon]. (Aŭ: Ni ambaŭ volas la samon.)
-- Vi estas <strong>la unuaj</strong> [personoj], kiujn mi vidas hodiaŭ matene.</p></div><div lang="th"><p>  เราทั้งสองต้องการ[สิ่ง]แบบเดียวกัน (หรือ: เราทั้งสองต้องการเหมือนกัน)
-- Vi estas <strong>la unuaj</strong> [personoj], kiujn mi vidas hodiaŭ matene.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Vi estas la unuaj [personoj], kiujn mi vidas hodiaŭ matene.
-- Via pano estas malpli freŝa, ol <strong>mia</strong> [pano].</p></div><div lang="th"><p>  คุณคือ[บุคคล]คนแรกที่ฉันได้พบเจอเช้านี้.
-- Via pano estas malpli freŝa, ol <strong>mia</strong> [pano].</p></div></div>
-<div class="row p"><div lang="eo"><p>  Via pano estas malpli freŝa, ol mia [pano].
-- Estas nun la <strong>dua</strong> [horo].</p></div><div lang="th"><p>  ขนมปังของคุณสดน้อยกว่า[ขนมปัง]ของฉัน
-- Estas nun la <strong>dua</strong> [horo].</p></div></div>
-<div class="row p"><div lang="eo"><p>  Estas nun la dua [horo].
-- Mi parolas la <strong>Francan</strong> [lingvon].</p></div><div lang="th"><p>  ขณะนี้เป็นเวลาบ่ายสอง[โมง]
-- Mi parolas la <strong>Francan</strong> [lingvon].</p></div></div>
+<div class="row p"><div lang="eo"><p>  La palaco de la imperiestro estis la plej belega [palaco] en la mondo.</p></div><div lang="th"><p>  วังขององค์จักรพรรดินั้น[เป็นวังที่]งดงามที่สุดในโลก</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi ne volas tiun ĉi supon, donu al mi <strong>alian</strong> [supon].</li></ul></div><div lang="th"><ul><li>Mi ne volas tiun ĉi supon, donu al mi <strong>alian</strong> [supon].</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Mi ne volas tiun ĉi supon, donu al mi alian [supon].</p></div><div lang="th"><p>  ฉันไม่ต้องการซุปนี้, เอา[ซุป]อันอื่นมาให้ฉัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tro <strong>malmultaj</strong> [homoj/aŭskultantoj] venis.</li></ul></div><div lang="th"><ul><li>Tro <strong>malmultaj</strong> [homoj/aŭskultantoj] venis.</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Tro malmultaj [homoj/aŭskultantoj] venis.</p></div><div lang="th"><p>  มีคน[ผู้คน/ผู้ฟัง]มาน้อยเกินไป</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Kelkaj</strong> [personoj] el ni alvenis malfrue.</li></ul></div><div lang="th"><ul><li><strong>Kelkaj</strong> [personoj] el ni alvenis malfrue.</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Kelkaj [personoj] el ni alvenis malfrue.</p></div><div lang="th"><p>  [คน]บางคนในกลุ่มของเรามาถึงช้า</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni ambaŭ volas <strong>la saman</strong> [aferon]. (Aŭ: Ni ambaŭ volas la samon.)</li></ul></div><div lang="th"><ul><li>Ni ambaŭ volas <strong>la saman</strong> [aferon]. (Aŭ: Ni ambaŭ volas la samon.)</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Ni ambaŭ volas la saman [aferon]. (Aŭ: Ni ambaŭ volas la samon.)</p></div><div lang="th"><p>  เราทั้งสองต้องการ[สิ่ง]แบบเดียวกัน (หรือ: เราทั้งสองต้องการเหมือนกัน)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Vi estas <strong>la unuaj</strong> [personoj], kiujn mi vidas hodiaŭ matene.</li></ul></div><div lang="th"><ul><li>Vi estas <strong>la unuaj</strong> [personoj], kiujn mi vidas hodiaŭ matene.</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Vi estas la unuaj [personoj], kiujn mi vidas hodiaŭ matene.</p></div><div lang="th"><p>  คุณคือ[บุคคล]คนแรกที่ฉันได้พบเจอเช้านี้.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Via pano estas malpli freŝa, ol <strong>mia</strong> [pano].</li></ul></div><div lang="th"><ul><li>Via pano estas malpli freŝa, ol <strong>mia</strong> [pano].</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Via pano estas malpli freŝa, ol mia [pano].</p></div><div lang="th"><p>  ขนมปังของคุณสดน้อยกว่า[ขนมปัง]ของฉัน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Estas nun la <strong>dua</strong> [horo].</li></ul></div><div lang="th"><ul><li>Estas nun la <strong>dua</strong> [horo].</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Estas nun la dua [horo].</p></div><div lang="th"><p>  ขณะนี้เป็นเวลาบ่ายสอง[โมง]</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi parolas la <strong>Francan</strong> [lingvon].</li></ul></div><div lang="th"><ul><li>Mi parolas la <strong>Francan</strong> [lingvon].</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Mi parolas la Francan [lingvon].</p></div><div lang="th"><p>  ฉันพูด[ภาษา]ฝรั่งเศส</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="adjektivecaj-vortetoj"></a>Adjektivecaj vortetoj</h2></div><div lang="th"><h2>คำคุณศัพท์จุลศัพท์</h2></div></div>
+<a id="adjektivecaj-vortetoj"></a><div class="row h2"><div lang="eo"><h2>Adjektivecaj vortetoj</h2></div><div lang="th"><h2>คำคุณศัพท์จุลศัพท์</h2></div></div>
 <div class="row p"><div lang="eo"><p>Iuj el la vortetoj en Esperanto povas roli adjektivece en frazo, sed ili ne havas A-finaĵon. Tiaj estas <a href="13_tabelvortoj.html">la tabelvortoj je A, U kaj ES</a>, la vorteto ambaŭ kaj <a href="19_nombraj_vortoj.html#numeraloj">la numeraloj</a>.</p></div><div lang="th"><p>คำจุลศัพท์บางคำสามารถทำหน้าที่เป็นเหมือนคำคุณศัพท์ในประโยค แต่คำเหล่านี้จะไม่มีตัวลงท้าย -A ซึ่งก็คือ <a href="13_tabelvortoj.html">คำตารางในกลุ่ม A, U และ ES</a>, คำจุลศัพท์ ambaŭ และ <a href="19_nombraj_vortoj.html#numeraloj">คำบอกจำนวน</a></p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Tiun</strong> straton mi neniam vidis antaŭe.</li></ul></div><div lang="th"><ul><li><strong>Tiun</strong> straton mi neniam vidis antaŭe.</li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Tiun straton mi neniam vidis antaŭe.
-- Mi korektis <strong>ambaŭ</strong> erarojn.</p></div><div lang="th"><p>  ฉันไม่เคยเห็นถนนสายนั้นมาก่อน
-- Mi korektis <strong>ambaŭ</strong> erarojn.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Mi korektis ambaŭ erarojn.
-- Tie loĝas <strong>du</strong> Hungaroj kaj <strong>tri</strong> Kanadanoj.</p></div><div lang="th"><p>  ฉันแก้ไขข้อผิดพลาดทั้งสองแล้ว
-- Tie loĝas <strong>du</strong> Hungaroj kaj <strong>tri</strong> Kanadanoj.</p></div></div>
+<div class="row p"><div lang="eo"><p>  Tiun straton mi neniam vidis antaŭe.</p></div><div lang="th"><p>  ฉันไม่เคยเห็นถนนสายนั้นมาก่อน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi korektis <strong>ambaŭ</strong> erarojn.</li></ul></div><div lang="th"><ul><li>Mi korektis <strong>ambaŭ</strong> erarojn.</li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Mi korektis ambaŭ erarojn.</p></div><div lang="th"><p>  ฉันแก้ไขข้อผิดพลาดทั้งสองแล้ว</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Tie loĝas <strong>du</strong> Hungaroj kaj <strong>tri</strong> Kanadanoj.</li></ul></div><div lang="th"><ul><li>Tie loĝas <strong>du</strong> Hungaroj kaj <strong>tri</strong> Kanadanoj.</li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Tie loĝas du Hungaroj kaj tri Kanadanoj.</p></div><div lang="th"><p>  ชาวฮังการีสองคนและชาวแคนาดาสามคนอาศัยอยู่ที่นั่น</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="05_substantivoj.html">← <span lang="eo">5 Substantivoj</span><span lang="th">5 คำนาม</span></a><a rel="next" href="07_adverboj.html"><span lang="eo">7 Adverboj</span><span lang="th">7 กริยาวิเศษณ์</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

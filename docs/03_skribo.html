@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3 Skribo kaj elparolo · 3 ตัวอักษรและการออกเสียง – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,207 +65,207 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 <div class="row h1"><div lang="eo"><h1>3 Skribo kaj elparolo</h1></div><div lang="th"><h1>3 ตัวอักษรและการออกเสียง</h1></div></div>
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/skribo" target="_blank" rel="noopener">https://lernu.net/gramatiko/skribo</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/skribo" target="_blank" rel="noopener">https://lernu.net/gramatiko/skribo</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="literoj"></a>Literoj</h2></div><div lang="th"><h2>ตัวอักษร</h2></div></div>
+<a id="literoj"></a><div class="row h2"><div lang="eo"><h2>Literoj</h2></div><div lang="th"><h2>ตัวอักษร</h2></div></div>
 <div class="row p"><div lang="eo"><p>Jen la alfabeto de Esperanto:</p></div><div lang="th"><p>นี้คือตัวอักษรในภาษาเอสเปรันโต</p></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_1_1795954305"></a>
+<a id="sb_yw0_1_1795954305"></a><a id="sb_yw0_1_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Aa
 ami
-ami</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_1_1795961176"></a>
+ami</li></ul></div><div lang="th"><ul><li>
 Aa
 ami
 รัก</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_2_1795954305"></a>
+<a id="sb_yw0_2_1795954305"></a><a id="sb_yw0_2_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Bb
 bela
-bela</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_2_1795961176"></a>
+bela</li></ul></div><div lang="th"><ul><li>
 Bb
 bela
 สวย</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_3_1795954305"></a>
+<a id="sb_yw0_3_1795954305"></a><a id="sb_yw0_3_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Cc
 celo
-celo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_3_1795961176"></a>
+celo</li></ul></div><div lang="th"><ul><li>
 Cc
 celo
 จุดประสงค์</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_4_1795954305"></a>
+<a id="sb_yw0_4_1795954305"></a><a id="sb_yw0_4_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ĉĉ
 ĉokolado
-ĉokolado</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_4_1795961176"></a>
+ĉokolado</li></ul></div><div lang="th"><ul><li>
 Ĉĉ
 ĉokolado
 ช็อกโกแลต</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_5_1795954305"></a>
+<a id="sb_yw0_5_1795954305"></a><a id="sb_yw0_5_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Dd
 doni
-doni</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_5_1795961176"></a>
+doni</li></ul></div><div lang="th"><ul><li>
 Dd
 doni
 ให้</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_6_1795954305"></a>
+<a id="sb_yw0_6_1795954305"></a><a id="sb_yw0_6_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ee
 egala
-egala</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_6_1795961176"></a>
+egala</li></ul></div><div lang="th"><ul><li>
 Ee
 egala
 เท่ากัน</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_7_1795954305"></a>
+<a id="sb_yw0_7_1795954305"></a><a id="sb_yw0_7_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ff
 facila
-facila</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_7_1795961176"></a>
+facila</li></ul></div><div lang="th"><ul><li>
 Ff
 facila
 ง่าย</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_8_1795954305"></a>
+<a id="sb_yw0_8_1795954305"></a><a id="sb_yw0_8_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Gg
 granda
-granda</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_8_1795961176"></a>
+granda</li></ul></div><div lang="th"><ul><li>
 Gg
 granda
 ใหญ่</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_9_1795954305"></a>
+<a id="sb_yw0_9_1795954305"></a><a id="sb_yw0_9_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ĝĝ
 ĝui
-ĝui</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_9_1795961176"></a>
+ĝui</li></ul></div><div lang="th"><ul><li>
 Ĝĝ
 ĝui
 สนุกสนาน</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_10_1795954305"></a>
+<a id="sb_yw0_10_1795954305"></a><a id="sb_yw0_10_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Hh
 horo
-horo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_10_1795961176"></a>
+horo</li></ul></div><div lang="th"><ul><li>
 Hh
 horo
 ชั่วโมง</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_11_1795954305"></a>
+<a id="sb_yw0_11_1795954305"></a><a id="sb_yw0_11_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ĥĥ
 ĥoro
-ĥoro</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_11_1795961176"></a>
+ĥoro</li></ul></div><div lang="th"><ul><li>
 Ĥĥ
 ĥoro
 คณะนักร้องประสานเสียง</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_12_1795954305"></a>
+<a id="sb_yw0_12_1795954305"></a><a id="sb_yw0_12_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ii
 infano
-infano</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_12_1795961176"></a>
+infano</li></ul></div><div lang="th"><ul><li>
 Ii
 infano
 เด็ก</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_13_1795954305"></a>
+<a id="sb_yw0_13_1795954305"></a><a id="sb_yw0_13_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Jj
 juna
-juna</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_13_1795961176"></a>
+juna</li></ul></div><div lang="th"><ul><li>
 Jj
 juna
 เยาว์วัย</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_14_1795954305"></a>
+<a id="sb_yw0_14_1795954305"></a><a id="sb_yw0_14_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ĵĵ
 ĵurnalo
-ĵurnalo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_14_1795961176"></a>
+ĵurnalo</li></ul></div><div lang="th"><ul><li>
 Ĵĵ
 ĵurnalo
 หนังสือพิมพ์</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_15_1795954305"></a>
+<a id="sb_yw0_15_1795954305"></a><a id="sb_yw0_15_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Kk
 kafo
-kafo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_15_1795961176"></a>
+kafo</li></ul></div><div lang="th"><ul><li>
 Kk
 kafo
 กาแฟ</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_16_1795954305"></a>
+<a id="sb_yw0_16_1795954305"></a><a id="sb_yw0_16_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ll
 lando
-lando</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_16_1795961176"></a>
+lando</li></ul></div><div lang="th"><ul><li>
 Ll
 lando
 ประเทศ</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_17_1795954305"></a>
+<a id="sb_yw0_17_1795954305"></a><a id="sb_yw0_17_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Mm
 maro
-maro</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_17_1795961176"></a>
+maro</li></ul></div><div lang="th"><ul><li>
 Mm
 maro
 ทะเล</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_18_1795954305"></a>
+<a id="sb_yw0_18_1795954305"></a><a id="sb_yw0_18_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Nn
 nokto
-nokto</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_18_1795961176"></a>
+nokto</li></ul></div><div lang="th"><ul><li>
 Nn
 nokto
 กลางคืน</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_19_1795954305"></a>
+<a id="sb_yw0_19_1795954305"></a><a id="sb_yw0_19_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Oo
 oro
-oro</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_19_1795961176"></a>
+oro</li></ul></div><div lang="th"><ul><li>
 Oo
 oro
 ทองคำ</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_20_1795954305"></a>
+<a id="sb_yw0_20_1795954305"></a><a id="sb_yw0_20_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Pp
 paco
-paco</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_20_1795961176"></a>
+paco</li></ul></div><div lang="th"><ul><li>
 Pp
 paco
 ความสงบสุข</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_21_1795954305"></a>
+<a id="sb_yw0_21_1795954305"></a><a id="sb_yw0_21_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Rr
 rapida
-rapida</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_21_1795961176"></a>
+rapida</li></ul></div><div lang="th"><ul><li>
 Rr
 rapida
 เร็ว</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_22_1795954305"></a>
+<a id="sb_yw0_22_1795954305"></a><a id="sb_yw0_22_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ss
 salti
-salti</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_22_1795961176"></a>
+salti</li></ul></div><div lang="th"><ul><li>
 Ss
 salti
 กระโดด</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_23_1795954305"></a>
+<a id="sb_yw0_23_1795954305"></a><a id="sb_yw0_23_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ŝŝ
 ŝipo
-ŝipo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_23_1795961176"></a>
+ŝipo</li></ul></div><div lang="th"><ul><li>
 Ŝŝ
 ŝipo
 เรือ</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_24_1795954305"></a>
+<a id="sb_yw0_24_1795954305"></a><a id="sb_yw0_24_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Tt
 tago
-tago</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_24_1795961176"></a>
+tago</li></ul></div><div lang="th"><ul><li>
 Tt
 tago
 วัน</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_25_1795954305"></a>
+<a id="sb_yw0_25_1795954305"></a><a id="sb_yw0_25_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Uu
 urbo
-urbo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_25_1795961176"></a>
+urbo</li></ul></div><div lang="th"><ul><li>
 Uu
 urbo
 เมือง</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_26_1795954305"></a>
+<a id="sb_yw0_26_1795954305"></a><a id="sb_yw0_26_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Ŭŭ
 aŭto
-aŭto</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_26_1795961176"></a>
+aŭto</li></ul></div><div lang="th"><ul><li>
 Ŭŭ
 aŭto
 รถยนต์</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_27_1795954305"></a>
+<a id="sb_yw0_27_1795954305"></a><a id="sb_yw0_27_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Vv
 vivo
-vivo</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_27_1795961176"></a>
+vivo</li></ul></div><div lang="th"><ul><li>
 Vv
 vivo
 ชีวิต</li></ul></div></div>
-<div class="row item"><div lang="eo"><ul><li><a id="sb_yw0_28_1795954305"></a>
+<a id="sb_yw0_28_1795954305"></a><a id="sb_yw0_28_1795961176"></a><div class="row item"><div lang="eo"><ul><li>
 Zz
 zebro
-zebro</li></ul></div><div lang="th"><ul><li><a id="sb_yw0_28_1795961176"></a>
+zebro</li></ul></div><div lang="th"><ul><li>
 Zz
 zebro
 ม้าลาย</li></ul></div></div>
@@ -262,11 +275,11 @@ zebro
 <div class="row h3"><div lang="eo"><h3>Supersignoj</h3></div><div lang="th"><h3>เครื่องหมายพิเศษบนตัวอักษร</h3></div></div>
 <div class="row p"><div lang="eo"><p>Ses literoj estas unikaj por Esperanto: Ĉ, Ĝ, Ĥ, Ĵ, Ŝ kaj Ŭ. Ili havas supersignojn. La supersigno ^ nomiĝas cirkumflekso aŭ ĉapelo. La supersigno super U nomiĝas hoketo.</p></div><div lang="th"><p>ในภาษาเอสเปรันโตมีอักษรหกตัวที่เป็นเอกลักษณ์ คือ Ĉ, Ĝ, Ĥ, Ĵ, Ŝ และ Ŭ ซึ่งเป็นตัวอักษรที่มีเครื่องหมายพิเศษอยู่บนตัวอักษร เราเรียกเครื่องหมาย ^ ว่า cirkumflekso หรืออาจเรียกว่า "หมวก" และเครื่องหมายพิเศษบนตัวอักษร U เรียกว่า hoketo หรือ "ตะขอ"</p></div></div>
 <div class="row p"><div lang="eo"><p>Kiam ne eblas uzi la ĝustajn supersignojn, oni povas uzi alternativan skribon. La oficiala alternativo estas la H-skribo, kiu troviĝas en la <strong>Fundamento de Esperanto</strong>. En la H-skribo oni uzas postmetitan H-on anstataŭ la cirkumfleksoj, kaj tute forlasas la hoketon super Ŭ: ch, gh, hh, jh, sh, u. En komputila tekstolaboro, en retpoŝto k.s., multaj uzas postmetitan ikson, X, anstataŭ cirkumflekso kaj hoketo: cx, gx, hx, jx, sx, ux.</p></div><div lang="th"><p>เมื่อไม่สามารถใช้เครื่องหมายพิเศษที่อยู่บนตัวอักษรได้ เราจะใช้ระบบการเขียน H (H-skribo) ซึ่งเป็นระบบการเขียนทางเลือกที่อยู่ใน <strong>Fundamento de Esperanto</strong> หลักการของระบบการเขียน H คือจะวางตัวอักษร H หลังจากตัวอักษรที่ต้องมีเครื่องหมาย cirkumflekso หรือ เครื่องหมายหมวก และสำหรับเครื่องหมาย heketo เหนือตัวอักษร Ŭ จะถูกเอาออก (กล่าวคือ เขียนเป็น U ธรรมดา) : ch, gh, hh, jh, sh, u ส่วนในระบบการประมวลคำในคอมพิวเตอร์ จดหมายอิเล็กทรอนิกส์ ฯลฯ ผู้คนจำนวนมากใช้ระบบอักษร X โดยเราจะเขียนตัวอักษร X หลังจากตัวอักษรแทนที่เครื่องหมายพิเศษที่อยู่บนตัวอักษร: cx, gx, hx, jx, sx, ux</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="elparolo"></a>Elparolo</h2></div><div lang="th"><h2>การออกเสียง</h2></div></div>
+<a id="elparolo"></a><div class="row h2"><div lang="eo"><h2>Elparolo</h2></div><div lang="th"><h2>การออกเสียง</h2></div></div>
 <div class="row p"><div lang="eo"><p>La literoj A, E, I, O kaj U estas <strong>vokaloj</strong>. Ĉiuj aliaj estas <strong>konsonantoj</strong>. Ĉiu litero devas esti elparolata. Ne ekzistas silentaj literoj.</p></div><div lang="th"><p>ตัวอักษร A, E, I, O, และ U เป็น <strong>สระ</strong> ส่วนที่เหลือเป็น <strong>พยัญชนะ</strong> ในภาษาเอสเปรันโตไม่มีตัวอักษรที่ไม่ออกเสียง หรืออาจกล่าวได้อีกอย่างหนึ่งว่า เราจะต้องอ่านออกเสียงตัวอักษรทุกตัว</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="vokaltabelo"></a>Vokaloj</h3></div><div lang="th"><h3>สระ</h3></div></div>
+<a id="vokaltabelo"></a><div class="row h3"><div lang="eo"><h3>Vokaloj</h3></div><div lang="th"><h3>สระ</h3></div></div>
 <div class="row table"><div lang="eo"><div class="scroll"><table><thead><tr><th>Vokalo</th><th>Priskribo</th><th>IFA-sonsimbolo</th></tr></thead><tbody><tr><td>I</td><td>malvasta antaŭa</td><td>[i]</td></tr><tr><td>U</td><td>duonvokalo malvasta malantaŭa</td><td>[u]</td></tr><tr><td>E</td><td>mezvasta antaŭa</td><td>[e]</td></tr><tr><td>O</td><td>mezvasta malantaŭa</td><td>[o]</td></tr><tr><td>A</td><td>vasta</td><td>[a]</td></tr></tbody></table></div></div><div lang="th"><div class="scroll"><table><thead><tr><th>สระ</th><th>คำอธิบาย</th><th>สัญลักษณ์ IPA</th></tr></thead><tbody><tr><td>I</td><td>อี</td><td>[i]</td></tr><tr><td>U</td><td>อู</td><td>[u]</td></tr><tr><td>E</td><td>เอ</td><td>[e]</td></tr><tr><td>O</td><td>โอ</td><td>[o]</td></tr><tr><td>A</td><td>อา</td><td>[a]</td></tr></tbody></table></div></div></div>
-<div class="row h4"><div lang="eo"><h4><a id="akcento"></a>Akcento</h4></div><div lang="th"><h4>การเน้นเสียง</h4></div></div>
+<a id="akcento"></a><div class="row h4"><div lang="eo"><h4>Akcento</h4></div><div lang="th"><h4>การเน้นเสียง</h4></div></div>
 <div class="row p"><div lang="eo"><p>En vortoj kun du aŭ pli da vokaloj, unu vokalo estas elparolata pli forte ol la aliaj. Ĝi havas akcenton. La akcento estas ĉiam sur la antaŭlasta vokalo (majuskla vokalo montras akcenton ĉi tie): tAblo, nenIam, rapIda, taksIo, familIo, revolvEro, krokodIloj, eskImo, diskUtas, mEtro, metrOo, Apud, anstAtaŭ, trIcent, mAlpli, Ekde, kElkmil k.t.p.</p></div><div lang="th"><p>คำที่มีสระตั้งแต่สองตัวขึ้นไปจะมีเสียงสระหนึ่งตัวที่จะถูกเน้นเสียงหนักมากกว่าสระตัวอื่น ซึ่งเสียงเน้นหนักจะเป็นเสียงสระตัวรองสุดท้ายเสมอ (อักษรตัวพิมพ์ใหญ่จะแสดงตำแหน่งเสียงเน้นหนัก) : tAblo, nenIam, rapIda, taksIo, familIo, revolvEro, krokodIloj, eskImo, diskUtas, mEtro, metrOo, Apud, anstAtaŭ, trIcent, mAlpli, Ekde, kElkmil เป็นต้น</p></div></div>
 <div class="row p"><div lang="eo"><p>La finaĵo O povas esti anstataŭigita per <a href="10_apostrofo.html">apostrofo</a>. La apostrofon oni kalkulas kiel vokalon (neelparolatan), kaj la akcento ne ŝanĝiĝas: taksI', familI', revolvEr', metrO'.</p></div><div lang="th"><p>การลงท้ายคำด้วยตัวอักษร O สามารถแทนที่ได้ด้วย <a href="10_apostrofo.html">เครื่องหมายอะพอสทรอฟี</a> (Apostrofo) โดยที่จะถือว่าเครื่องหมายนี้เป็นเหมือนสระตัวหนึ่งแต่ที่ไม่ออกเสียง ซึ่งพยางค์ที่เน้นเสียงหนักก็จะไม่เปลี่ยนแปลง ดังตัวอย่างต่อไปนี้ taksI', familI', revolvEr', metrO'</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Vokala variado</h4></div><div lang="th"><h4>การแปรผันของเสียงสระ</h4></div></div>
@@ -290,7 +303,8 @@ zebro
 <div class="row p"><div lang="eo"><p>La longeco de la konsonantoj estas en Esperanto tute sensignifa. Oni povas elparoli ilin longe, mezlonge aŭ mallonge, laŭplaĉe.</p></div><div lang="th"><p>ความยาวของการออกเสียงพยัญชนะในภาษาเอสเปรันโตไม่มีผลต่อความหมายของคำแต่อย่างใด ฉะนั้นผู้พูดสามารถออกเสียงพยัญชนะได้สั้นยาวได้ตามต้องการ</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="02_terminoj.html">← <span lang="eo">2 Gramatikaj terminoj</span><span lang="th">2 ศัพท์ทางไวยากรณ์</span></a><a rel="next" href="04_vortospecoj.html"><span lang="eo">4 Vortospecoj kaj frazroloj</span><span lang="th">4 ประเภทของคำและหน้าที่ในประโยค</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

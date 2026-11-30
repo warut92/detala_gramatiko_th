@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>5 Substantivoj · 5 คำนาม – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -83,46 +96,32 @@
 <div class="row item"><div lang="eo"><ul><li>Jokohamo<ul><li>Jokohamo
 = nomo de urbo</li></ul></li></ul></div><div lang="th"><ul><li>Jokohamo<ul><li>โยะโกะฮะมะ
 = ชื่อเมือง</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p><a id="substantivo-tabelo"></a>Post substantiva O-finaĵo povas sekvi <a href="08_singularo_pluralo.html">J-finaĵo por pluralo</a>, kaj <a href="12-02_akuzativo.html">akuzativa N-finaĵo</a>. Oni ankaŭ povas meti ambaŭ, sed ĉiam J antaŭ N:</p></div><div lang="th"><p>หลังตัวลงท้าย -O ของคำนาม สามารถเติม<a href="08_singularo_pluralo.html">ตัวลงท้าย -J สำหรับพหูพจน์</a> และ <a href="12-02_akuzativo.html">ตัวลงท้าย -N สำหรับกรรมการก</a> เราสามารถเติมได้ทั้งคู่ แต่ไม่เติม J หลัง N</p></div></div>
+<a id="substantivo-tabelo"></a><div class="row p"><div lang="eo"><p>Post substantiva O-finaĵo povas sekvi <a href="08_singularo_pluralo.html">J-finaĵo por pluralo</a>, kaj <a href="12-02_akuzativo.html">akuzativa N-finaĵo</a>. Oni ankaŭ povas meti ambaŭ, sed ĉiam J antaŭ N:</p></div><div lang="th"><p>หลังตัวลงท้าย -O ของคำนาม สามารถเติม<a href="08_singularo_pluralo.html">ตัวลงท้าย -J สำหรับพหูพจน์</a> และ <a href="12-02_akuzativo.html">ตัวลงท้าย -N สำหรับกรรมการก</a> เราสามารถเติมได้ทั้งคู่ แต่ไม่เติม J หลัง N</p></div></div>
 <div class="row table"><div lang="eo"><div class="scroll"><table><tbody><tr><td>tabloj</td><td>tablon</td><td>tablojn</td></tr><tr><td>hundoj</td><td>hundon</td><td>hundojn</td></tr></tbody></table></div></div><div lang="th"><div class="scroll"><table><tbody><tr><td>tabloj</td><td>tablon</td><td>tablojn</td></tr><tr><td>hundoj</td><td>hundon</td><td>hundojn</td></tr></tbody></table></div></div></div>
 <div class="row p"><div lang="eo"><p>Oni povas anstataŭigi la substantivan finaĵon O per <a href="10_apostrofo.html">apostrofo</a>, sed nur kiam ne sekvas J aŭ N: hund' = hundo, saĝ' = saĝo, am' = amo, kur' = kuro, Jokoham' = Jokohamo.</p></div><div lang="th"><p>คุณสามารถแทนที่คำนามที่ลงท้ายด้วยตัวอักษร O ด้วย <a href="10_apostrofo.html">เครื่องหมาย Apostrofo</a> แต่ได้เฉพาะกรณีที่ไม่ได้มีตัวอักษร J หรือ N ตามหลัง:hund' = hundo, saĝ' = saĝo, am' = amo, kur' = kuro, Jokoham' = Jokohamo</p></div></div>
 <div class="row h2"><div lang="eo"><h2>Uzo de substantivoj</h2></div><div lang="th"><h2>การใช้คำนาม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Substantivoj, aŭ pli ĝuste frazpartoj kun substantivo kiel ĉefvorto, rolas en frazoj precipe kiel <a href="12-01_nominativo.html#subjekto">subjekto</a>, <a href="12-02_akuzativo.html#objekto">objekto</a>, <strong>adjekto</strong> aŭ <a href="12-01_nominativo.html#vokativo">vokativo</a>, sed ili ankaŭ povas roli kiel <strong>suplementa priskribo</strong> aŭ <a href="12-01_nominativo.html#predikativo">predikativa priskribo</a> de alia vorto:</p></div><div lang="th"><p>คำนามหรือวลีที่มีคำนามที่ีทำหน้าที่เป็นคำหลักในประโยคมักมีหน้าที่เป็น <a href="12-01_nominativo.html#subjekto">ประธาน</a>, <a href="12-02_akuzativo.html#objekto">กรรม</a>, <strong>ส่วนขยายภาคแสดง</strong> หรือ<a href="12-01_nominativo.html#vokativo">คำเรียกขาน</a> แต่คำนามหรือวลีนั้นยังสามารถทำหน้าที่เป็น <strong>ส่วนขยายที่ไม่ผ่านทางกริยา</strong> หรือ<a href="12-01_nominativo.html#predikativo">ส่วนขยายผ่านทางกริยา</a> ได้ด้วยเช่นกัน</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La bona virino</strong> trankviligis sian soifon.<ul><li>La bona virino trankviligis sian soifon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La bona virino</strong> trankviligis sian soifon.<ul><li>ผู้หญิงคนดีได้ดับความกระหายน้ำของเธอแล้ว</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La frazparto la bona virino, kies ĉefvorto estas la substantivo virino, rolas kiel subjekto.
-- Mi vidas <strong>leonon</strong>.
-  - Mi vidas leonon.</p></div><div lang="th"><p>  วลี la bona virino ทำหน้าที่เป็นประธาน ซึ่งมี virino เป็นคำหลัก
-- Mi vidas <strong>leonon</strong>.
-  - ฉันเห็นสิงโต</p></div></div>
-<div class="row p"><div lang="eo"><p>  La substantivo leonon rolas kiel objekto (kaj havas tial la akuzativan finaĵon -N).
-- <strong>Ludoviko</strong>, donu al mi panon.
-  - Ludoviko, donu al mi panon.</p></div><div lang="th"><p>  คำว่า leonon ทำหน้าที่เป็นกรรมในที่นี้ (ดังนั้น คำนี้จึงลงท้ายตามรูปแบบของคำนามที่ทำหน้าที่เป็นกรรม โดยตัวลงท้าย -N).
-- <strong>Ludoviko</strong>, donu al mi panon.
-  - ลูโดวิโค, โปรดส่งขนมปังมาให้ฉัน</p></div></div>
-<div class="row p"><div lang="eo"><p>  La frazparto Ludoviko rolas kiel vokativo.
-- <strong>Sur la fenestro</strong> kuŝas krajono kaj plumo.
-  - Sur la fenestro kuŝas krajono kaj plumo.</p></div><div lang="th"><p>  ลูโดวิโค ทำหน้าที่เป็นคำเรียกขาน
-- <strong>Sur la fenestro</strong> kuŝas krajono kaj plumo.
-  - มีดินสอและปากกาวางอยู่บนหน้าต่าง</p></div></div>
-<div class="row p"><div lang="eo"><p>  La substantiva frazparto sur la fenestro rolas kiel loka adjekto (kaj havas tial la lokan prepozicion sur).
-- La dentoj <strong>de leono</strong> estas akraj.
-  - La dentoj de leono estas akraj.</p></div><div lang="th"><p>  วลี sur la fenestro ทำหน้าที่เป็นส่วนขยายภาคแสดงบอกสถานที่ (โดยมีคำบุพบท sur เป็นตัวบ่งบอกสถานที่)
-- La dentoj <strong>de leono</strong> estas akraj.
-  - ฟันสิงของโตแหลม</p></div></div>
-<div class="row p"><div lang="eo"><p>  La substantiva frazparto de leono rolas kiel poseda suplemento de la substantiva frazparto la dentoj (kaj havas tial la prepozicion de).
-- Mi estas <strong>muzikisto</strong>.
-  - Mi estas muzikisto.</p></div><div lang="th"><p>  วลี de leono ทำหน้าที่เป็นส่วนขยายแสดงความเป็นเจ้าของที่ไม่ผ่านทางกริยา (โดยผ่านทางบุพบทแทน) ของคำว่า la dentoj (โดยมีคำบุพบท de เป็นตัวแสดงความเป็นเจ้าของ)
-- Mi estas <strong>muzikisto</strong>.
-  - ฉันเป็นนักดนตรี</p></div></div>
+<div class="row p"><div lang="eo"><p>  La frazparto la bona virino, kies ĉefvorto estas la substantivo virino, rolas kiel subjekto.</p></div><div lang="th"><p>  วลี la bona virino ทำหน้าที่เป็นประธาน ซึ่งมี virino เป็นคำหลัก</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi vidas <strong>leonon</strong>.<ul><li>Mi vidas leonon.</li></ul></li></ul></div><div lang="th"><ul><li>Mi vidas <strong>leonon</strong>.<ul><li>ฉันเห็นสิงโต</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La substantivo leonon rolas kiel objekto (kaj havas tial la akuzativan finaĵon -N).</p></div><div lang="th"><p>  คำว่า leonon ทำหน้าที่เป็นกรรมในที่นี้ (ดังนั้น คำนี้จึงลงท้ายตามรูปแบบของคำนามที่ทำหน้าที่เป็นกรรม โดยตัวลงท้าย -N).</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Ludoviko</strong>, donu al mi panon.<ul><li>Ludoviko, donu al mi panon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ludoviko</strong>, donu al mi panon.<ul><li>ลูโดวิโค, โปรดส่งขนมปังมาให้ฉัน</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La frazparto Ludoviko rolas kiel vokativo.</p></div><div lang="th"><p>  ลูโดวิโค ทำหน้าที่เป็นคำเรียกขาน</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Sur la fenestro</strong> kuŝas krajono kaj plumo.<ul><li>Sur la fenestro kuŝas krajono kaj plumo.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Sur la fenestro</strong> kuŝas krajono kaj plumo.<ul><li>มีดินสอและปากกาวางอยู่บนหน้าต่าง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La substantiva frazparto sur la fenestro rolas kiel loka adjekto (kaj havas tial la lokan prepozicion sur).</p></div><div lang="th"><p>  วลี sur la fenestro ทำหน้าที่เป็นส่วนขยายภาคแสดงบอกสถานที่ (โดยมีคำบุพบท sur เป็นตัวบ่งบอกสถานที่)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La dentoj <strong>de leono</strong> estas akraj.<ul><li>La dentoj de leono estas akraj.</li></ul></li></ul></div><div lang="th"><ul><li>La dentoj <strong>de leono</strong> estas akraj.<ul><li>ฟันสิงของโตแหลม</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  La substantiva frazparto de leono rolas kiel poseda suplemento de la substantiva frazparto la dentoj (kaj havas tial la prepozicion de).</p></div><div lang="th"><p>  วลี de leono ทำหน้าที่เป็นส่วนขยายแสดงความเป็นเจ้าของที่ไม่ผ่านทางกริยา (โดยผ่านทางบุพบทแทน) ของคำว่า la dentoj (โดยมีคำบุพบท de เป็นตัวแสดงความเป็นเจ้าของ)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi estas <strong>muzikisto</strong>.<ul><li>Mi estas muzikisto.</li></ul></li></ul></div><div lang="th"><ul><li>Mi estas <strong>muzikisto</strong>.<ul><li>ฉันเป็นนักดนตรี</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La substantivo muzikisto rolas kiel predikativa priskribo de la subjekto mi.</p></div><div lang="th"><p>  คำว่า muzikisto ทำหน้าที่เป็นส่วนขยายผ่านทางกริยาที่เป็นคำนามของประธาน mi</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="substantivecaj-vortetoj"></a>Substantivecaj vortetoj</h2></div><div lang="th"><h2>คำนามจุลศัพท์</h2></div></div>
+<a id="substantivecaj-vortetoj"></a><div class="row h2"><div lang="eo"><h2>Substantivecaj vortetoj</h2></div><div lang="th"><h2>คำนามจุลศัพท์</h2></div></div>
 <div class="row p"><div lang="eo"><p>Iuj el la vortetoj en Esperanto povas roli substantivece en frazo, sed ili ne havas O-finaĵon. Tiaj estas <a href="11_pronomoj.html">la personaj pronomoj</a>, <a href="13_tabelvortoj.html">la tabelvortoj je U kaj O</a>, <a href="03_skribo.html">la nomoj de la Esperantaj literoj</a>, <a href="19_nombraj_vortoj.html#numeraloj">la numeraloj</a> kaj la vorteto ambaŭ.</p></div><div lang="th"><p>คำจุลศัพท์บางคำสามารถทำหน้าที่เหมือนคำนามในประโยคได้ แต่คำเหล่านี้จะไม่มีตัวลงท้าย -O คำพวกนี้คือ <a href="11_pronomoj.html">บุรุษสรรพนาม</a>, <a href="13_tabelvortoj.html">คำตารางในกลุ่ม U และ O</a>, <a href="03_skribo.html">ชื่อของตัวอักษรในภาษาเอสเปรันโต</a>, <a href="19_nombraj_vortoj.html#numeraloj">คำบอกจำนวน</a> และคำจุลศัพท์ ambaŭ</p></div></div>
 <div class="row p"><div lang="eo"><p><a href="20_kvantaj_vortoj.html">Ankaŭ kvantaj adverboj povas roli substantivece.</a></p></div><div lang="th"><p><a href="20_kvantaj_vortoj.html">กริยาวิเศษณ์บอกปริมาณก็สามารถทำหน้าที่เป็นคำนามได้เช่นกัน</a></p></div></div>
 <div class="row h2"><div lang="eo"><h2>Propraj nomoj</h2></div><div lang="th"><h2>คำวิสามานยนาม</h2></div></div>
 <div class="row p"><div lang="eo"><p>Plene Esperantigitaj propraj nomoj ĉiam havas O-finaĵon: Anno, Petro, Teodoro, Mario... Ankaŭ ne-Esperantigitaj propraj nomoj estas substantivoj, sed ili ordinare ne havas O-finaĵon: Anna, Peter, Theodore Roosevelt, Marie Curie, Deng Xiaoping. Ĉe tiaj nomoj oni povas forlasi la akuzativan N-finaĵon, eĉ se la frazrolo principe postulas tian finaĵon. Legu pli detale en <a href="12-02_akuzativo.html">la klarigoj pri N-finaĵo</a>.</p></div><div lang="th"><p>คำวิสามานยนามที่ปรับตามไวยากรณ์ภาษาเอสเปรันโตแล้วจะต้องลงท้ายด้วยตัวอักษร O: Anno, Petro, Teodoro, Mario... อย่างไรก็ตาม คำวิสามานยนามที่ไม่ได้ปรับตามไวยากรณ์ภาษาเอสเปรันโตก็ยังถือเป็นคำนาม, แต่คำเหล่านั้นมักจะไม่ได้ลงท้ายด้วยตัวอักษร O: Anna, Peter, Theodore Roosevelt, Marie Curie, Deng Xiaoping ในการใช้ชื่อเหล่านี้เราสามารถละตัวลงท้ายคำนามที่ทำหน้าที่เป็นกรรม ซึ่งโดยปกติต้องลงท้ายด้วยตัวอักษร N ได้, ต่อให้หน้าที่ของคำนั้นในประโยคต้องใช้ตัวลงท้ายแบบนั้นก็ตามที สำหรับรายละเอียดเพิ่มเติมอ่าน <a href="12-02_akuzativo.html">คำอธิบายของตัวลงท้าย -N</a></p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="04_vortospecoj.html">← <span lang="eo">4 Vortospecoj kaj frazroloj</span><span lang="th">4 ประเภทของคำและหน้าที่ในประโยค</span></a><a rel="next" href="06_adjektivoj.html"><span lang="eo">6 Adjektivoj</span><span lang="th">6 คำคุณศัพท์</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

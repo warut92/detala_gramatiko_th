@@ -296,9 +296,7 @@ Kiam oni vortigas frazeton pere de verba finaĵo aŭ O-finaĵo, la finaĵo repre
    - la pli multaj → plimulto
 
   = grupo, kiu estas pli multnombra (ol alia)
-- <a id="miljaro"></a>
-
-  mil jaroj → [mil jaroj]-(periodo)-O → miljaro
+- <a id="miljaro"></a>mil jaroj → [mil jaroj]-(periodo)-O → miljaro
    - mil jaroj → miljaro
 
   = periodo de mil jaroj. La kombino jarmilo kaj la frazetvorto miljaro havas precize la saman signifon. Ambaŭ estas ĝustaj, sed ili estas konstruitaj laŭ du malsamaj principoj. Kombinoj estas tamen ĝenerale pli oftaj kaj pli bazaj, kaj tial fine la kombino jarmilo fariĝis pli populara.

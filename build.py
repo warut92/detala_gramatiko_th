@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""สร้างเว็บสองภาษา (eo ซ้าย | th ขวา) จาก eo/*.md และ th/*.md ลงใน docs/
+"""สร้างเว็บจาก eo/*.md และ th/*.md ลงใน docs/ (ดูสองภาษาคู่กัน หรือเลือกทีละภาษา)
 
 ใช้: python build.py   (ไม่ต้องติดตั้งไลบรารีเพิ่ม)
 """
@@ -94,7 +94,11 @@ def parse(text):
         elif any(x.startswith(':   ') for x in lines):
             out.append(('dl', lines))
         else:
-            out.append(('p', '\n'.join(lines)))
+            # รายการที่ต่อท้ายย่อหน้าโดยไม่มีบรรทัดว่างคั่น: แยกออกเป็นรายการ
+            cut = next((i for i, x in enumerate(lines) if re.match(r'\s*[-*+] ', x)), len(lines))
+            out.append(('p', '\n'.join(lines[:cut])))
+            if cut < len(lines):
+                out += parse('\n' + '\n'.join(lines[cut:]))
     return out
 
 
@@ -156,25 +160,40 @@ def rows(name, eo, th):
 
 
 # ---------- หน้าเว็บ ----------
+ANCHOR = r'<a id="[^"]+"></a>'
 PAGE = '''<!doctype html>
 <html lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {{
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try {{ m = m || localStorage.getItem('lang'); }} catch (e) {{}}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+}})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ">{nav}</nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
 {body}
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป">{prev}{next}</nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>
@@ -218,7 +237,10 @@ def main():
                 # แถวที่มีแต่ anchor: ยกไปไว้กับแถวถัดไป
                 pending += re.sub(r'</?p>', '', left + right)
                 continue
-            body.append(f'<div class="row {kind}"><div lang="eo">{pending}{left}</div>'
+            # ย้าย anchor ออกนอกคอลัมน์ ให้ลิงก์ #id ใช้ได้แม้ซ่อนภาษาใดภาษาหนึ่ง
+            pending += ''.join(re.findall(ANCHOR, left + right))
+            left, right = re.sub(ANCHOR, '', left), re.sub(ANCHOR, '', right)
+            body.append(f'{pending}<div class="row {kind}"><div lang="eo">{left}</div>'
                         f'<div lang="th">{right}</div></div>')
             pending = ''
         body.append(pending)

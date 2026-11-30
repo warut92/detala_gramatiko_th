@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12.1 Nominativo · 12.1 กรรตุการก – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -63,7 +76,7 @@
 <div class="row item"><div lang="eo"><ul><li><a href="#vokativo">vokativo</a></li></ul></div><div lang="th"><ul><li><a href="#vokativo">คำเรียกขาน</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="#nominacio">nominacio</a></li></ul></div><div lang="th"><ul><li><a href="#nominacio">คำเรียกชื่อ</a></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><a href="#predikativo">predikativo</a></li></ul></div><div lang="th"><ul><li><a href="#predikativo">ส่วนขยายผ่านทางกริยา</a></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="subjekto"></a>Subjekto</h2></div><div lang="th"><h2>ประธาน</h2></div></div>
+<a id="subjekto"></a><div class="row h2"><div lang="eo"><h2>Subjekto</h2></div><div lang="th"><h2>ประธาน</h2></div></div>
 <div class="row p"><div lang="eo"><p>Subjekto estas tio, kio faras la agon de la predikato. La subjekto estu ĉiam en nominativo:</p></div><div lang="th"><p>ประธานคือผู้ที่เป็นผู้กระทำการของภาคแสดง ประธานจะเป็นกรรตุการกเสมอ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>La patro</strong> donis al mi dolĉan pomon.<ul><li>La patro donis al mi dolĉan pomon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>La patro</strong> donis al mi dolĉan pomon.<ul><li>พ่อให้แอปเปิ้ลหวานฉัน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ili</strong> promenadis.<ul><li>Ili promenadis.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ili</strong> promenadis.<ul><li>พวกเขาเดินเล่น</li></ul></li></ul></div></div>
@@ -75,80 +88,44 @@
 <div class="row item"><div lang="eo"><ul><li>Estis iam <strong>malgranda knabino</strong>.<ul><li>Estis iam malgranda knabino.</li></ul></li></ul></div><div lang="th"><ul><li>Estis iam <strong>malgranda knabino</strong>.<ul><li>เคยมีสาวน้อยคนหนึ่ง</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mankas al mi <strong>nenio</strong>.<ul><li>Mankas al mi nenio.</li></ul></li></ul></div><div lang="th"><ul><li>Mankas al mi <strong>nenio</strong>.<ul><li>ฉันไม่ขาดเหลืออะไรเลย</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Ŝi</strong> estas tre maljuna.<ul><li>Ŝi estas tre maljuna.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Ŝi</strong> estas tre maljuna.<ul><li>เธออายุมากแล้ว</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="vokativo"></a>Vokativo</h2></div><div lang="th"><h2>คำเรียกขาน</h2></div></div>
+<a id="vokativo"></a><div class="row h2"><div lang="eo"><h2>Vokativo</h2></div><div lang="th"><h2>คำเรียกขาน</h2></div></div>
 <div class="row p"><div lang="eo"><p>La frazrolo vokativo montras, al kiu la eldiraĵo estas celata. Vokativo ordinare estas la nomo de la alparolato, eldirata aparte por veki ties atenton. Vokativo estas normale apartigita de la resto de la frazo per komo aŭ komoj. Vokativo estu ĉiam en nominativo:</p></div><div lang="th"><p>คำเรียกขานเป็นบทบาทประโยคแสดงให้เห็นว่าผู้พูดตั้งใจพูดถึง คำเรียกขานมักจะเป็นชื่อของผู้ฟัง ซึ่งพูดแยกจากประโยคเพื่อสร้างความสนใจ ในการเขียนคำเรียกขานนั้นจะถูกแยกออกจากประโยคด้วยจุดหรือลูกน้ำ และคำเรียนขานนั้นจะเป็นกรรตุการกเสมอ:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Elizabeto</strong>, ĉu vi scias, kie la hundo estas?<ul><li>Elizabeto, ĉu vi scias, kie la hundo estas?</li></ul></li></ul></div><div lang="th"><ul><li><strong>Elizabeto</strong>, ĉu vi scias, kie la hundo estas?<ul><li>เอลิซาเบธ คุณรู้ไหมว่าสุนัขอยู่ที่ไหน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi konstatis, <strong>kara Petro</strong>, ke vi ne estis en la lernejo hodiaŭ.<ul><li>Mi konstatis, kara Petro, ke vi ne estis en la lernejo hodiaŭ.</li></ul></li></ul></div><div lang="th"><ul><li>Mi konstatis, <strong>kara Petro</strong>, ke vi ne estis en la lernejo hodiaŭ.<ul><li>ฉันสังเกตว่าปีเตอร์ วันนี้คุณไม่ได้ไปโรงเรียน</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi deziras al vi bonan tagon, <strong>sinjoro</strong>!<ul><li>Mi deziras al vi bonan tagon, sinjoro!</li></ul></li></ul></div><div lang="th"><ul><li>Mi deziras al vi bonan tagon, <strong>sinjoro</strong>!<ul><li>ฉันขอให้คุณมีวันที่ดี</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Estimata prezidanto</strong>, mi ŝatus fari jenan proponon.<ul><li>Estimata prezidanto, mi ŝatus fari jenan proponon.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Estimata prezidanto</strong>, mi ŝatus fari jenan proponon.<ul><li>เรียนท่านประธานที่เคารพ ข้าพเจ้าขอเสนอดังต่อไปนี้</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="nominacio"></a>Nominacio</h2></div><div lang="th"><h2>คำเรียกชื่อ</h2></div></div>
+<a id="nominacio"></a><div class="row h2"><div lang="eo"><h2>Nominacio</h2></div><div lang="th"><h2>คำเรียกชื่อ</h2></div></div>
 <div class="row p"><div lang="eo"><p>Substantiva frazparto povas havi epiteton, kiu montras la identecon de la afero, normale per ĝia propra nomo. Tia <strong>nominacio</strong> staras ĉiam post sia ĉefvorto, kaj estu en nominativo:</p></div><div lang="th"><p>นามวลีสามารถมีคำขยายความแสดงตัวตนของสิ่งนั้นได้ โดยเราจะเรียกว่า <strong>คำเรียกชื่อ</strong> และจะอยู่หน้าคำที่เป็นชื่อเสมอ และเป็นกรรตุการก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tio estis en la monato <strong>Majo</strong>.<ul><li>Tio estis en la monato Majo.</li></ul></li></ul></div><div lang="th"><ul><li>Tio estis en la monato <strong>Majo</strong>.<ul><li>นั่นคือในเดือนพฤษภาคม</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La monato nomiĝas "Majo". Majo estas nominacia epiteto de la vorto monato.
-- Ni vizitis la urbon <strong>Seulo</strong>.
-   - Ni vizitis la urbon Seulo.
-- La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn <strong>Londono</strong>.
-   - La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn Londono.
-- Sinjoro <strong>Petro</strong> kaj lia edzino tre amas miajn infanojn.
-   - Sinjoro Petro kaj lia edzino tre amas miajn infanojn.</p></div><div lang="th"><p>  เดือนนั้นเรียกว่า "พฤษภาคม" Majo เป็นคำขยายเรียกชื่อของ monato
-- Ni vizitis la urbon <strong>Seulo</strong>.
-   - พวกเราไปเยี่ยมชมกรุงโซลกันมา
-- La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn <strong>Londono</strong>.
-   - เมืองหลวงของบริเตนใหญ่คือลอนดอน แต่แคนาดาและสหรัฐอเมริกาก็มีเมืองในลอนดอนเช่นกัน
-- Sinjoro <strong>Petro</strong> kaj lia edzino tre amas miajn infanojn.
-   - คุณปีเตอร์และภรรยารักลูก ๆ ของฉันมาก</p></div></div>
+<div class="row p"><div lang="eo"><p>  La monato nomiĝas "Majo". Majo estas nominacia epiteto de la vorto monato.</p></div><div lang="th"><p>  เดือนนั้นเรียกว่า "พฤษภาคม" Majo เป็นคำขยายเรียกชื่อของ monato</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ni vizitis la urbon <strong>Seulo</strong>.<ul><li>Ni vizitis la urbon Seulo.</li></ul></li></ul></div><div lang="th"><ul><li>Ni vizitis la urbon <strong>Seulo</strong>.<ul><li>พวกเราไปเยี่ยมชมกรุงโซลกันมา</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn <strong>Londono</strong>.<ul><li>La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn Londono.</li></ul></li></ul></div><div lang="th"><ul><li>La ĉefurbo de Britio estas Londono, sed ankaŭ en Kanado kaj Usono oni havas urbojn <strong>Londono</strong>.<ul><li>เมืองหลวงของบริเตนใหญ่คือลอนดอน แต่แคนาดาและสหรัฐอเมริกาก็มีเมืองในลอนดอนเช่นกัน</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Sinjoro <strong>Petro</strong> kaj lia edzino tre amas miajn infanojn.<ul><li>Sinjoro Petro kaj lia edzino tre amas miajn infanojn.</li></ul></li></ul></div><div lang="th"><ul><li>Sinjoro <strong>Petro</strong> kaj lia edzino tre amas miajn infanojn.<ul><li>คุณปีเตอร์และภรรยารักลูก ๆ ของฉันมาก</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Oni povas ofte enmeti kiu nomiĝas antaŭ nominacio: monato, kiu nomiĝas Majo; urbon, kiu nomiĝas Seulo; urbojn, kiuj nomiĝas Londono.</p></div><div lang="th"><p>เราสามารถใช้ kiu nomiĝas หลังคำเรียกชื่อได้เช่นกัน: monato, kiu nomiĝas Majo; urbon, kiu nomiĝas Seulo; urbojn, kiuj nomiĝas Londono</p></div></div>
 <div class="row p"><div lang="eo"><p>Ne uzu la prepozicion <a href="12-03-04_de.html">de</a> antaŭ nominacio: la urbo <strong>de</strong> Nov-Jorko, la ŝtato <strong>de</strong> Keralo, la Popola Respubliko <strong>de</strong> Ĉinujo. Ĝustaj estas nur: la urbo Nov-Jorko, la ŝtato Keralo, la Popola Respubliko Ĉinujo.</p></div><div lang="th"><p>หลีกเลี่ยงการใช้คำบุพบท <a href="12-03-04_de.html">de</a> หลังคำเรียกชื่อ: la urbo <strong>de</strong> Nov-Jorko, la ŝtato <strong>de</strong> Keralo, la Popola Respubliko <strong>de</strong> Ĉinujo ที่ถูกต้องมีเพียง: la urbo Nov-Jorko, la ŝtato Keralo, la Popola Respubliko Ĉinujo</p></div></div>
 <div class="row p"><div lang="eo"><p>Komparu nominacion kun <a href="21_apozicio.html">apozicio</a>.</p></div><div lang="th"><p>เปรียบเทียบคำเรียกชื่อกับ<a href="21_apozicio.html">ส่วนขยายหลังคำนาม</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="predikativo"></a>Predikativo</h2></div><div lang="th"><h2>ส่วนขยายผ่านทางกริยา</h2></div></div>
+<a id="predikativo"></a><div class="row h2"><div lang="eo"><h2>Predikativo</h2></div><div lang="th"><h2>ส่วนขยายผ่านทางกริยา</h2></div></div>
 <div class="row p"><div lang="eo"><p>Predikativo estas frazparto, kiu <strong>priskribas</strong> la subjekton aŭ la objekton <strong>pere de la predikato</strong>. Predikativo normale estas nominativa.</p></div><div lang="th"><p>ส่วนขยายผ่านทางกริยาเป็นส่วนหนึ่งของประโยคที่<strong>ขยาย</strong>เป็นประธานหรือกรรม<strong>ผ่านทางภาคแสดง</strong> (หรือกริยา) โดยปกติจะเป็นกรรตุการก</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="subjekta-predikativo"></a>Subjekta predikativo</h3></div><div lang="th"><h3>ส่วนขยายประธานผ่านกริยา</h3></div></div>
+<a id="subjekta-predikativo"></a><div class="row h3"><div lang="eo"><h3>Subjekta predikativo</h3></div><div lang="th"><h3>ส่วนขยายประธานผ่านกริยา</h3></div></div>
 <div class="row p"><div lang="eo"><p>La verbo esti estas la ĉefa verbo, kiu ligas priskribon al subjekto. Aliaj priskribaj verboj estas ekz. (far)iĝi, ŝajni, montriĝi kaj nomiĝi.</p></div><div lang="th"><p>กริยา esti เป็นกริยาหลักที่เชื่อมโยงคำขยายกับประธาน กริยาในกลุ่มเดียวกันมีเช่น (far)iĝi, ŝajni, montriĝi และ nomiĝi</p></div></div>
 <div class="row p"><div lang="eo"><p>Subjekta predikativo estas plej ofte adjektivo (adjektiva frazparto) aŭ adjektiveca vorteto:</p></div><div lang="th"><p>ส่วนขยายผ่านทางกริยาที่เป็นประธานมักเป็นคำคุณศัพท์ (ส่วนของคำคุณศัพท์ในประโยค) หรือจุลศัพท์ที่เป็นคุณศัพท์:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi estis <strong>terure malbela</strong>.<ul><li>Ŝi estis terure malbela.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi estis <strong>terure malbela</strong>.<ul><li>เธอน่าเกลียดน่ากลัวมาก</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Terure malbela estas priskribo de ŝi. La priskribo estas perata de la verbo estis.
-- La patro estas <strong>sana</strong>.
-   - La patro estas sana.</p></div><div lang="th"><p>  Terure malbela เป็นคำขยายของ ŝi โดยผ่านทางคำกริยา estis
-- La patro estas <strong>sana</strong>.
-   - พ่อมีสุขภาพแข็งแรง</p></div></div>
-<div class="row p"><div lang="eo"><p>  Sana estas priskribo de la patro.
-- La dentoj de leono estas <strong>akraj</strong>.
-   - La dentoj de leono estas akraj.
-- Ili fariĝis <strong>trankvilaj</strong>.
-   - Ili fariĝis trankvilaj.
-- La juna vidvino fariĝis denove <strong>fianĉino</strong>.
-   - La juna vidvino fariĝis denove fianĉino.
-- Ŝi aspektis <strong>kolera</strong>.
-   - Ŝi aspektis kolera.</p></div><div lang="th"><p>  Sana เป็นขยายของ la patro
-- La dentoj de leono estas <strong>akraj</strong>.
-   - ฟันของสิงโตนั้นแหลมคม
-- Ili fariĝis <strong>trankvilaj</strong>.
-   - พวกเขาสงบลง
-- La juna vidvino fariĝis denove <strong>fianĉino</strong>.
-   - หญิงม่ายสาวกลายเป็นคู่หมั้นอีกครั้ง
-- Ŝi aspektis <strong>kolera</strong>.
-   - เธอดูเหมือนโกรธ</p></div></div>
-<div class="row p"><div lang="eo"><p>  Kun aspekti oni tamen tre ofte uzas adverban manieran adjekton anstataŭ adjektiva predikativo: En la novaj vestoj ŝi aspektis tiel <strong>elegante</strong> kaj <strong>bele</strong>.
-- Ordinare li ne estas <strong>tia</strong>.
-   - Ordinare li ne estas tia.</p></div><div lang="th"><p>  อย่างไรก็ตาม สำหรับ aspekti เรามักจะใช้ส่วนขยายภาคแสดงที่เป็นกริยาวิเศษณ์แทนส่วนขยายผ่านทางกริยาที่เป็นคุณศัพท์: En la novaj vestoj ŝi aspektis tiel <strong>elegante</strong> kaj <strong>bele</strong>.
-- Ordinare li ne estas <strong>tia</strong>.
-   - ปกติแล้วเขาไม่ใช่แบบนั้น</p></div></div>
+<div class="row p"><div lang="eo"><p>  Terure malbela estas priskribo de ŝi. La priskribo estas perata de la verbo estis.</p></div><div lang="th"><p>  Terure malbela เป็นคำขยายของ ŝi โดยผ่านทางคำกริยา estis</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La patro estas <strong>sana</strong>.<ul><li>La patro estas sana.</li></ul></li></ul></div><div lang="th"><ul><li>La patro estas <strong>sana</strong>.<ul><li>พ่อมีสุขภาพแข็งแรง</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Sana estas priskribo de la patro.</p></div><div lang="th"><p>  Sana เป็นขยายของ la patro</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>La dentoj de leono estas <strong>akraj</strong>.<ul><li>La dentoj de leono estas akraj.</li></ul></li></ul></div><div lang="th"><ul><li>La dentoj de leono estas <strong>akraj</strong>.<ul><li>ฟันของสิงโตนั้นแหลมคม</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ili fariĝis <strong>trankvilaj</strong>.<ul><li>Ili fariĝis trankvilaj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili fariĝis <strong>trankvilaj</strong>.<ul><li>พวกเขาสงบลง</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>La juna vidvino fariĝis denove <strong>fianĉino</strong>.<ul><li>La juna vidvino fariĝis denove fianĉino.</li></ul></li></ul></div><div lang="th"><ul><li>La juna vidvino fariĝis denove <strong>fianĉino</strong>.<ul><li>หญิงม่ายสาวกลายเป็นคู่หมั้นอีกครั้ง</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ŝi aspektis <strong>kolera</strong>.<ul><li>Ŝi aspektis kolera.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi aspektis <strong>kolera</strong>.<ul><li>เธอดูเหมือนโกรธ</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Kun aspekti oni tamen tre ofte uzas adverban manieran adjekton anstataŭ adjektiva predikativo: En la novaj vestoj ŝi aspektis tiel <strong>elegante</strong> kaj <strong>bele</strong>.</p></div><div lang="th"><p>  อย่างไรก็ตาม สำหรับ aspekti เรามักจะใช้ส่วนขยายภาคแสดงที่เป็นกริยาวิเศษณ์แทนส่วนขยายผ่านทางกริยาที่เป็นคุณศัพท์: En la novaj vestoj ŝi aspektis tiel <strong>elegante</strong> kaj <strong>bele</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ordinare li ne estas <strong>tia</strong>.<ul><li>Ordinare li ne estas tia.</li></ul></li></ul></div><div lang="th"><ul><li>Ordinare li ne estas <strong>tia</strong>.<ul><li>ปกติแล้วเขาไม่ใช่แบบนั้น</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La adjektiveca vorteto tia priskribas la subjekton li pere de estas.</p></div><div lang="th"><p>  คำจุลศัพท์คุณศัพท์ tia ขยายประธาน li ผ่านทาง estas</p></div></div>
 <div class="row p"><div lang="eo"><p>Subjekta predikativo povas ankaŭ esti substantiva frazparto en nominativo:</p></div><div lang="th"><p>ส่วนขยายประธานผ่านทางกริยานี้ยังสามารถเป็นนามวลีในกรรตุการก:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Leono estas <strong>besto</strong>.<ul><li>Leono estas besto.</li></ul></li></ul></div><div lang="th"><ul><li>Leono estas <strong>besto</strong>.<ul><li>สิงโตเป็นสัตว์</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Besto estas (speca) priskribo de leono.
-- Januaro estas <strong>la unua monato de la jaro</strong>.
-   - Januaro estas la unua monato de la jaro.
-- Mi scias, <strong>kio</strong> mi estas.
-   - Mi scias, kio mi estas.
-- Mia frato fariĝos <strong>doktoro</strong>.
-   - Mia frato fariĝos doktoro.</p></div><div lang="th"><p>  Besto เป็นอธิบาย(ประเภท)ของ leono
-- Januaro estas <strong>la unua monato de la jaro</strong>.
-   - มกราคมเป็นเดือนแรกของปี
-- Mi scias, <strong>kio</strong> mi estas.
-   - ฉันรู้ว่าฉันเป็นอะไร
-- Mia frato fariĝos <strong>doktoro</strong>.
-   - พี่ชายของฉันจะเป็นหมอ</p></div></div>
+<div class="row p"><div lang="eo"><p>  Besto estas (speca) priskribo de leono.</p></div><div lang="th"><p>  Besto เป็นอธิบาย(ประเภท)ของ leono</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Januaro estas <strong>la unua monato de la jaro</strong>.<ul><li>Januaro estas la unua monato de la jaro.</li></ul></li></ul></div><div lang="th"><ul><li>Januaro estas <strong>la unua monato de la jaro</strong>.<ul><li>มกราคมเป็นเดือนแรกของปี</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi scias, <strong>kio</strong> mi estas.<ul><li>Mi scias, kio mi estas.</li></ul></li></ul></div><div lang="th"><ul><li>Mi scias, <strong>kio</strong> mi estas.<ul><li>ฉันรู้ว่าฉันเป็นอะไร</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mia frato fariĝos <strong>doktoro</strong>.<ul><li>Mia frato fariĝos doktoro.</li></ul></li></ul></div><div lang="th"><ul><li>Mia frato fariĝos <strong>doktoro</strong>.<ul><li>พี่ชายของฉันจะเป็นหมอ</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Subjekta predikativo povas ankaŭ esti substantiva frazparto kun prepozicio. Tia priskribo montras econ. Oni povas ofte transformi tian priskribon en adjektivon:</p></div><div lang="th"><p>ส่วนขยายประธานผ่านกริยาอาจเป็นคำนามวลีที่มีคำบุพบท คำอธิบายดังกล่าวแสดงให้เห็นคุณสมบัติ คำอธิบายดังกล่าวสามารถเปลี่ยนเป็นคำคุณศัพท์ได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li estas hodiaŭ <strong>en kolera humoro</strong>. = Li estas hodiaŭ <strong>kolerhumora</strong>.<ul><li>Li estas hodiaŭ en kolera humoro. = Li estas hodiaŭ kolerhumora.</li></ul></li></ul></div><div lang="th"><ul><li>Li estas hodiaŭ <strong>en kolera humoro</strong>. = Li estas hodiaŭ <strong>kolerhumora</strong>.<ul><li>วันนี้เขาอยู่ในอารมณ์โกรธ = วันนี้เขาโกรธ</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili estas <strong>de la sama speco</strong>. = Ili estas <strong>samspecaj</strong>.<ul><li>Ili estas de la sama speco. = Ili estas samspecaj.</li></ul></li></ul></div><div lang="th"><ul><li>Ili estas <strong>de la sama speco</strong>. = Ili estas <strong>samspecaj</strong>.<ul><li>พวกมันมาจากประเภทเดียวกัน = พวกมันเป็นประเภทเดียวกัน</li></ul></li></ul></div></div>
@@ -157,20 +134,14 @@
 <div class="row item"><div lang="eo"><ul><li>Estas pli <strong>bone</strong>, ke ni tie ĉi manĝu kaj iru en la urbon vespere.<ul><li>Estas pli bone, ke ni tie ĉi manĝu kaj iru en la urbon vespere.</li></ul></li></ul></div><div lang="th"><ul><li>Estas pli <strong>bone</strong>, ke ni tie ĉi manĝu kaj iru en la urbon vespere.<ul><li>น่าจะดีว่า ถ้าเราทานข้าวที่นี่และเข้าเมืองเย็นนี้</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Oni uzas adverbon anstataŭ adjektivo ankaŭ kiam ne ekzistas subjekto. Tiam la predikativo priskribas la tutan situacion:</p></div><div lang="th"><p>ใช้กริยาวิเศษณ์แทนคำคุณศัพท์เมื่อไม่มีประธาน โดยส่วนขยายผ่านทางกริยาจะทำหน้าที่อธิบายประโยคทั้งหมด:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Estis al mi tiel <strong>terure</strong>!<ul><li>Estis al mi tiel terure!</li></ul></li></ul></div><div lang="th"><ul><li>Estis al mi tiel <strong>terure</strong>!<ul><li>มันแย่มากสำหรับฉัน</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Estis terure estas ĝenerala priskribo de la situacio.
-- Ĉu hodiaŭ estas <strong>varme</strong> aŭ <strong>malvarme</strong>?
-   - Ĉu hodiaŭ estas varme aŭ malvarme?</p></div><div lang="th"><p>  Estis terure คือคำอธิบายความหมายของประโยค
-- Ĉu hodiaŭ estas <strong>varme</strong> aŭ <strong>malvarme</strong>?
-   - วันนี้ร้อนหรือว่าหนาว</p></div></div>
+<div class="row p"><div lang="eo"><p>  Estis terure estas ĝenerala priskribo de la situacio.</p></div><div lang="th"><p>  Estis terure คือคำอธิบายความหมายของประโยค</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Ĉu hodiaŭ estas <strong>varme</strong> aŭ <strong>malvarme</strong>?<ul><li>Ĉu hodiaŭ estas varme aŭ malvarme?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu hodiaŭ estas <strong>varme</strong> aŭ <strong>malvarme</strong>?<ul><li>วันนี้ร้อนหรือว่าหนาว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Se subjekto estas subkomprenata substantivo aŭ pronomo, oni uzu adjektivan formon: La mastro traktis min tre bone, kaj estis tre <strong>afabla</strong>. = ...kaj li estis tre <strong>afabla</strong>. Estu <strong>kuraĝa</strong>! = Vi estu <strong>kuraĝa</strong>!</p></div><div lang="th"><p>หากประธานเป็นคำนามหรือสรรพนามที่ละเอาไว้ ให้ใช้คำคุณศัพท์แทน: La mastro traktis min tre bone, kaj estis tre <strong>afabla</strong>. = ...kaj li estis tre <strong>afabla</strong>. Estu <strong>kuraĝa</strong>! = Vi estu <strong>kuraĝa</strong>!</p></div></div>
-<div class="row h3"><div lang="eo"><h3><a id="objekta-predikativo"></a>Objekta predikativo</h3></div><div lang="th"><h3>ส่วนขยายกรรมผ่านกริยา</h3></div></div>
+<a id="objekta-predikativo"></a><div class="row h3"><div lang="eo"><h3>Objekta predikativo</h3></div><div lang="th"><h3>ส่วนขยายกรรมผ่านกริยา</h3></div></div>
 <div class="row p"><div lang="eo"><p>Kelkaj verboj povas peri priskribon de sia objekto. Kvankam tiaj predikativoj priskribas objekton, ili ne ricevu la finaĵon N:</p></div><div lang="th"><p>คำกริยาบางคำสามารถขยายกรรมผ่านทางกริยาได้ โดยไม่ใช้ตัวลงท้ายด้วย N:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Vi farbas la domon <strong>ruĝan</strong>. (= Vi farbas la ruĝan domon.)<ul><li>Vi farbas la domon ruĝan. (= Vi farbas la ruĝan domon.)</li></ul></li></ul></div><div lang="th"><ul><li>Vi farbas la domon <strong>ruĝan</strong>. (= Vi farbas la ruĝan domon.)<ul><li>คุณทาสีบ้านสีแดง (= คุณทาสีบ้านที่มีสีแดง)</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Ruĝan estas ĉi tie <strong>epiteto</strong> de la domon. = Vi farbas tiun domon, kiu jam estas ruĝa. Oni ne diras, kiun koloron ĝi nun ricevas.
-- Vi farbas la domon <strong>ruĝa</strong>. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.
-   - Vi farbas la domon ruĝa. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.</p></div><div lang="th"><p>  Ruĝan เป็น <strong>คำขยายโดยตรง</strong>ของ la domon = คุณทาสีบ้านที่มีสีแดง ซึ่งไม่ได้บอกว่าตอนนี้สีบ้านทาสีอะไร
-- Vi farbas la domon <strong>ruĝa</strong>. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.
-   - คุณทาสีบ้านสีแดง = คุณทาสีบ้านจนกลายเป็นสีแดง</p></div></div>
+<div class="row p"><div lang="eo"><p>  Ruĝan estas ĉi tie <strong>epiteto</strong> de la domon. = Vi farbas tiun domon, kiu jam estas ruĝa. Oni ne diras, kiun koloron ĝi nun ricevas.</p></div><div lang="th"><p>  Ruĝan เป็น <strong>คำขยายโดยตรง</strong>ของ la domon = คุณทาสีบ้านที่มีสีแดง ซึ่งไม่ได้บอกว่าตอนนี้สีบ้านทาสีอะไร</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Vi farbas la domon <strong>ruĝa</strong>. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.<ul><li>Vi farbas la domon ruĝa. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.</li></ul></li></ul></div><div lang="th"><ul><li>Vi farbas la domon <strong>ruĝa</strong>. = Vi farbas la domon tiel, ke ĝi fariĝas ruĝa.<ul><li>คุณทาสีบ้านสีแดง = คุณทาสีบ้านจนกลายเป็นสีแดง</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Ruĝa estas <strong>predikativo</strong> de la domon, do objekta predikativo. La ruĝeco aperas pro la ago farbi. Oni ne diras, kiun koloron la domo antaŭe havis. (Oni ankaŭ povas diri: Vi farbas <strong>ruĝa</strong> la domon. Sed ne eblas: Vi farbas la <strong>ruĝa</strong> domon.)</p></div><div lang="th"><p>  Ruĝa คือ <strong>ส่วนขยายผ่านทางกริยา</strong>ของ la domon ดังนั้นส่วนขยายกรรมผ่านกริยา สีแดงปรากฏขึ้นเนื่องจากการกระทำของกริยา farbi โดยไม่ได้บอกว่าบ้านเป็นสีอะไร (หรือสามารถใช้: Vi farbas <strong>ruĝa</strong> la domon. แต่ไม่สามารถใช้: Vi farbas la <strong>ruĝa</strong> domon.)</p></div></div>
 <div class="row p"><div lang="eo"><p>Objekta predikativo povas esti adjektivo aŭ adjektiveca vorteto:</p></div><div lang="th"><p>ส่วนขยายกรรมผ่านกริยาอาจเป็นคำคุณศัพท์หรือคำจุลศัพท์คุณศัพท์:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĉu vi farbos vian ruĝan domon <strong>verda</strong>?<ul><li>Ĉu vi farbos vian ruĝan domon verda?</li></ul></li></ul></div><div lang="th"><ul><li>Ĉu vi farbos vian ruĝan domon <strong>verda</strong>?<ul><li>คุณจะทาสีบ้านสีแดงของคุณเป็นสีเขียวไหม</li></ul></li></ul></div></div>
@@ -180,11 +151,10 @@
 <div class="row item"><div lang="eo"><ul><li>La ĝojo kaj surprizo faris lin <strong>muta</strong>!<ul><li>La ĝojo kaj surprizo faris lin muta!</li></ul></li></ul></div><div lang="th"><ul><li>La ĝojo kaj surprizo faris lin <strong>muta</strong>!<ul><li>ความสุขและความประหลาดใจทำให้เขาเป็นใบ้(พูดไม่ออก)</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Iafoje ĉi tia adjektiva priskribo de objekto sence respondas al kiam-frazo, kaj montras staton, kiu ne dependas de la predikata ago. Tiam oni povas ja uzi akuzativon:</p></div><div lang="th"><p>บางครั้งคำคุณศัพท์ที่ขยายกรรมที่เชื่อมโยงกับประโยคแสดงเวลาและแสดงสถานะไม่ขึ้นอยู่กับการกระทำที่มาจากส่วนขยายผ่านทางกริยา ในกรณีนี้คุณสามารถใช้กรรมการกได้:</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni lin trovis <strong>malvivan</strong>. = Ni lin trovis, kiam li estis malviva.<ul><li>Ni lin trovis malvivan. = Ni lin trovis, kiam li estis malviva.</li></ul></li></ul></div><div lang="th"><ul><li>Ni lin trovis <strong>malvivan</strong>. = Ni lin trovis, kiam li estis malviva.<ul><li>พวกเราพบเขาตาย = เราพบเขาเมื่อเขาตายแล้ว</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  La N de malvivan povas helpi al klareco, sed oni ankaŭ povas ĝin forlasi. Sen N-finaĵo la signifo ankaŭ povas esti: Ni lin trovis, kaj trovis, ke li estas malviva.
-- Mi ŝatas la matenmanĝajn ovojn <strong>malmolaj(n)</strong>. = Mi ŝatas la matenmanĝajn ovojn, kiam ili estas malmolaj.
-  Mi ŝatas, ke la matenmanĝaj ovoj estu malmolaj.</p></div><div lang="th"><p>  ตัวลงท้าย N ของ malvivan ช่วยให้เกิดความชัดเจน แต่ก็สามารถละเว้นได้เช่นกัน หากไม่มีตัวลงท้าย N ลงท้าย ก็มีความหมายว่า: Ni lin trovis, kaj trovis, ke li estas malviva. (พวกเราพบเขา และพบว่าเขาตายแล้ว)
-- Mi ŝatas la matenmanĝajn ovojn <strong>malmolaj(n)</strong>. = Mi ŝatas la matenmanĝajn ovojn, kiam ili estas malmolaj.
-  Mi ŝatas, ke la matenmanĝaj ovoj estu malmolaj.</p></div></div>
+<div class="row p"><div lang="eo"><p>  La N de malvivan povas helpi al klareco, sed oni ankaŭ povas ĝin forlasi. Sen N-finaĵo la signifo ankaŭ povas esti: Ni lin trovis, kaj trovis, ke li estas malviva.</p></div><div lang="th"><p>  ตัวลงท้าย N ของ malvivan ช่วยให้เกิดความชัดเจน แต่ก็สามารถละเว้นได้เช่นกัน หากไม่มีตัวลงท้าย N ลงท้าย ก็มีความหมายว่า: Ni lin trovis, kaj trovis, ke li estas malviva. (พวกเราพบเขา และพบว่าเขาตายแล้ว)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi ŝatas la matenmanĝajn ovojn <strong>malmolaj(n)</strong>. = Mi ŝatas la matenmanĝajn ovojn, kiam ili estas malmolaj.
+Mi ŝatas, ke la matenmanĝaj ovoj estu malmolaj.</li></ul></div><div lang="th"><ul><li>Mi ŝatas la matenmanĝajn ovojn <strong>malmolaj(n)</strong>. = Mi ŝatas la matenmanĝajn ovojn, kiam ili estas malmolaj.
+Mi ŝatas, ke la matenmanĝaj ovoj estu malmolaj.</li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Mi ŝatas la matenmanĝajn ovojn malmolaj(n). = Mi ŝatas la matenmanĝajn ovojn, kiam ili estas malmolaj. Mi ŝatas, ke la matenmanĝaj ovoj estu malmolaj.
 Iuj uzas N en tiaj ĉi frazoj. Aliaj preferas adjektivon sen N. La signifodiferenco praktike estas nula.</li></ul></div><div lang="th"><ul><li>ฉันชอบไข่ต้มมื้อเช้าแข็ง ๆ = ฉันชอบไข่มื้อเช้าตอนที่มันแข็ง(ต้มสุก) ฉันชอบไข่ต้มมื้อเช้าแบบแข็ง ๆ
 บางคนใช้ตัวลงท้าย N และก็มีบางคนชอบแบบไม่มีตัวลงท้าย N ซึ่งได้ความหมายที่ไม่แตกต่างกัน</li></ul></div></div>
@@ -198,18 +168,16 @@ Iuj uzas N en tiaj ĉi frazoj. Aliaj preferas adjektivon sen N. La signifodifere
 <div class="row item"><div lang="eo"><ul><li>Mi preferas ĝin <strong>sen sukero</strong>.<ul><li>Mi preferas ĝin sen sukero.</li></ul></li></ul></div><div lang="th"><ul><li>Mi preferas ĝin <strong>sen sukero</strong>.<ul><li>ฉันชอบมันแบบไม่มีน้ำตาลมากกว่า</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Se la objekto estas infinitivo aŭ subfrazo oni uzas adverbon kiel objektan predikativon. Tio praktike okazas preskaŭ nur kun la verboj opinii kaj trovi (en la speciala signifo "opinii [ke io estas ia]"):</p></div><div lang="th"><p>ถ้ากรรมเป็นกริยาสภาวมาลาหรืออนุประโยคเราจะใช้กริยาวิเศษณ์เป็นส่วนขยายกรรมผ่านกริยา ซึ่งเรามักใช้กับกริยา opinii และ trovi เท่านั้น (ในความหมาย "คิดว่า, พบว่า"):</p></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili trovis saĝe <strong>forkuri</strong>.<ul><li>Ili trovis saĝe forkuri.</li></ul></li></ul></div><div lang="th"><ul><li>Ili trovis saĝe <strong>forkuri</strong>.<ul><li>พวกเขาพบว่าเป็นการฉลาดที่จะหลบหนี</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  (Ili opiniis, ke forkuri estas saĝe.)
-- Mi opinias taŭge, <strong>ke Petro faru la tutan laboron sola</strong>.
-   - Mi opinias taŭge, ke Petro faru la tutan laboron sola.</p></div><div lang="th"><p>  (พวกเขาคิดว่าการวิ่งหนีเป็นเรื่องฉลาด)
-- Mi opinias taŭge, <strong>ke Petro faru la tutan laboron sola</strong>.
-   - ฉันคิดว่าเป็นการเหมาะสมที่ปีเตอร์จะทำงานทั้งหมดคนเดียว</p></div></div>
+<div class="row p"><div lang="eo"><p>  (Ili opiniis, ke forkuri estas saĝe.)</p></div><div lang="th"><p>  (พวกเขาคิดว่าการวิ่งหนีเป็นเรื่องฉลาด)</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi opinias taŭge, <strong>ke Petro faru la tutan laboron sola</strong>.<ul><li>Mi opinias taŭge, ke Petro faru la tutan laboron sola.</li></ul></li></ul></div><div lang="th"><ul><li>Mi opinias taŭge, <strong>ke Petro faru la tutan laboron sola</strong>.<ul><li>ฉันคิดว่าเป็นการเหมาะสมที่ปีเตอร์จะทำงานทั้งหมดคนเดียว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  (Mi opiniis, ke tio, ke Petro faru la tutan laboron sola, estas taŭga.)</p></div><div lang="th"><p>  (ฉันคิดว่าการให้ปีเตอร์ทำงานทั้งหมดคนเดียว เป็นสิ่งที่เหมาะสมแล้ว)</p></div></div>
 <div class="row p"><div lang="eo"><p>Noto: Laŭ iuj gramatikistoj oni uzu adjektivon en tiaj frazoj, ĉar ili opinias, ke adverba formo povas esti miskomprenata kiel maniera adjekto. Ili do rekomendas, ke oni diru ekz. Ili trovis saĝa <strong>forkuri</strong>.</p></div><div lang="th"><p>ข้อสังเกต: ตามที่นักไวยากรณ์บางคนกล่าวไว้ ควรใช้คำคุณศัพท์ในประโยคแบบนี้ เพราะพวกเขาคิดว่าการใช้กริยาวิเศษณ์สามารถเข้าใจผิดว่าเป็นส่วนขยายภาคแสดงที่ทำหน้าที่แสดงถึงวิธีการ จึงแนะนำให้ใช้ ตัวอย่างเช่น Ili trovis saĝa <strong>forkuri</strong>.</p></div></div>
 <div class="row h4"><div lang="eo"><h4>Kontrolmetodo</h4></div><div lang="th"><h4>วิธีการตรวจสอบ</h4></div></div>
 <div class="row p"><div lang="eo"><p>Se oni hezitas, ĉu temas pri epiteto aŭ objekta predikativo, oni povas anstataŭigi la objekton per pronomo (lin, ŝin, ĝin, ilin k.s.). Epiteton oni tiam emas forpreni, ĉar ĝi estas parto de la objekto. Predikativon oni tamen emas konservi, ĉar ĝi estas memstara frazparto necesa por la senco de la frazo: Ĉu vi farbas la domon <strong>ruĝan</strong>? → Ĉu vi farbas ĝin? Ruĝan estas epiteto. Ĉu vi farbas la domon <strong>ruĝa</strong>? → Ĉu vi farbas ĝin <strong>ruĝa</strong>? Ruĝa estas objekta predikativo.</p></div><div lang="th"><p>หากคุณลังเลว่าส่วนนั้นเป็นส่วนขยายโดยตรงหรือเป็นส่วนขยายกรรมผ่านกริยา คุณสามารถตรวจสอบได้โดยการแทนที่กรรมนั้นด้วยสรรพนาม (lin, ŝin, ĝin, ilin หรือคำอื่น) ถ้าเป็นส่วนขยายโดยตรงสามารถที่จะละคำนั้นออกได้ เพราะคำนั้นเป็นส่วนหนึ่งของกรรม แต่ถ้าเป็นส่วนขยายกรรมผ่านทางกริยาจะมีแนวโน้มที่จะต้องคงรักษาไว้ เนื่องจากเป็นส่วนของประโยคที่จำเป็นสำหรับความหมายของประโยค: Ĉu vi farbas la domon <strong>ruĝan</strong>? → Ĉu vi farbas ĝin? Ruĝa เป็นส่วนขยายโดยตรง Ĉu vi farbas la domon <strong>ruĝa</strong>? → Ĉu vi farbas ĝin <strong>ruĝa</strong>? Ruĝa เป็นส่วนขยายกรรมผ่านกริยา</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="12_rolmontriloj.html">← <span lang="eo">12 Rolmontriloj</span><span lang="th">12 ส่วนแสดงหน้าที่ของคำ</span></a><a rel="next" href="12-02_akuzativo.html"><span lang="eo">12.2 Akuzativo</span><span lang="th">12.2 กรรมการก</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>

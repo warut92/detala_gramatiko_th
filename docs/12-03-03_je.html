@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12.3.3 Je · 12.3.3 Je – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ สารบัญ</button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
 <a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
 </header>
 <nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
 <a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
@@ -52,7 +65,7 @@
 <a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
 <a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
 <a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
-<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นอุปสรรคหรือปัจจัย</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
 </nav>
 <main>
 <div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
@@ -60,56 +73,39 @@
 <div class="row quote"><div lang="eo"><p class="src"><a href="https://lernu.net/gramatiko/je" target="_blank" rel="noopener">https://lernu.net/gramatiko/je</a></p></div><div lang="th"><p class="src"><a href="https://lernu.net/gramatiko/je" target="_blank" rel="noopener">https://lernu.net/gramatiko/je</a></p></div></div>
 <div class="row p"><div lang="eo"><p>Je estas prepozicio sen difinita signifo. La origina intenco estis, ke oni uzu je en ĉiuj abstraktaj okazoj, por kiuj ne ekzistas alia prepozicio. Tial en la frua tempo oni uzis je tre multe. Nuntempe je estas pli malofta, kaj montras precipe <a href="#je-horo">horon</a> kaj <a href="#je-mezuro">mezuron</a>. Ĝenerale oni evitu je, se pli bona alternativo ekzistas.</p></div><div lang="th"><p>Je เป็นคำบุพบทที่ไม่มีความหมายเฉพาะเจาะจง แต่เดิมทีนั้นกำหนดให้ je ถูกใช้ในสถานการณ์นามธรรมทั้งหมด และในกรณีที่ไม่มีคำบุพบทอื่นใช้แทนกันได้ ผู้พูดภาษาเอสเปรันโตในยุคเริ่มแรกใช้ je บ่อยในระดับหนึ่ง แต่ในปัจจุบัน je ใช้น้อยครั้งกว่าเดิมมาก และโดยส่วนใหญ่ใช้เพื่อบอก <a href="#je-horo">เวลาในแต่ละวัน</a> และ <a href="#je-mezuro">ข้อมูลที่ได้จากการวัด</a>. โดยทั่วไปแล้วเราขอให้หลีกเลี่ยงการใช้ je ถ้ามีคำศัพท์อื่นใช้แทนกันได้</p></div></div>
 <div class="row p"><div lang="eo"><p>Ofte oni povas uzi N-finaĵon anstataŭ je, precipe por <a href="12-02_akuzativo.html#mezuro">mezuro</a> kaj <a href="12-02_akuzativo.html#tempopunkto">tempopunkto</a>.</p></div><div lang="th"><p>ตัวลงท้าย -N สามารถใช้แทนที่ je ได้ โดยเฉพาะอย่างยิ่งสำหรับ <a href="12-02_akuzativo.html#mezuro">ค่าที่ได้จากการวัด</a> และ <a href="12-02_akuzativo.html#tempopunkto">จุดต่างๆ ในกาลเวลา</a></p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-horo"></a>Horo kaj aliaj tempopunktoj</h2></div><div lang="th"><h2>เวลาของแต่ละวันและจุดอื่นๆ ในกาลเวลา</h2></div></div>
+<a id="je-horo"></a><div class="row h2"><div lang="eo"><h2>Horo kaj aliaj tempopunktoj</h2></div><div lang="th"><h2>เวลาของแต่ละวันและจุดอื่นๆ ในกาลเวลา</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ni prenos la buson <strong>je dudek (minutoj) antaŭ la deka (horo)</strong>.<ul><li>Ni prenos la buson je dudek (minutoj) antaŭ la deka (horo).</li></ul></li></ul></div><div lang="th"><ul><li>Ni prenos la buson <strong>je dudek (minutoj) antaŭ la deka (horo)</strong>.<ul><li>เราจะขึ้นรถบัสเมื่ออีกยี่สิบนาทีจะสิบโมง (เก้านาฬิกาสี่สิบนาที).</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Tio okazis <strong>je Pasko</strong>.<ul><li>Tio okazis je Pasko.</li></ul></li></ul></div><div lang="th"><ul><li>Tio okazis <strong>je Pasko</strong>.<ul><li>สิ่งนั้นเกิดเมื่ออีสเตอร์.</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li><strong>Je la lasta fojo</strong> mi permesas al vi fari tion.<ul><li>Je la lasta fojo mi permesas al vi fari tion.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Je la lasta fojo</strong> mi permesas al vi fari tion.<ul><li>ฉันจะให้คุณทำสิ่งนั้นเป็นครั้งสุดท้าย.</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-mezuro"></a>Mezuro</h2></div><div lang="th"><h2>การวัด</h2></div></div>
+<a id="je-mezuro"></a><div class="row h2"><div lang="eo"><h2>Mezuro</h2></div><div lang="th"><h2>การวัด</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Vi certe estas <strong>je duono da kapo</strong> pli alta ol mi. = ...duonon da kapo pli alta ol mi.<ul><li>Vi certe estas je duono da kapo pli alta ol mi. = ...duonon da kapo pli alta ol mi.</li></ul></li></ul></div><div lang="th"><ul><li>Vi certe estas <strong>je duono da kapo</strong> pli alta ol mi. = ...duonon da kapo pli alta ol mi.<ul><li>คุณค่อนข้างที่จะสูงกว่าฉันเป็นระยะราวๆ ครึ่งหนึ่งของหัว=...สูงกว่าฉันอยู่ครึ่่งหนึ่งของหัว</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>Ordinare oni uzas <a href="12-02_akuzativo.html#mezuro">N-finaĵon</a> por montri mezuron.</p></div><div lang="th"><p>โดย <a href="12-02_akuzativo.html#mezuro">ตัวลงท้าย -N</a> โดยพื้นฐานแล้วใช้เพื่อบอกค่าที่ได้จากการวัด.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-manko"></a>Manko, abundo kaj sopiro</h2></div><div lang="th"><h2>ความขาดแคลน, ความอุดมสมบูรณ์, และความปรารถนา</h2></div></div>
+<a id="je-manko"></a><div class="row h2"><div lang="eo"><h2>Manko, abundo kaj sopiro</h2></div><div lang="th"><h2>ความขาดแคลน, ความอุดมสมบูรณ์, และความปรารถนา</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ĝi estas libera <strong>je mankoj</strong>.<ul><li>Ĝi estas libera je mankoj.</li></ul></li></ul></div><div lang="th"><ul><li>Ĝi estas libera <strong>je mankoj</strong>.<ul><li>มันเป็นอิสระแห่งความผิดพลาด.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Aŭ ...de mankoj.
-- Abram estis tre riĉa <strong>je brutoj, arĝento, kaj oro</strong>.
-   - Abram estis tre riĉa je brutoj, arĝento, kaj oro.
-- Glaso da vino estas glaso plena <strong>je vino</strong>.
-   - Glaso da vino estas glaso plena je vino.</p></div><div lang="th"><p>  หรือ ...de mankoj
-- Abram estis tre riĉa <strong>je brutoj, arĝento, kaj oro</strong>.
-   - แอบรัมนั้นร่ำรวยไปด้วยปศุสัตว์, เงิน และ ทอง.
-- Glaso da vino estas glaso plena <strong>je vino</strong>.
-   - แก้วใส่ไวน์หนึ่งแก้วคือแก้วที่เต็มไปด้วยไวน์หนึ่งแก้ว.</p></div></div>
-<div class="row p"><div lang="eo"><p>  Aŭ ...plena de vino.
-- Mi sopiras <strong>je mia perdita feliĉo</strong>.
-   - Mi sopiras je mia perdita feliĉo.</p></div><div lang="th"><p>  หรือ ...plena de vino
-- Mi sopiras <strong>je mia perdita feliĉo</strong>.
-   - ฉันถอนหายใจให้กับความสุขของฉันที่จากไปแล้ว.</p></div></div>
+<div class="row p"><div lang="eo"><p>  Aŭ ...de mankoj.</p></div><div lang="th"><p>  หรือ ...de mankoj</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Abram estis tre riĉa <strong>je brutoj, arĝento, kaj oro</strong>.<ul><li>Abram estis tre riĉa je brutoj, arĝento, kaj oro.</li></ul></li></ul></div><div lang="th"><ul><li>Abram estis tre riĉa <strong>je brutoj, arĝento, kaj oro</strong>.<ul><li>แอบรัมนั้นร่ำรวยไปด้วยปศุสัตว์, เงิน และ ทอง.</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Glaso da vino estas glaso plena <strong>je vino</strong>.<ul><li>Glaso da vino estas glaso plena je vino.</li></ul></li></ul></div><div lang="th"><ul><li>Glaso da vino estas glaso plena <strong>je vino</strong>.<ul><li>แก้วใส่ไวน์หนึ่งแก้วคือแก้วที่เต็มไปด้วยไวน์หนึ่งแก้ว.</li></ul></li></ul></div></div>
+<div class="row p"><div lang="eo"><p>  Aŭ ...plena de vino.</p></div><div lang="th"><p>  หรือ ...plena de vino</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi sopiras <strong>je mia perdita feliĉo</strong>.<ul><li>Mi sopiras je mia perdita feliĉo.</li></ul></li></ul></div><div lang="th"><ul><li>Mi sopiras <strong>je mia perdita feliĉo</strong>.<ul><li>ฉันถอนหายใจให้กับความสุขของฉันที่จากไปแล้ว.</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  Aŭ ...mian perditan feliĉon / ...al mia perdita feliĉo..</p></div><div lang="th"><p>  หรือ ...mian perditan feliĉon / ...al mia perdita feliĉo.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-stato"></a>Korpa aŭ anima stato</h2></div><div lang="th"><h2>สถานะของร่างกายหรือจิตใจ.</h2></div></div>
+<a id="je-stato"></a><div class="row h2"><div lang="eo"><h2>Korpa aŭ anima stato</h2></div><div lang="th"><h2>สถานะของร่างกายหรือจิตใจ.</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ili suferas <strong>je astmo</strong>.<ul><li>Ili suferas je astmo.</li></ul></li></ul></div><div lang="th"><ul><li>Ili suferas <strong>je astmo</strong>.<ul><li>พวกเขาได้รับความทรมานจากโรคหอบหืด.</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi gravediĝis <strong>je ĝemeloj</strong>.<ul><li>Ŝi gravediĝis je ĝemeloj.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi gravediĝis <strong>je ĝemeloj</strong>.<ul><li>เธอตั้งครรภ์ได้ลูกแฝด.</li></ul></li></ul></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li malsaniĝis <strong>je profunda melankolio</strong>.<ul><li>Li malsaniĝis je profunda melankolio.</li></ul></li></ul></div><div lang="th"><ul><li>Li malsaniĝis <strong>je profunda melankolio</strong>.<ul><li>เขาล้มป่วยพร้อมความโทมนัสอันลึกซึ้ง.</li></ul></li></ul></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-korpoparto"></a>Korpoparto iel tuŝata de preno, kapto, malsano k.s.</h2></div><div lang="th"><h2>ส่วนของร่างกายที่ถูกกระทบโดยการถือ, จับ, ความเจ็บไข้ได้ป่วย, ฯลฯ.</h2></div></div>
+<a id="je-korpoparto"></a><div class="row h2"><div lang="eo"><h2>Korpoparto iel tuŝata de preno, kapto, malsano k.s.</h2></div><div lang="th"><h2>ส่วนของร่างกายที่ถูกกระทบโดยการถือ, จับ, ความเจ็บไข้ได้ป่วย, ฯลฯ.</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Li kaptis min <strong>je la brako</strong>.<ul><li>Li kaptis min je la brako.</li></ul></li></ul></div><div lang="th"><ul><li>Li kaptis min <strong>je la brako</strong>.<ul><li>เขาจับฉันได้ที่แขน.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Je la brako montras mian brakon. Oni ankaŭ povas diri ĉe la brako. Por montri lian brakon (kiun li uzas por kapti min), oni uzu per: Li kaptis min je la maldekstra brako <strong>per sia dekstra mano</strong>.
-- Li estas malsana <strong>je la brusto</strong>.
-   - Li estas malsana je la brusto.</p></div><div lang="th"><p>  Je la brako ระบุแขนของฉัน. คุณสามารถพูดว่า ĉe la brako. เพื่อระบุถึงแขนของเขา (แขนอันที่เขาใช้เพื่อจับฉัน), เราใช้ per: Li kaptis min je la maldekstra brako <strong>per sia dekstra mano</strong>.
-- Li estas malsana <strong>je la brusto</strong>.
-   - เขามีสภาวการณ์ด้านอก.</p></div></div>
-<div class="row h2"><div lang="eo"><h2><a id="je-diversaj"></a>Diversaj fiksitaj esprimoj</h2></div><div lang="th"><h2>หลากหลายคำขยายที่ได้รับการแก้ไขแล้ว.</h2></div></div>
+<div class="row p"><div lang="eo"><p>  Je la brako montras mian brakon. Oni ankaŭ povas diri ĉe la brako. Por montri lian brakon (kiun li uzas por kapti min), oni uzu per: Li kaptis min je la maldekstra brako <strong>per sia dekstra mano</strong>.</p></div><div lang="th"><p>  Je la brako ระบุแขนของฉัน. คุณสามารถพูดว่า ĉe la brako. เพื่อระบุถึงแขนของเขา (แขนอันที่เขาใช้เพื่อจับฉัน), เราใช้ per: Li kaptis min je la maldekstra brako <strong>per sia dekstra mano</strong>.</p></div></div>
+<div class="row item"><div lang="eo"><ul><li>Li estas malsana <strong>je la brusto</strong>.<ul><li>Li estas malsana je la brusto.</li></ul></li></ul></div><div lang="th"><ul><li>Li estas malsana <strong>je la brusto</strong>.<ul><li>เขามีสภาวการณ์ด้านอก.</li></ul></li></ul></div></div>
+<a id="je-diversaj"></a><div class="row h2"><div lang="eo"><h2>Diversaj fiksitaj esprimoj</h2></div><div lang="th"><h2>หลากหลายคำขยายที่ได้รับการแก้ไขแล้ว.</h2></div></div>
 <div class="row item"><div lang="eo"><ul><li>Ŝi kredas <strong>je Dio</strong>.<ul><li>Ŝi kredas je Dio.</li></ul></li></ul></div><div lang="th"><ul><li>Ŝi kredas <strong>je Dio</strong>.<ul><li>เธอศรัทธาในพระเจ้า.</li></ul></li></ul></div></div>
-<div class="row p"><div lang="eo"><p>  Kredi je iu aŭ je io = "kredi, ke tiu aŭ tio vere ekzistas". Kredi ion, al io, pri io = "kredi, ke tio estas vera". Kredi al iu = "kredi, ke tiu diras la veron".
-- <strong>Je mia miro</strong> la afero sukcesis. = La afero sukcesis, kio mirigis min.
-   - Je mia miro la afero sukcesis. = La afero sukcesis, kio mirigis min.
-- Mi vetis kun ŝi <strong>je dek dolaroj</strong>.
-   - Mi vetis kun ŝi je dek dolaroj.</p></div><div lang="th"><p>  Kredi je iu หรือ je io = "เพื่อที่จะเชื่อว่าบางคนหรือบางอย่างมีอยู่จริง". Kredi ion, al io, pri io = "เพื่อที่จะเชื่อว่ามันเป็นความจริง". Kredi al iu = "เพื่อที่จะเชื่อว่าคนคนนี้พูดความจริง".
-- <strong>Je mia miro</strong> la afero sukcesis. = La afero sukcesis, kio mirigis min.
-   - ถึงความน่าประหลาดใจว่าเรื่องของเรื่องประสบความสำเร็จ.=เรื่องของเรื่องประสบความสำเร็จ, และมันคือสิ่งที่ทำให้ฉันประหลาดใจ.
-- Mi vetis kun ŝi <strong>je dek dolaroj</strong>.
-   - ฉันได้พนันกับเธอไว้สิบดอลลาร์.</p></div></div>
+<div class="row p"><div lang="eo"><p>  Kredi je iu aŭ je io = "kredi, ke tiu aŭ tio vere ekzistas". Kredi ion, al io, pri io = "kredi, ke tio estas vera". Kredi al iu = "kredi, ke tiu diras la veron".</p></div><div lang="th"><p>  Kredi je iu หรือ je io = "เพื่อที่จะเชื่อว่าบางคนหรือบางอย่างมีอยู่จริง". Kredi ion, al io, pri io = "เพื่อที่จะเชื่อว่ามันเป็นความจริง". Kredi al iu = "เพื่อที่จะเชื่อว่าคนคนนี้พูดความจริง".</p></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>Je mia miro</strong> la afero sukcesis. = La afero sukcesis, kio mirigis min.<ul><li>Je mia miro la afero sukcesis. = La afero sukcesis, kio mirigis min.</li></ul></li></ul></div><div lang="th"><ul><li><strong>Je mia miro</strong> la afero sukcesis. = La afero sukcesis, kio mirigis min.<ul><li>ถึงความน่าประหลาดใจว่าเรื่องของเรื่องประสบความสำเร็จ.=เรื่องของเรื่องประสบความสำเร็จ, และมันคือสิ่งที่ทำให้ฉันประหลาดใจ.</li></ul></li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li>Mi vetis kun ŝi <strong>je dek dolaroj</strong>.<ul><li>Mi vetis kun ŝi je dek dolaroj.</li></ul></li></ul></div><div lang="th"><ul><li>Mi vetis kun ŝi <strong>je dek dolaroj</strong>.<ul><li>ฉันได้พนันกับเธอไว้สิบดอลลาร์.</li></ul></li></ul></div></div>
 <div class="row p"><div lang="eo"><p>  La venkonto en la veto gajnos la dek dolarojn. Oni povas ankaŭ uzi pri.</p></div><div lang="th"><p>  ผู้ชนะการพนันจะได้รับเงินสิบดอลลาร์ คุณสามารถใช้ pri ได้เช่นกัน.</p></div></div>
 
 <nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="12-03-02_direktaj_prepozicioj.html">← <span lang="eo">12.3.2 Direktaj prepozicioj</span><span lang="th">12.3.2 คำบุพบททิศทาง</span></a><a rel="next" href="12-03-04_de.html"><span lang="eo">12.3.4 De</span><span lang="th">12.3.4 De</span> →</a></nav>
-<footer>เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></footer>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
 </main>
 <script src="script.js"></script>
 </body>
