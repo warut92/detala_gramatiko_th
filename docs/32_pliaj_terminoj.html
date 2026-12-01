@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>32 Pliaj gramatikaj terminoj · 32 ศัพท์ทางไวยากรณ์เพิ่มเติม – Detala gramatiko</title>
+<script>
+// เลือกภาษาก่อนวาดหน้า กันหน้าจอกะพริบ: ?lang= มาก่อนค่าที่จำไว้
+(function () {
+  var m = (/[?&]lang=(eo|th|both)(?:&|$)/.exec(location.search) || [])[1];
+  try { m = m || localStorage.getItem('lang'); } catch (e) {}
+  document.documentElement.setAttribute('data-lang', m === 'eo' || m === 'th' ? m : 'both');
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<button id="menu" type="button" aria-expanded="false" aria-controls="toc">☰ <span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></button>
+<a class="brand" href="index.html">Detala gramatiko</a>
+<div id="langs" role="group" aria-label="Lingvo / ภาษา" hidden>
+<button type="button" data-set="both" lang="th">สองภาษา</button>
+<button type="button" data-set="eo" lang="eo">Esperanto</button>
+<button type="button" data-set="th" lang="th">ไทย</button>
+</div>
+</header>
+<nav id="toc" aria-label="สารบัญ"><a class="d0" href="index.html"><span lang="eo">Enhavo</span><span lang="th">สารบัญ</span></a>
+<a class="d0" href="01_index.html"><span lang="eo">1 Enkonduko</span><span lang="th">1 บทนำ</span></a>
+<a class="d0" href="02_terminoj.html"><span lang="eo">2 Gramatikaj terminoj</span><span lang="th">2 ศัพท์ทางไวยากรณ์</span></a>
+<a class="d0" href="03_skribo.html"><span lang="eo">3 Skribo kaj elparolo</span><span lang="th">3 ตัวอักษรและการออกเสียง</span></a>
+<a class="d0" href="04_vortospecoj.html"><span lang="eo">4 Vortospecoj kaj frazroloj</span><span lang="th">4 ประเภทของคำและหน้าที่ในประโยค</span></a>
+<a class="d0" href="05_substantivoj.html"><span lang="eo">5 Substantivoj</span><span lang="th">5 คำนาม</span></a>
+<a class="d0" href="06_adjektivoj.html"><span lang="eo">6 Adjektivoj</span><span lang="th">6 คำคุณศัพท์</span></a>
+<a class="d0" href="07_adverboj.html"><span lang="eo">7 Adverboj</span><span lang="th">7 กริยาวิเศษณ์</span></a>
+<a class="d0" href="08_singularo_pluralo.html"><span lang="eo">8 Singularo kaj pluralo</span><span lang="th">8 เอกพจน์และพหูพจน์</span></a>
+<a class="d0" href="09_difiniloj.html"><span lang="eo">9 Artikolo kaj aliaj difiniloj</span><span lang="th">9 คำนำหน้านามและคำกำหนดอื่น ๆ</span></a>
+<a class="d0" href="10_apostrofo.html"><span lang="eo">10 Apostrofo</span><span lang="th">10 การใช้เครื่องหมาย (&#x27;)</span></a>
+<a class="d0" href="11_pronomoj.html"><span lang="eo">11 Pronomoj</span><span lang="th">11 คำสรรพนาม</span></a>
+<a class="d0" href="12_rolmontriloj.html"><span lang="eo">12 Rolmontriloj</span><span lang="th">12 ส่วนแสดงหน้าที่ของคำ</span></a>
+<a class="d1" href="12-01_nominativo.html"><span lang="eo">12.1 Nominativo</span><span lang="th">12.1 กรรตุการก</span></a>
+<a class="d1" href="12-02_akuzativo.html"><span lang="eo">12.2 Akuzativo</span><span lang="th">12.2 กรรมการก</span></a>
+<a class="d1" href="12-03_prepozicioj.html"><span lang="eo">12.3 Prepozicioj</span><span lang="th">12.3 คำบุพบท</span></a>
+<a class="d2" href="12-03-01_lokaj_prepozicioj.html"><span lang="eo">12.3.1 Lokaj prepozicioj</span><span lang="th">12.3.1 คำบุพบทสถานที่</span></a>
+<a class="d2" href="12-03-02_direktaj_prepozicioj.html"><span lang="eo">12.3.2 Direktaj prepozicioj</span><span lang="th">12.3.2 คำบุพบททิศทาง</span></a>
+<a class="d2" href="12-03-03_je.html"><span lang="eo">12.3.3 Je</span><span lang="th">12.3.3 Je</span></a>
+<a class="d2" href="12-03-04_de.html"><span lang="eo">12.3.4 De</span><span lang="th">12.3.4 De</span></a>
+<a class="d2" href="12-03-05_da.html"><span lang="eo">12.3.5 Da</span><span lang="th">12.3.5 Da</span></a>
+<a class="d2" href="12-03-06_anstatau_kaj_krom.html"><span lang="eo">12.3.6 Anstataŭ kaj krom</span><span lang="th">12.3.6 Anstataŭ และ krom</span></a>
+<a class="d2" href="12-03-07_po.html"><span lang="eo">12.3.7 Po</span><span lang="th">12.3.7 Po</span></a>
+<a class="d0" href="13_tabelvortoj.html"><span lang="eo">13 Tabelvortoj</span><span lang="th">13 คำตาราง</span></a>
+<a class="d0" href="14_konjunkcioj.html"><span lang="eo">14 Konjunkcioj</span><span lang="th">14 คำสันธาน</span></a>
+<a class="d0" href="15_kombinitaj_vortetoj.html"><span lang="eo">15 Kombinitaj vortetoj</span><span lang="th">15 การใช้คำจุลศัพท์คู่กัน</span></a>
+<a class="d0" href="16_komparado.html"><span lang="eo">16 Komparado</span><span lang="th">16 การเปรียบเทียบ</span></a>
+<a class="d0" href="17_negacio.html"><span lang="eo">17 Negacio</span><span lang="th">17 การปฏิเสธ</span></a>
+<a class="d0" href="18_demandoj_kaj_respondoj.html"><span lang="eo">18 Demandoj kaj respondoj</span><span lang="th">18 การถามและการตอบ</span></a>
+<a class="d0" href="19_nombraj_vortoj.html"><span lang="eo">19 Nombraj vortoj</span><span lang="th">19 คำศัพท์บอกจำนวน</span></a>
+<a class="d0" href="20_kvantaj_vortoj.html"><span lang="eo">20 Kvantaj vortoj</span><span lang="th">20 คำศัพท์บอกปริมาณ</span></a>
+<a class="d0" href="21_apozicio.html"><span lang="eo">21 Apozicio</span><span lang="th">21 ส่วนขยายหลังคำนาม</span></a>
+<a class="d0" href="22_verboj.html"><span lang="eo">22 Verboj</span><span lang="th">22 คำกริยา</span></a>
+<a class="d0" href="23_participoj.html"><span lang="eo">23 Participoj</span><span lang="th">23 รูปกริยาบอกลักษณะและสถานะ</span></a>
+<a class="d0" href="24_verboj_kaj_frazroloj.html"><span lang="eo">24 Verboj kaj frazroloj</span><span lang="th">24 คำกริยาและหน้าที่ในประโยค</span></a>
+<a class="d0" href="25_subfrazoj.html"><span lang="eo">25 Subfrazoj</span><span lang="th">25 อนุประโยค</span></a>
+<a class="d0" href="26_nerekta_parolo.html"><span lang="eo">26 Nerekta parolo</span><span lang="th">26 คำพูดที่ไม่ได้คัดมาโดยตรง</span></a>
+<a class="d0" href="27_vortordo.html"><span lang="eo">27 Vortordo</span><span lang="th">27 การเรียงลำดับคำ</span></a>
+<a class="d0" href="28_vortfarado.html"><span lang="eo">28 Vortfarado</span><span lang="th">28 การสร้างคำ</span></a>
+<a class="d0" href="29_sufiksoj.html"><span lang="eo">29 Sufiksoj</span><span lang="th">29 ปัจจัย</span></a>
+<a class="d0" href="30_prefiksoj.html"><span lang="eo">30 Prefiksoj</span><span lang="th">30 อุปสรรค</span></a>
+<a class="d0" href="31_afiksecaj_elementoj.html"><span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a>
+<a class="d0" href="32_pliaj_terminoj.html" aria-current="page"><span lang="eo">32 Pliaj gramatikaj terminoj</span><span lang="th">32 ศัพท์ทางไวยากรณ์เพิ่มเติม</span></a>
+</nav>
+<main>
+<div class="cols"><div lang="eo">Esperanto</div><div lang="th">ภาษาไทย</div></div>
+<div class="row h1"><div lang="eo"><h1>32 Pliaj gramatikaj terminoj</h1></div><div lang="th"><h1>32 ศัพท์ทางไวยากรณ์เพิ่มเติม</h1></div></div>
+<div class="row p"><div lang="eo"><p>Aldono de la tradukprojekto (ne el lernu.net): terminoj uzataj en la ĉapitroj, sed mankantaj en la listo de <a href="02_terminoj.html">Gramatikaj terminoj</a>. La numero montras ĉapitron, kie la termino aperas.</p></div><div lang="th"><p>ภาคผนวกของโครงการแปล (ไม่ได้มาจาก lernu.net): ศัพท์ที่ใช้ในบทต่าง ๆ แต่ไม่มีในรายการ<a href="02_terminoj.html">ศัพท์ทางไวยากรณ์</a> คำแปลเป็นคำที่ใช้จริงในเนื้อหา ตัวเลขคือบทที่พบศัพท์นั้น</p></div></div>
+<div class="row h2"><div lang="eo"><h2>Skribo kaj elparolo</h2></div><div lang="th"><h2>การเขียนและการออกเสียง</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>akcento</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>akcento</strong> = การเน้นเสียง (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>duonvokalo</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>duonvokalo</strong> = สระประสม (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>elparolo</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>elparolo</strong> = การออกเสียง (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>majusklo</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>majusklo</strong> = ตัวพิมพ์ใหญ่ (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>minusklo</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>minusklo</strong> = ตัวพิมพ์เล็ก (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>supersigno</strong> (<a href="03_skribo.html">3</a>)</li></ul></div><div lang="th"><ul><li><strong>supersigno</strong> = เครื่องหมายพิเศษบนตัวอักษร (<a href="03_skribo.html">3</a>)</li></ul></div></div>
+<div class="row h2"><div lang="eo"><h2>Vortospecoj</h2></div><div lang="th"><h2>ประเภทของคำ</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>adjektiveca vorteto</strong> (<a href="06_adjektivoj.html">6</a>)</li></ul></div><div lang="th"><ul><li><strong>adjektiveca vorteto</strong> = คำคุณศัพท์จุลศัพท์ (<a href="06_adjektivoj.html">6</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>adverbeca vorteto</strong> (<a href="07_adverboj.html">7</a>)</li></ul></div><div lang="th"><ul><li><strong>adverbeca vorteto</strong> = กริยาวิเศษณ์จุลศัพท์ (<a href="07_adverboj.html">7</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>aga substantivo</strong> (<a href="22_verboj.html">22</a>)</li></ul></div><div lang="th"><ul><li><strong>aga substantivo</strong> = คำนามแสดงการกระทำ (<a href="22_verboj.html">22</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>antaŭparto</strong> (<a href="13_tabelvortoj.html">13</a>)</li></ul></div><div lang="th"><ul><li><strong>antaŭparto</strong> = ส่วนหน้า (<a href="13_tabelvortoj.html">13</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>difina artikolo</strong> (<a href="09_difiniloj.html">9</a>)</li></ul></div><div lang="th"><ul><li><strong>difina artikolo</strong> = คำนำหน้านามชี้เฉพาะ (<a href="09_difiniloj.html">9</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>difinilo</strong> (<a href="09_difiniloj.html">9</a>)</li></ul></div><div lang="th"><ul><li><strong>difinilo</strong> = คำกำหนด (<a href="09_difiniloj.html">9</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>duondifina artikolo</strong> (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div><div lang="th"><ul><li><strong>duondifina artikolo</strong> = คำนำหน้านามกึ่งชี้เฉพาะ (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>finaĵvorto</strong> (<a href="04_vortospecoj.html">4</a>)</li></ul></div><div lang="th"><ul><li><strong>finaĵvorto</strong> = คำที่ต้องมีตัวลงท้าย (<a href="04_vortospecoj.html">4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>karesa nomo</strong> (<a href="29_sufiksoj.html">29</a>)</li></ul></div><div lang="th"><ul><li><strong>karesa nomo</strong> = ชื่อเรียกแบบเอ็นดู (<a href="29_sufiksoj.html">29</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kombinitaj vortetoj</strong> (<a href="15_kombinitaj_vortetoj.html">15</a>)</li></ul></div><div lang="th"><ul><li><strong>kombinitaj vortetoj</strong> = จุลศัพท์คู่กัน (<a href="15_kombinitaj_vortetoj.html">15</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>korelativo</strong> (<a href="04_vortospecoj.html">4</a>)</li></ul></div><div lang="th"><ul><li><strong>korelativo</strong> = คำเทียบเคียง (<a href="04_vortospecoj.html">4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kvanta adverbo</strong> (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div><div lang="th"><ul><li><strong>kvanta adverbo</strong> = กริยาวิเศษณ์บอกปริมาณ (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kvanta substantivo</strong> (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div><div lang="th"><ul><li><strong>kvanta substantivo</strong> = คำนามบอกปริมาณ (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kvanta vorto</strong> (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div><div lang="th"><ul><li><strong>kvanta vorto</strong> = คำศัพท์บอกปริมาณ (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>lingvonomo</strong> (<a href="09_difiniloj.html">9</a>)</li></ul></div><div lang="th"><ul><li><strong>lingvonomo</strong> = ชื่อภาษา (<a href="09_difiniloj.html">9</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>miksita nombro</strong> (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div><div lang="th"><ul><li><strong>miksita nombro</strong> = จำนวนผสม (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>nedifinita pronomo</strong> (<a href="11_pronomoj.html">11</a>)</li></ul></div><div lang="th"><ul><li><strong>nedifinita pronomo</strong> = คำสรรพนามไม่ชี้เฉพาะ (<a href="11_pronomoj.html">11</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>nombrovorto</strong> (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div><div lang="th"><ul><li><strong>nombrovorto</strong> = คำบอกจำนวน (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>nuancilo</strong> (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div><div lang="th"><ul><li><strong>nuancilo</strong> = คำที่เพิ่มความหมายละเอียด (<a href="19_nombraj_vortoj.html">19</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>persona pronomo</strong> (<a href="06_adjektivoj.html">6</a>)</li></ul></div><div lang="th"><ul><li><strong>persona pronomo</strong> = บุรุษสรรพนาม (<a href="06_adjektivoj.html">6</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>poseda pronomo</strong> (<a href="11_pronomoj.html">11</a>)</li></ul></div><div lang="th"><ul><li><strong>poseda pronomo</strong> = คำสรรพนามแสดงความเป็นเจ้าของ (<a href="11_pronomoj.html">11</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>postparto</strong> (<a href="13_tabelvortoj.html">13</a>)</li></ul></div><div lang="th"><ul><li><strong>postparto</strong> = ส่วนหลัง (<a href="13_tabelvortoj.html">13</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>propra nomo</strong> (<a href="09_difiniloj.html">9</a>)</li></ul></div><div lang="th"><ul><li><strong>propra nomo</strong> = ชื่อเฉพาะ (<a href="09_difiniloj.html">9</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>respondvorto</strong> (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div><div lang="th"><ul><li><strong>respondvorto</strong> = คำที่ใช้ตอบ (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>rilata vorto</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>rilata vorto</strong> = คำสัมพันธ์ (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>substantiveca vorteto</strong> (<a href="05_substantivoj.html">5</a>)</li></ul></div><div lang="th"><ul><li><strong>substantiveca vorteto</strong> = คำนามจุลศัพท์ (<a href="05_substantivoj.html">5</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>tabelvorto</strong> (<a href="13_tabelvortoj.html">13</a>)</li></ul></div><div lang="th"><ul><li><strong>tabelvorto</strong> = คำตาราง (<a href="13_tabelvortoj.html">13</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>tempa vorteto</strong> (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div><div lang="th"><ul><li><strong>tempa vorteto</strong> = จุลศัพท์บอกเวลา (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>vortospeco</strong> (<a href="04_vortospecoj.html">4</a>)</li></ul></div><div lang="th"><ul><li><strong>vortospeco</strong> = ประเภทของคำ (<a href="04_vortospecoj.html">4</a>)</li></ul></div></div>
+<div class="row h2"><div lang="eo"><h2>Frazpartoj kaj frazroloj</h2></div><div lang="th"><h2>ส่วนของประโยคและหน้าที่ในประโยค</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>aganto</strong> (<a href="12-03-04_de.html">12.3.4</a>)</li></ul></div><div lang="th"><ul><li><strong>aganto</strong> = ผู้กระทำ (<a href="12-03-04_de.html">12.3.4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>al-adjekto</strong> (<a href="22_verboj.html">22</a>)</li></ul></div><div lang="th"><ul><li><strong>al-adjekto</strong> = ส่วนขยายภาคแสดง al (<a href="22_verboj.html">22</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ĉefvorto</strong> (<a href="04_vortospecoj.html">4</a>)</li></ul></div><div lang="th"><ul><li><strong>ĉefvorto</strong> = คำหลัก (<a href="04_vortospecoj.html">4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>da-esprimo</strong> (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div><div lang="th"><ul><li><strong>da-esprimo</strong> = สำนวน da (<a href="20_kvantaj_vortoj.html">20</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>frazparto</strong> (<a href="27_vortordo.html">27</a>)</li></ul></div><div lang="th"><ul><li><strong>frazparto</strong> = ส่วนของประโยค (<a href="27_vortordo.html">27</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>frazrolo</strong> (<a href="04_vortospecoj.html">4</a>)</li></ul></div><div lang="th"><ul><li><strong>frazrolo</strong> = หน้าที่ในประโยค (<a href="04_vortospecoj.html">4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>komenta apozicio</strong> (<a href="21_apozicio.html">21</a>)</li></ul></div><div lang="th"><ul><li><strong>komenta apozicio</strong> = ส่วนขยายหลังคำนามเชิงอธิบายเพิ่มเติม (<a href="21_apozicio.html">21</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kompara esprimo</strong> (<a href="16_komparado.html">16</a>)</li></ul></div><div lang="th"><ul><li><strong>kompara esprimo</strong> = สำนวนเปรียบเทียบ (<a href="16_komparado.html">16</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kunskribo</strong> (<a href="21_apozicio.html">21</a>)</li></ul></div><div lang="th"><ul><li><strong>kunskribo</strong> = คำเขียนเชื่อม (<a href="21_apozicio.html">21</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>nominacio</strong> (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div><div lang="th"><ul><li><strong>nominacio</strong> = คำเรียกชื่อ (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>objekta predikativo</strong> (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div><div lang="th"><ul><li><strong>objekta predikativo</strong> = ส่วนขยายกรรมผ่านกริยา (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>rolanto</strong> (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div><div lang="th"><ul><li><strong>rolanto</strong> = ผู้แสดงบทบาท (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>rolmontrilo</strong> (<a href="16_komparado.html">16</a>)</li></ul></div><div lang="th"><ul><li><strong>rolmontrilo</strong> = ตัวบอกหน้าที่ (<a href="16_komparado.html">16</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>senca objekto</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>senca objekto</strong> = กรรมตามความหมาย (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>senca subjekto</strong> (<a href="12-03-04_de.html">12.3.4</a>)</li></ul></div><div lang="th"><ul><li><strong>senca subjekto</strong> = ประธานตามความหมาย (<a href="12-03-04_de.html">12.3.4</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>subjekta predikativo</strong> (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div><div lang="th"><ul><li><strong>subjekta predikativo</strong> = ส่วนขยายประธานผ่านกริยา (<a href="12-01_nominativo.html">12.1</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>tempopunkto</strong> (<a href="12-02_akuzativo.html">12.2</a>)</li></ul></div><div lang="th"><ul><li><strong>tempopunkto</strong> = จุดเวลา (<a href="12-02_akuzativo.html">12.2</a>)</li></ul></div></div>
+<div class="row h2"><div lang="eo"><h2>Frazoj</h2></div><div lang="th"><h2>ประโยค</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ĉeffrazo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>ĉeffrazo</strong> = ประโยคหลัก (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ĉu-demando</strong> (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div><div lang="th"><ul><li><strong>ĉu-demando</strong> = คำถาม Ĉu (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>demanda subfrazo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>demanda subfrazo</strong> = อนุประโยคคำถาม (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>duobla negacio</strong> (<a href="17_negacio.html">17</a>)</li></ul></div><div lang="th"><ul><li><strong>duobla negacio</strong> = การปฏิเสธซ้อน (<a href="17_negacio.html">17</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>frazturno</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>frazturno</strong> = โครงสร้างประโยค (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ki-demando</strong> (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div><div lang="th"><ul><li><strong>ki-demando</strong> = คำถาม KI- (<a href="18_demandoj_kaj_respondoj.html">18</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>nerekta parolo</strong> (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div><div lang="th"><ul><li><strong>nerekta parolo</strong> = คำพูดที่ไม่ได้คัดมาโดยตรง (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>parta negacio</strong> (<a href="17_negacio.html">17</a>)</li></ul></div><div lang="th"><ul><li><strong>parta negacio</strong> = การปฏิเสธบางส่วน (<a href="17_negacio.html">17</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>pasiva frazo</strong> (<a href="11_pronomoj.html">11</a>)</li></ul></div><div lang="th"><ul><li><strong>pasiva frazo</strong> = ประโยคกรรมวาจก (<a href="11_pronomoj.html">11</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>rekta parolo</strong> (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div><div lang="th"><ul><li><strong>rekta parolo</strong> = คำพูดที่คัดมาโดยตรง (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>rilata subfrazo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>rilata subfrazo</strong> = อนุประโยคสัมพันธ์ (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>subfrazo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>subfrazo</strong> = อนุประโยค (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>subkomprenata</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>subkomprenata</strong> = ละไว้ในฐานที่เข้าใจ (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>tempa subfrazo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>tempa subfrazo</strong> = อนุประโยคบอกเวลา (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>vortordo</strong> (<a href="27_vortordo.html">27</a>)</li></ul></div><div lang="th"><ul><li><strong>vortordo</strong> = การเรียงลำดับคำ (<a href="27_vortordo.html">27</a>)</li></ul></div></div>
+<div class="row h2"><div lang="eo"><h2>Verboj</h2></div><div lang="th"><h2>กริยา</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>aktiva participo</strong> (<a href="23_participoj.html">23</a>)</li></ul></div><div lang="th"><ul><li><strong>aktiva participo</strong> = รูปกริยาบอกลักษณะและสถานะกรรตุวาจก (<a href="23_participoj.html">23</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>IG-verbo</strong> (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div><div lang="th"><ul><li><strong>IG-verbo</strong> = กริยา -IG (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>IĜ-verbo</strong> (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div><div lang="th"><ul><li><strong>IĜ-verbo</strong> = กริยา -IĜ (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kunmetita verboformo</strong> (<a href="23_participoj.html">23</a>)</li></ul></div><div lang="th"><ul><li><strong>kunmetita verboformo</strong> = รูปกริยาประสม (<a href="23_participoj.html">23</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>pasiva participo</strong> (<a href="23_participoj.html">23</a>)</li></ul></div><div lang="th"><ul><li><strong>pasiva participo</strong> = รูปกริยาบอกลักษณะและสถานะกรรมวาจก (<a href="23_participoj.html">23</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>predikata verbo</strong> (<a href="22_verboj.html">22</a>)</li></ul></div><div lang="th"><ul><li><strong>predikata verbo</strong> = กริยาที่เป็นภาคแสดง (<a href="22_verboj.html">22</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>priskriba verbo</strong> (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div><div lang="th"><ul><li><strong>priskriba verbo</strong> = กริยาที่ใช้บรรยาย (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>sensubjekta verbo</strong> (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div><div lang="th"><ul><li><strong>sensubjekta verbo</strong> = กริยาไม่มีประธาน (<a href="24_verboj_kaj_frazroloj.html">24</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>verboformo</strong> (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div><div lang="th"><ul><li><strong>verboformo</strong> = รูปแบบกริยา (<a href="26_nerekta_parolo.html">26</a>)</li></ul></div></div>
+<div class="row h2"><div lang="eo"><h2>Vortfarado</h2></div><div lang="th"><h2>การสร้างคำ</h2></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>aga radiko</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>aga radiko</strong> = รากคำแสดงการกระทำ (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>antaŭelemento</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>antaŭelemento</strong> = หน่วยหน้า (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ĉefelemento</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>ĉefelemento</strong> = หน่วยหลัก (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>finaĵo</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>finaĵo</strong> = ตัวลงท้าย (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>frazetvorto</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>frazetvorto</strong> = คำที่มาจากวลี (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>J-finaĵo</strong> (<a href="25_subfrazoj.html">25</a>)</li></ul></div><div lang="th"><ul><li><strong>J-finaĵo</strong> = ตัวลงท้าย -J (<a href="25_subfrazoj.html">25</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kombino</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>kombino</strong> = คำผสม (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>kunmetita vorto</strong> (<a href="17_negacio.html">17</a>)</li></ul></div><div lang="th"><ul><li><strong>kunmetita vorto</strong> = คำประสม (<a href="17_negacio.html">17</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>ligfinaĵo</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>ligfinaĵo</strong> = ตัวลงท้ายเชื่อม (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>N-finaĵo</strong> (<a href="12-03-03_je.html">12.3.3</a>)</li></ul></div><div lang="th"><ul><li><strong>N-finaĵo</strong> = ตัวลงท้าย -N (<a href="12-03-03_je.html">12.3.3</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>preciziga antaŭelemento</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>preciziga antaŭelemento</strong> = หน่วยหน้าที่ระบุความหมายให้ชัด (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>prefikseca prepozicio</strong> (<a href="31_afiksecaj_elementoj.html">31</a>)</li></ul></div><div lang="th"><ul><li><strong>prefikseca prepozicio</strong> = คำบุพบทที่ใช้แบบอุปสรรค (<a href="31_afiksecaj_elementoj.html">31</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>radiko</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>radiko</strong> = รากคำ (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>verba finaĵo</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>verba finaĵo</strong> = ตัวลงท้ายกริยา (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>vortfarado</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>vortfarado</strong> = การสร้างคำ (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>vortklasa finaĵo</strong> (<a href="28_vortfarado.html">28</a>)</li></ul></div><div lang="th"><ul><li><strong>vortklasa finaĵo</strong> = ตัวลงท้ายบอกชนิดของคำ (<a href="28_vortfarado.html">28</a>)</li></ul></div></div>
+<div class="row item"><div lang="eo"><ul><li><strong>vortostumpo</strong> (<a href="14_konjunkcioj.html">14</a>)</li></ul></div><div lang="th"><ul><li><strong>vortostumpo</strong> = ส่วนตัดของคำ (<a href="14_konjunkcioj.html">14</a>)</li></ul></div></div>
+
+<nav class="pager" aria-label="หน้าก่อนและหน้าถัดไป"><a rel="prev" href="31_afiksecaj_elementoj.html">← <span lang="eo">31 Afiksecaj elementoj</span><span lang="th">31 รากคำอื่น ๆ ที่ใช้เป็นหน่วยคำเติม</span></a><span></span></nav>
+<footer><div lang="eo">Enhavo de Bertilo Wennergren (mallongigita el <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div>
+<div lang="th">เนื้อหาโดย Bertilo Wennergren (ย่อจาก <a href="http://bertilow.com/pmeg/">PMEG</a>) © <a href="https://lernu.net/gramatiko">lernu.net</a></div></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -43,3 +43,4 @@
 - [29 Sufiksoj](29_sufiksoj.md)
 - [30 Prefiksoj](30_prefiksoj.md)
 - [31 Afiksecaj elementoj](31_afiksecaj_elementoj.md)
+- [32 Pliaj gramatikaj terminoj](32_pliaj_terminoj.md)
